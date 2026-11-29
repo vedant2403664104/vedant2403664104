@@ -1,0 +1,43 @@
+name: Generate Snake Animation
+
+on:
+  schedule:
+    # Run daily at 02:30 UTC (avoids peak GitHub Actions load at 00:00)
+    - cron: "30 2 * * *"
+  workflow_dispatch:  # Allow manual trigger
+
+permissions:
+  contents: write  # Required to push the generated SVG
+
+jobs:
+  generate:
+    name: Generate Snake SVG
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Generate Snake Animation
+        uses: Platane/snk@v3
+        with:
+          github_user_name: vedant2403664104
+          outputs: |
+            ./output/snake.svg
+            ./output/snake-light.svg?color_snake=00D4AA&color_bg=FFFFFF
+            ./output/snake-dark.svg?color_snake=00D4AA&color_bg=0D1117
+
+      - name: Verify SVG files
+        run: |
+          ls -la output/
+          file output/*.svg
+          head -5 output/snake.svg
+
+      - name: Commit and Push
+        uses: EndBug/add-and-commit@v9
+        with:
+          author_name: github-actions[bot]
+          author_email: github-actions[bot]@users.noreply.github.com
+          message: "🐍 Update snake animation ($(date +'%Y-%m-%d'))"
+          add: "output/*.svg"
+          signoff: false

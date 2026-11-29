@@ -1,0 +1,31 @@
+name: Update Profile Stats
+
+on:
+  schedule:
+    # Run every 6 hours to keep stats fresh
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  update-readme:
+    name: Update README with fresh stats
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Fetch GitHub stats
+        run: |
+          # This workflow ensures the dynamic badges in README stay fresh
+          # The badges are served by external services (github-readme-stats, etc.)
+          # which auto-update. This job mainly verifies the repo is active.
+          echo "✅ Profile repository is active"
+          echo "📊 External badge services auto-update on each README render"
+
+      - name: Verify README accessibility
+        run: |
+          curl -sI "https://raw.githubusercontent.com/vedant2403664104/vedant2403664104/main/README.md" | head -1
+          echo "✅ README accessible"

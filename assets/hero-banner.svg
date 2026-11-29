@@ -1,0 +1,260 @@
+<svg width="1280" height="420" viewBox="0 0 1280 420" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Main gradient background -->
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0A0E14;stop-opacity:1" />
+      <stop offset="35%" style="stop-color:#0D1117;stop-opacity:1" />
+      <stop offset="65%" style="stop-color:#11161D;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#0A0E14;stop-opacity:1" />
+    </linearGradient>
+
+    <!-- Accent gradient -->
+    <linearGradient id="accentGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#00D4AA;stop-opacity:1" />
+      <stop offset="35%" style="stop-color:#00B4D8;stop-opacity:1" />
+      <stop offset="70%" style="stop-color:#5865F2;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#A855F7;stop-opacity:1" />
+    </linearGradient>
+
+    <!-- Text gradient -->
+    <linearGradient id="textGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#FFFFFF;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#00D4AA;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#5865F2;stop-opacity:1" />
+    </linearGradient>
+
+    <!-- Subtitle gradient -->
+    <linearGradient id="subtitleGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#8B949E;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#00B4D8;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#A855F7;stop-opacity:1" />
+    </linearGradient>
+
+    <!-- Glow filter -->
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="6" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <!-- Soft glow for shapes -->
+    <filter id="softGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="12" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <!-- Grid pattern -->
+    <pattern id="gridPattern" width="50" height="50" patternUnits="userSpaceOnUse">
+      <path d="M 50 0 L 0 0 0 50" fill="none" stroke="rgba(0,212,170,0.04)" stroke-width="1"/>
+    </pattern>
+
+    <!-- Circuit pattern -->
+    <pattern id="circuitPattern" width="100" height="100" patternUnits="userSpaceOnUse">
+      <path d="M 0 50 L 25 50 M 50 0 L 50 25 M 100 50 L 75 50 M 50 100 L 50 75"
+            fill="none" stroke="rgba(0,212,170,0.06)" stroke-width="1" stroke-linecap="round"/>
+      <circle cx="50" cy="50" r="4" fill="rgba(0,212,170,0.1)"/>
+    </pattern>
+
+    <!-- Radial gradient for orbs -->
+    <radialGradient id="orbGradient1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#00D4AA;stop-opacity:0.15" />
+      <stop offset="100%" style="stop-color:#00D4AA;stop-opacity:0" />
+    </radialGradient>
+    <radialGradient id="orbGradient2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#5865F2;stop-opacity:0.12" />
+      <stop offset="100%" style="stop-color:#5865F2;stop-opacity:0" />
+    </radialGradient>
+    <radialGradient id="orbGradient3" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#A855F7;stop-opacity:0.1" />
+      <stop offset="100%" style="stop-color:#A855F7;stop-opacity:0" />
+    </radialGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1280" height="420" fill="url(#bgGradient)"/>
+
+  <!-- Subtle grid overlay -->
+  <rect width="1280" height="420" fill="url(#gridPattern)"/>
+
+  <!-- Circuit pattern overlay -->
+  <rect width="1280" height="420" fill="url(#circuitPattern)" opacity="0.6"/>
+
+  <!-- Large ambient orbs -->
+  <circle cx="180" cy="100" r="180" fill="url(#orbGradient1)" filter="url(#softGlow)">
+    <animate attributeName="r" values="180;200;180" dur="8s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.6;0.8;0.6" dur="8s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="1100" cy="120" r="160" fill="url(#orbGradient2)" filter="url(#softGlow)">
+    <animate attributeName="r" values="160;180;160" dur="10s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.5;0.7;0.5" dur="10s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="640" cy="380" r="200" fill="url(#orbGradient3)" filter="url(#softGlow)">
+    <animate attributeName="r" values="200;220;200" dur="12s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.4;0.6;0.4" dur="12s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Decorative geometric shapes -->
+  <!-- Top-left orbiting rings -->
+  <g opacity="0.4" transform="translate(180, 100)">
+    <circle cx="0" cy="0" r="80" fill="none" stroke="url(#accentGradient)" stroke-width="1" stroke-dasharray="8,4">
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="20s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="0" cy="0" r="110" fill="none" stroke="rgba(0,212,170,0.2)" stroke-width="0.5" stroke-dasharray="4,8">
+      <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="25s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- Top-right hexagon cluster -->
+  <g transform="translate(1100, 120)" opacity="0.35">
+    <polygon points="0,-50 43,-25 43,25 0,50 -43,25 -43,-25" fill="none" stroke="url(#accentGradient)" stroke-width="1.5" filter="url(#softGlow)">
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="30s" repeatCount="indefinite"/>
+    </polygon>
+    <polygon points="0,-35 30,-17.5 30,17.5 0,35 -30,17.5 -30,-17.5" fill="rgba(0,212,170,0.08)">
+      <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="20s" repeatCount="indefinite"/>
+    </polygon>
+  </g>
+
+  <!-- Bottom-left code bracket decoration -->
+  <g transform="translate(100, 320)" opacity="0.25">
+    <path d="M 0 15 L 30 15 L 30 0 L 60 30 L 30 60 L 30 45 L 0 45" fill="url(#accentGradient)">
+      <animate attributeName="opacity" values="0.25;0.5;0.25" dur="4s" repeatCount="indefinite"/>
+    </path>
+    <path d="M 80 15 L 50 15 L 50 0 L 20 30 L 50 60 L 50 45 L 80 45" fill="url(#accentGradient)">
+      <animate attributeName="opacity" values="0.5;0.25;0.5" dur="4s" repeatCount="indefinite"/>
+    </path>
+  </g>
+
+  <!-- Bottom-right terminal decoration -->
+  <g transform="translate(1060, 310)" opacity="0.3">
+    <rect x="0" y="0" width="180" height="70" rx="8" fill="rgba(0,0,0,0.6)" stroke="rgba(0,212,170,0.3)" stroke-width="1"/>
+    <text x="15" y="25" font-family="'JetBrains Mono', monospace" font-size="11" fill="#00D4AA">$ npm run dev</text>
+    <text x="15" y="45" font-family="'JetBrains Mono', monospace" font-size="11" fill="#8B949E">> Server ready at http://localhost:3000</text>
+    <text x="15" y="62" font-family="'JetBrains Mono', monospace" font-size="11" fill="#5865F2">> Connected to database</text>
+  </g>
+
+  <!-- Floating particles -->
+  <circle cx="300" cy="80" r="2.5" fill="rgba(0,212,170,0.6)" filter="url(#glow)">
+    <animate attributeName="cy" values="80;60;80" dur="3s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.6;1;0.6" dur="3s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="500" cy="60" r="2" fill="rgba(88,101,242,0.7)" filter="url(#glow)">
+    <animate attributeName="cy" values="60;40;60" dur="4s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.7;1;0.7" dur="4s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="750" cy="90" r="2.5" fill="rgba(0,212,170,0.6)" filter="url(#glow)">
+    <animate attributeName="cy" values="90;70;90" dur="2.5s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.6;1;0.6" dur="2.5s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="950" cy="50" r="1.5" fill="rgba(168,85,247,0.7)" filter="url(#glow)">
+    <animate attributeName="cy" values="50;30;50" dur="3.5s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.7;1;0.7" dur="3.5s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="200" cy="300" r="2" fill="rgba(0,212,170,0.5)" filter="url(#glow)">
+    <animate attributeName="cy" values="300;280;300" dur="2.8s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.5;1;0.5" dur="2.8s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="450" cy="350" r="1.5" fill="rgba(88,101,242,0.6)" filter="url(#glow)">
+    <animate attributeName="cy" values="350;330;350" dur="3.2s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.6;1;0.6" dur="3.2s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="850" cy="320" r="2.5" fill="rgba(168,85,247,0.5)" filter="url(#glow)">
+    <animate attributeName="cy" values="320;300;320" dur="3.8s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.5;1;0.5" dur="3.8s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="1100" cy="280" r="1.5" fill="rgba(0,212,170,0.6)" filter="url(#glow)">
+    <animate attributeName="cy" values="280;260;280" dur="2.2s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.6;1;0.6" dur="2.2s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Accent borders -->
+  <rect x="0" y="0" width="1280" height="4" fill="url(#accentGradient)"/>
+  <rect x="0" y="416" width="1280" height="4" fill="url(#accentGradient)"/>
+  <rect x="0" y="0" width="4" height="420" fill="url(#accentGradient)"/>
+  <rect x="1276" y="0" width="4" height="420" fill="url(#accentGradient)"/>
+
+  <!-- Corner accent pieces -->
+  <g transform="translate(0, 0)">
+    <path d="M 0 60 L 0 0 L 60 0" fill="none" stroke="url(#accentGradient)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.8"/>
+  </g>
+  <g transform="translate(1220, 0)">
+    <path d="M 0 0 L 60 0 L 60 60" fill="none" stroke="url(#accentGradient)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.8"/>
+  </g>
+  <g transform="translate(0, 360)">
+    <path d="M 0 0 L 0 60 L 60 60" fill="none" stroke="url(#accentGradient)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.8"/>
+  </g>
+  <g transform="translate(1220, 360)">
+    <path d="M 60 0 L 0 0 L 0 60" fill="none" stroke="url(#accentGradient)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.8"/>
+  </g>
+
+  <!-- Main Title -->
+  <text x="640" y="165" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Consolas', monospace" font-size="52" font-weight="700" fill="url(#textGradient)" filter="url(#glow)">
+    Vedant Rathod
+  </text>
+
+  <!-- Subtitle -->
+  <text x="640" y="225" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Consolas', monospace" font-size="22" font-weight="400" fill="url(#subtitleGradient)">
+    Full-Stack Developer • Java Specialist • DSA Practitioner • Open Source Contributor
+  </text>
+
+  <!-- Divider line with center dot -->
+  <line x1="480" y1="245" x2="800" y2="245" stroke="url(#accentGradient)" stroke-width="2" stroke-linecap="round" opacity="0.6"/>
+  <circle cx="640" cy="245" r="4" fill="url(#accentGradient)" filter="url(#glow)"/>
+
+  <!-- Tagline -->
+  <text x="640" y="285" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Consolas', monospace" font-size="17" font-weight="300" fill="#8B949E" opacity="0.95">
+    "Code with purpose. Learn with curiosity. Build with empathy."
+  </text>
+
+  <!-- Location & Contact row -->
+  <g transform="translate(640, 320)" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="13" font-weight="400">
+    <text x="-280" y="0" fill="#5865F2">📍 Maharashtra, India</text>
+    <circle cx="-220" cy="-4" r="2" fill="#5865F2"/>
+    <text x="-180" y="0" fill="#00D4AA">✉️ vedantrathod914@gmail.com</text>
+    <circle cx="-30" cy="-4" r="2" fill="#00D4AA"/>
+    <text x="10" y="0" fill="#A855F7">🌐 github.com/vedant2403664104</text>
+  </g>
+
+  <!-- Tech badges row -->
+  <g transform="translate(640, 360)" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="11" font-weight="600">
+    <!-- Java badge -->
+    <g transform="translate(-260, 0)">
+      <rect x="0" y="0" width="85" height="30" rx="15" fill="rgba(237,139,0,0.12)" stroke="rgba(237,139,0,0.35)" stroke-width="1"/>
+      <text x="42.5" y="20" fill="#ED8B00">Java</text>
+    </g>
+    <!-- Spring Boot badge -->
+    <g transform="translate(-160, 0)">
+      <rect x="0" y="0" width="105" height="30" rx="15" fill="rgba(109,179,63,0.12)" stroke="rgba(109,179,63,0.35)" stroke-width="1"/>
+      <text x="52.5" y="20" fill="#6DB33F">Spring Boot</text>
+    </g>
+    <!-- Next.js badge -->
+    <g transform="translate(-45, 0)">
+      <rect x="0" y="0" width="80" height="30" rx="15" fill="rgba(0,0,0,0.12)" stroke="rgba(255,255,255,0.3)" stroke-width="1"/>
+      <text x="40" y="20" fill="#FFFFFF" font-weight="700">Next.js</text>
+    </g>
+    <!-- TypeScript badge -->
+    <g transform="translate(50, 0)">
+      <rect x="0" y="0" width="105" height="30" rx="15" fill="rgba(49,120,198,0.12)" stroke="rgba(49,120,198,0.35)" stroke-width="1"/>
+      <text x="52.5" y="20" fill="#3178C6">TypeScript</text>
+    </g>
+    <!-- Docker badge -->
+    <g transform="translate(170, 0)">
+      <rect x="0" y="0" width="80" height="30" rx="15" fill="rgba(36,150,237,0.12)" stroke="rgba(36,150,237,0.35)" stroke-width="1"/>
+      <text x="40" y="20" fill="#2496ED">Docker</text>
+    </g>
+    <!-- PostgreSQL badge -->
+    <g transform="translate(265, 0)">
+      <rect x="0" y="0" width="105" height="30" rx="15" fill="rgba(65,105,225,0.12)" stroke="rgba(65,105,225,0.35)" stroke-width="1"/>
+      <text x="52.5" y="20" fill="#4169E1">PostgreSQL</text>
+    </g>
+  </g>
+
+  <!-- Bottom signature -->
+  <text x="640" y="400" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Consolas', monospace" font-size="10" font-weight="400" fill="#484F58">
+    Crafted with ❤️  •  Open to collaborations & opportunities  •  Last updated: 2026-11-29
+  </text>
+</svg>

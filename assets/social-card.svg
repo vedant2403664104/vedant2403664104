@@ -1,0 +1,88 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0D1117;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#161B22;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#00D4AA;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#5865F2;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="textGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#FFFFFF;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#00D4AA;stop-opacity:1" />
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <pattern id="dots" width="30" height="30" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.5" fill="rgba(0,212,170,0.08)"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="630" fill="url(#bgGrad)"/>
+  <rect width="1200" height="630" fill="url(#dots)"/>
+
+  <!-- Accent borders -->
+  <rect x="0" y="0" width="1200" height="4" fill="url(#accentGrad)"/>
+  <rect x="0" y="626" width="1200" height="4" fill="url(#accentGrad)"/>
+  <rect x="0" y="0" width="4" height="630" fill="url(#accentGrad)"/>
+  <rect x="1196" y="0" width="4" height="630" fill="url(#accentGrad)"/>
+
+  <!-- Decorative elements -->
+  <circle cx="150" cy="100" r="80" fill="none" stroke="url(#accentGrad)" stroke-width="2" opacity="0.2"/>
+  <circle cx="150" cy="100" r="50" fill="rgba(0,212,170,0.05)"/>
+  <circle cx="1050" cy="530" r="80" fill="none" stroke="url(#accentGrad)" stroke-width="2" opacity="0.2"/>
+  <circle cx="1050" cy="530" r="50" fill="rgba(88,101,242,0.05)"/>
+
+  <!-- Main content -->
+  <text x="600" y="220" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="56" font-weight="700" fill="url(#textGrad)" filter="url(#glow)">
+    Vedant Rathod
+  </text>
+
+  <text x="600" y="290" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="24" font-weight="400" fill="#8B949E">
+    Full-Stack Developer • Java • DSA
+  </text>
+
+  <!-- Divider -->
+  <line x1="450" y1="320" x2="750" y2="320" stroke="url(#accentGrad)" stroke-width="3" stroke-linecap="round"/>
+
+  <text x="600" y="365" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="18" font-weight="300" fill="#FFFFFF" opacity="0.85">
+    Building scalable solutions that make an impact
+  </text>
+
+  <!-- Tech stack -->
+  <g transform="translate(600, 430)">
+    <g transform="translate(-220, 0)">
+      <rect x="0" y="0" width="110" height="36" rx="18" fill="rgba(237,139,0,0.15)" stroke="rgba(237,139,0,0.5)" stroke-width="1.5"/>
+      <text x="55" y="24" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="13" font-weight="600" fill="#ED8B00">Java</text>
+    </g>
+    <g transform="translate(-95, 0)">
+      <rect x="0" y="0" width="135" height="36" rx="18" fill="rgba(109,179,63,0.15)" stroke="rgba(109,179,63,0.5)" stroke-width="1.5"/>
+      <text x="67.5" y="24" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="13" font-weight="600" fill="#6DB33F">Spring Boot</text>
+    </g>
+    <g transform="translate(55, 0)">
+      <rect x="0" y="0" width="95" height="36" rx="18" fill="rgba(0,0,0,0.15)" stroke="rgba(255,255,255,0.5)" stroke-width="1.5"/>
+      <text x="47.5" y="24" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="13" font-weight="700" fill="#FFFFFF">Next.js</text>
+    </g>
+    <g transform="translate(165, 0)">
+      <rect x="0" y="0" width="120" height="36" rx="18" fill="rgba(49,120,198,0.15)" stroke="rgba(49,120,198,0.5)" stroke-width="1.5"/>
+      <text x="60" y="24" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="13" font-weight="600" fill="#3178C6">TypeScript</text>
+    </g>
+    <g transform="translate(300, 0)">
+      <rect x="0" y="0" width="100" height="36" rx="18" fill="rgba(36,150,237,0.15)" stroke="rgba(36,150,237,0.5)" stroke-width="1.5"/>
+      <text x="50" y="24" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="13" font-weight="600" fill="#2496ED">Docker</text>
+    </g>
+  </g>
+
+  <!-- Links -->
+  <text x="600" y="530" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="14" font-weight="400" fill="#5865F2">
+    github.com/vedant2403664104  •  vedantrathod914@gmail.com
+  </text>
+
+  <!-- Bottom tagline -->
+  <text x="600" y="580" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="300" fill="#484F58">
+    "Code with purpose. Learn with curiosity. Build with empathy."
+  </text>
+</svg>

@@ -1,0 +1,112 @@
+<svg width="520" height="340" viewBox="0 0 520 340" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#161B22;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#0D1117;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#00D4AA;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#00B4D8;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#6DB33F;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="greenGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#6DB33F;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#00D4AA;stop-opacity:1" />
+    </linearGradient>
+    <filter id="cardGlow">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="iconGlow">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <!-- Card background -->
+  <rect width="520" height="340" rx="20" fill="url(#cardBg)" stroke="rgba(0,212,170,0.18)" stroke-width="1.5"/>
+
+  <!-- Top accent bar -->
+  <rect x="0" y="0" width="520" height="5" rx="20 20 0 0" fill="url(#accentGrad)"/>
+
+  <!-- Project icon area -->
+  <circle cx="60" cy="65" r="36" fill="rgba(0,212,170,0.12)" stroke="rgba(0,212,170,0.35)" stroke-width="1.5" filter="url(#iconGlow)"/>
+  <text x="60" y="72" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="24" font-weight="700" fill="#00D4AA">🌾</text>
+
+  <!-- Project title -->
+  <text x="115" y="55" font-family="'JetBrains Mono', monospace" font-size="20" font-weight="700" fill="#FFFFFF">AnajSetu Food Bridge</text>
+
+  <!-- Badge: Full-Stack -->
+  <g transform="translate(115, 70)">
+    <rect x="0" y="0" width="100" height="22" rx="11" fill="rgba(0,212,170,0.12)" stroke="rgba(0,212,170,0.3)" stroke-width="1"/>
+    <text x="50" y="15" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="10" font-weight="600" fill="#00D4AA">Full-Stack</text>
+  </g>
+
+  <!-- Tech badges row 1 -->
+  <g transform="translate(115, 98)" font-family="'JetBrains Mono', monospace" font-size="10" font-weight="600">
+    <g transform="translate(0, 0)">
+      <rect x="0" y="0" width="75" height="22" rx="11" fill="rgba(0,0,0,0.12)" stroke="rgba(255,255,255,0.25)" stroke-width="1"/>
+      <text x="37.5" y="15" text-anchor="middle" fill="#FFFFFF" font-weight="700">Next.js 15</text>
+    </g>
+    <g transform="translate(85, 0)">
+      <rect x="0" y="0" width="95" height="22" rx="11" fill="rgba(49,120,198,0.12)" stroke="rgba(49,120,198,0.3)" stroke-width="1"/>
+      <text x="47.5" y="15" text-anchor="middle" fill="#3178C6">TypeScript</text>
+    </g>
+    <g transform="translate(190, 0)">
+      <rect x="0" y="0" width="95" height="22" rx="11" fill="rgba(109,179,63,0.12)" stroke="rgba(109,179,63,0.3)" stroke-width="1"/>
+      <text x="47.5" y="15" text-anchor="middle" fill="#6DB33F">Spring Boot</text>
+    </g>
+  </g>
+
+  <!-- Tech badges row 2 -->
+  <g transform="translate(115, 126)" font-family="'JetBrains Mono', monospace" font-size="10" font-weight="600">
+    <g transform="translate(0, 0)">
+      <rect x="0" y="0" width="90" height="22" rx="11" fill="rgba(65,105,225,0.12)" stroke="rgba(65,105,225,0.3)" stroke-width="1"/>
+      <text x="45" y="15" text-anchor="middle" fill="#4169E1">PostgreSQL</text>
+    </g>
+    <g transform="translate(100, 0)">
+      <rect x="0" y="0" width="80" height="22" rx="11" fill="rgba(6,182,212,0.12)" stroke="rgba(6,182,212,0.3)" stroke-width="1"/>
+      <text x="40" y="15" text-anchor="middle" fill="#06B6D4">Tailwind CSS</text>
+    </g>
+    <g transform="translate(190, 0)">
+      <rect x="0" y="0" width="70" height="22" rx="11" fill="rgba(0,0,0,0.12)" stroke="rgba(255,255,255,0.25)" stroke-width="1"/>
+      <text x="35" y="15" text-anchor="middle" fill="#FFFFFF" font-weight="700">JWT</text>
+    </g>
+  </g>
+
+  <!-- Description -->
+  <text x="30" y="172" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="300" fill="#8B949E" width="460">
+    A comprehensive food rescue ecosystem connecting donors (restaurants/hotels), NGOs, and delivery partners to reduce food waste and fight hunger.
+  </text>
+
+  <!-- Key features -->
+  <g transform="translate(30, 200)" font-family="'JetBrains Mono', monospace" font-size="11">
+    <text x="0" y="0" font-weight="600" fill="#00D4AA">✨ Key Features</text>
+    <text x="0" y="22" font-weight="300" fill="#8B949E">• Phone-based OTP authentication with JWT tokens</text>
+    <text x="0" y="38" font-weight="300" fill="#8B949E">• Multi-role dashboards: Donor / NGO / Delivery Partner</text>
+    <text x="0" y="54" font-weight="300" fill="#8B949E">• Food listing CRUD with geolocation & expiry tracking</text>
+    <text x="0" y="70" font-weight="300" fill="#8B949E">• Claim → Pickup → Delivery workflow with OTP verification</text>
+    <text x="0" y="86" font-weight="300" fill="#8B949E">• Bidirectional feedback & rating system for trust</text>
+  </g>
+
+  <!-- Stats row -->
+  <g transform="translate(30, 295)" font-family="'JetBrains Mono', monospace">
+    <text x="0" y="0" font-size="15" font-weight="700" fill="#FFFFFF">42</text>
+    <text x="28" y="0" font-size="10" font-weight="300" fill="#8B949E">Stars</text>
+
+    <text x="75" y="0" font-size="15" font-weight="700" fill="#FFFFFF">12</text>
+    <text x="98" y="0" font-size="10" font-weight="300" fill="#8B949E">Forks</text>
+
+    <text x="140" y="0" font-size="15" font-weight="700" fill="#FFFFFF">248</text>
+    <text x="168" y="0" font-size="10" font-weight="300" fill="#8B949E">Commits</text>
+
+    <text x="220" y="0" font-size="13" font-weight="700" fill="#00D4AA">MIT</text>
+    <text x="245" y="0" font-size="10" font-weight="300" fill="#8B949E">License</text>
+  </g>
+
+  <!-- View button -->
+  <g transform="translate(340, 288)">
+    <rect x="0" y="0" width="160" height="38" rx="19" fill="url(#accentGrad)" filter="url(#cardGlow)"/>
+    <text x="80" y="25" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="700" fill="#0D1117">View Repository →</text>
+  </g>
+</svg>
