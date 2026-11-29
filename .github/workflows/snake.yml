@@ -2,42 +2,35 @@ name: Generate Snake Animation
 
 on:
   schedule:
-    # Run daily at 02:30 UTC (avoids peak GitHub Actions load at 00:00)
-    - cron: "30 2 * * *"
+    - cron: "0 0 * * *"  # Daily at midnight UTC
   workflow_dispatch:  # Allow manual trigger
-
-permissions:
-  contents: write  # Required to push the generated SVG
 
 jobs:
   generate:
-    name: Generate Snake SVG
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 10
+    permissions:
+      contents: write
+
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Generate Snake Animation
-        uses: Platane/snk@v3
+      - name: Generate snake animation
+        uses: Platane/snk/svg-only@v3
         with:
           github_user_name: vedant2403664104
           outputs: |
-            ./output/snake.svg
-            ./output/snake-light.svg?color_snake=00D4AA&color_bg=FFFFFF
-            ./output/snake-dark.svg?color_snake=00D4AA&color_bg=0D1117
+            output/snake.svg
+            output/snake-dark.svg
+          color_snake: "00d4aa,5865f2,a855f7"
+          color_head: "ffd700"
+          color_tail: "00d4aa"
 
-      - name: Verify SVG files
+      - name: Commit and push changes
         run: |
-          ls -la output/
-          file output/*.svg
-          head -5 output/snake.svg
-
-      - name: Commit and Push
-        uses: EndBug/add-and-commit@v9
-        with:
-          author_name: github-actions[bot]
-          author_email: github-actions[bot]@users.noreply.github.com
-          message: "🐍 Update snake animation ($(date +'%Y-%m-%d'))"
-          add: "output/*.svg"
-          signoff: false
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add output/snake.svg output/snake-dark.svg
+          git diff --staged --quiet || git commit -m "chore: update snake animation [skip ci]"
+          git push
