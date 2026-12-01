@@ -44,7 +44,7 @@
     <path d="M 1080 200 L 1120 200"><animate attributeName="stroke-dasharray" values="0 40; 40 0; 0 40" dur="4s" repeatCount="indefinite"/></path>
   </g>
   <text x="600" y="125" font-family="'JetBrains Mono', 'Fira Code', 'Consolas', monospace" font-size="48" font-weight="700" fill="url(#textGradient)" text-anchor="middle" dominant-baseline="middle" filter="url(#textGlow)">Vedant Rathod</text>
-  <text x="600" y="175" font-family="'JetBrains Mono', 'Fira Code', 'Consolas', monospace" font-size="18" font-weight="400" fill="url(#subtitleGradient)" text-anchor="middle" dominant-baseline="middle" filter="url(#subtleGlow)">Full-Stack Developer &#8226; Java Specialist &#8226; DSA Practitioner &#8226; Open Source Contributor</text>
+  <text x="600" y="175" font-family="'JetBrains Mono', 'Fira Code', 'Consolas', monospace" font-size="18" font-weight="400" fill="url(#subtitleGradient)" text-anchor="middle" dominant-baseline="middle" filter="url(#subtleGlow)">Full-Stack Developer &#8226; DSA Practitioner &#8226; Open Source Contributor</text>
   <text x="600" y="215" font-family="'JetBrains Mono', 'Fira Code', 'Consolas', monospace" font-size="14" font-weight="300" fill="#8B949E" text-anchor="middle" dominant-baseline="middle" letter-spacing="2">Code with purpose &#183; Learn with curiosity &#183; Build with empathy</text>
   <rect x="400" y="240" width="400" height="1" fill="url(#lineGradient)" opacity="0.5"><animate attributeName="width" values="400;200;400" dur="4s" repeatCount="indefinite"/><animate attributeName="x" values="400;500;400" dur="4s" repeatCount="indefinite"/></rect>
   <g font-family="'JetBrains Mono', 'Fira Code', 'Consolas', monospace" font-size="11" fill="#5865F2" text-anchor="middle" opacity="0.7">
