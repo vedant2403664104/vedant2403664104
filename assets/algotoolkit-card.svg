@@ -23,7 +23,7 @@
     <text x="380" y="250" fill="#00D4AA">Graph Theory</text>
     <text x="510" y="250" fill="#A855F7">Dynamic Prog.</text>
     <text x="650" y="250" fill="#6DB33F">Backtracking</text>
-    <text x="150" y="280" fill="#F7DF1E">Search & Sort</text>
+    <text x="150" y="280" fill="#F7DF1E">Search &amp; Sort</text>
     <text x="280" y="280" fill="#FF6B6B">Trees</text>
     <text x="400" y="280" fill="#06B6D4">Hashing</text>
     <text x="510" y="280" fill="#A855F7">Optimization</text>
@@ -40,8 +40,8 @@
       <text x="505" y="368" fill="#00599C" font-weight="600">Java Implementations</text>
     </a>
     <a href="https://github.com/vedant2403664104/Vedant_51" target="_blank">
-      <rect x="200" y="345" width="200" height="35" rx="6" fill="#ED8B00" opacity="0.2" stroke="#ED8B00" stroke-width="1" x="410"/>
-      <text x="505" y="368" fill="#ED8B00" font-weight="600">C Implementations</text>
+      <rect x="610" y="345" width="180" height="35" rx="6" fill="#ED8B00" opacity="0.2" stroke="#ED8B00" stroke-width="1"/>
+      <text x="700" y="368" fill="#ED8B00" font-weight="600">C Implementations</text>
     </a>
   </g>
 </svg>
