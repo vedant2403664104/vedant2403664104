@@ -1,0 +1,367 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" width="1200" height="520">
+  <defs>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#161B22"/><stop offset="100%" stop-color="#0D1117"/>
+    </linearGradient>
+    <linearGradient id="accentCyan" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00D4AA"/><stop offset="100%" stop-color="#00B4D8"/>
+    </linearGradient>
+    <linearGradient id="accentBlue" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#5865F2"/><stop offset="100%" stop-color="#3B82F6"/>
+    </linearGradient>
+    <linearGradient id="accentPurple" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#A855F7"/><stop offset="100%" stop-color="#8B5CF6"/>
+    </linearGradient>
+    <linearGradient id="accentGreen" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6DB33F"/><stop offset="100%" stop-color="#22C55E"/>
+    </linearGradient>
+    <linearGradient id="accentOrange" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ED8B00"/><stop offset="100%" stop-color="#F97316"/>
+    </linearGradient>
+    <linearGradient id="accentRed" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#DC382D"/><stop offset="100%" stop-color="#EF4444"/>
+    </linearGradient>
+    <filter id="cardGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="8" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="textGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#21262D"/>
+    </pattern>
+    <pattern id="gridFine" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M 20 0 L 0 0 0 20" fill="none" stroke="#21262D" stroke-width="0.3"/>
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="520" fill="#0D1117"/>
+  <rect width="1200" height="520" fill="url(#gridFine)" opacity="0.4"/>
+
+  <!-- Category Cards Row 1: Languages &amp; Frontend/Backend -->
+  <g transform="translate(40, 30)">
+    <!-- Languages Card -->
+    <g filter="url(#cardGlow)">
+      <rect x="0" y="0" width="360" height="220" rx="16" fill="url(#cardBg)" stroke="rgba(0,212,170,0.15)" stroke-width="1.5"/>
+      <rect x="0" y="0" width="360" height="220" rx="16" fill="url(#dots)" opacity="0.5"/>
+      <rect x="0" y="0" width="360" height="4" rx="16 16 0 0" fill="url(#accentOrange)"/>
+
+      <!-- Category Header -->
+      <g transform="translate(20, 30)">
+        <circle cx="0" cy="0" r="18" fill="url(#accentOrange)" opacity="0.15"/>
+        <text x="0" y="5" font-family="'JetBrains Mono', monospace" font-size="16" font-weight="700" fill="url(#accentOrange)" text-anchor="middle" dominant-baseline="middle" filter="url(#textGlow)">☕</text>
+        <text x="45" y="16" font-family="'JetBrains Mono', monospace" font-size="14" font-weight="700" fill="#F0F6FC">LANGUAGES</text>
+        <text x="45" y="32" font-family="'JetBrains Mono', monospace" font-size="10" fill="#8B949E">6 technologies</text>
+      </g>
+
+      <!-- Tech badges -->
+      <g transform="translate(20, 60)" font-family="'JetBrains Mono', monospace" font-size="9" font-weight="600">
+        <g transform="translate(0, 0)">
+          <rect x="0" y="0" width="75" height="26" rx="13" fill="rgba(237,139,0,0.12)" stroke="rgba(237,139,0,0.3)" stroke-width="1"/>
+          <text x="37.5" y="17" text-anchor="middle" fill="#ED8B00">Java 17+</text>
+        </g>
+        <g transform="translate(85, 0)">
+          <rect x="0" y="0" width="95" height="26" rx="13" fill="rgba(247,223,30,0.12)" stroke="rgba(247,223,30,0.3)" stroke-width="1"/>
+          <text x="47.5" y="17" text-anchor="middle" fill="#F7DF1E">JavaScript</text>
+        </g>
+        <g transform="translate(190, 0)">
+          <rect x="0" y="0" width="90" height="26" rx="13" fill="rgba(49,120,198,0.12)" stroke="rgba(49,120,198,0.3)" stroke-width="1"/>
+          <text x="45" y="17" text-anchor="middle" fill="#3178C6">TypeScript</text>
+        </g>
+        <g transform="translate(0, 36)">
+          <rect x="0" y="0" width="50" height="26" rx="13" fill="rgba(0,89,156,0.12)" stroke="rgba(0,89,156,0.3)" stroke-width="1"/>
+          <text x="25" y="17" text-anchor="middle" fill="#00599C">C11</text>
+        </g>
+        <g transform="translate(60, 36)">
+          <rect x="0" y="0" width="65" height="26" rx="13" fill="rgba(0,89,156,0.12)" stroke="rgba(0,89,156,0.3)" stroke-width="1"/>
+          <text x="32.5" y="17" text-anchor="middle" fill="#00599C">C++20</text>
+        </g>
+        <g transform="translate(135, 36)">
+          <rect x="0" y="0" width="75" height="26" rx="13" fill="rgba(55,118,171,0.12)" stroke="rgba(55,118,171,0.3)" stroke-width="1"/>
+          <text x="37.5" y="17" text-anchor="middle" fill="#3776AB">Python</text>
+        </g>
+      </g>
+
+      <!-- Proficiency bars -->
+      <g transform="translate(20, 115)" font-family="'JetBrains Mono', monospace" font-size="9" font-weight="500">
+        <g>
+          <text x="0" y="0" fill="#C9D1D9">Java</text>
+          <text x="300" y="0" fill="#8B949E" text-anchor="end">Expert</text>
+        </g>
+        <rect x="0" y="8" width="260" height="6" rx="3" fill="#21262D"/>
+        <rect x="0" y="8" width="260" height="6" rx="3" fill="url(#accentOrange)">
+          <animate attributeName="width" values="0;260" dur="1.5s" repeatCount="1" fill="freeze"/>
+        </rect>
+
+        <g transform="translate(0, 28)">
+          <text x="0" y="0" fill="#C9D1D9">TypeScript</text>
+          <text x="300" y="0" fill="#8B949E" text-anchor="end">Advanced</text>
+        </g>
+        <rect x="0" y="36" width="260" height="6" rx="3" fill="#21262D"/>
+        <rect x="0" y="36" width="220" height="6" rx="3" fill="url(#accentBlue)">
+          <animate attributeName="width" values="0;220" dur="1.5s" repeatCount="1" fill="freeze"/>
+        </rect>
+
+        <g transform="translate(0, 56)">
+          <text x="0" y="0" fill="#C9D1D9">JavaScript</text>
+          <text x="300" y="0" fill="#8B949E" text-anchor="end">Advanced</text>
+        </g>
+        <rect x="0" y="64" width="260" height="6" rx="3" fill="#21262D"/>
+        <rect x="0" y="64" width="220" height="6" rx="3" fill="#F7DF1E">
+          <animate attributeName="width" values="0;220" dur="1.5s" repeatCount="1" fill="freeze"/>
+        </rect>
+
+        <g transform="translate(0, 84)">
+          <text x="0" y="0" fill="#C9D1D9">C/C++</text>
+          <text x="300" y="0" fill="#8B949E" text-anchor="end">Proficient</text>
+        </g>
+        <rect x="0" y="92" width="260" height="6" rx="3" fill="#21262D"/>
+        <rect x="0" y="92" width="180" height="6" rx="3" fill="#00599C">
+          <animate attributeName="width" values="0;180" dur="1.5s" repeatCount="1" fill="freeze"/>
+        </rect>
+
+        <g transform="translate(0, 112)">
+          <text x="0" y="0" fill="#C9D1D9">Python</text>
+          <text x="300" y="0" fill="#8B949E" text-anchor="end">Intermediate</text>
+        </g>
+        <rect x="0" y="120" width="260" height="6" rx="3" fill="#21262D"/>
+        <rect x="0" y="120" width="140" height="6" rx="3" fill="#3776AB">
+          <animate attributeName="width" values="0;140" dur="1.5s" repeatCount="1" fill="freeze"/>
+        </rect>
+      </g>
+    </g>
+
+    <!-- Frontend &amp; Backend Card -->
+    <g transform="translate(400, 0)" filter="url(#cardGlow)">
+      <rect x="0" y="0" width="360" height="220" rx="16" fill="url(#cardBg)" stroke="rgba(88,101,242,0.15)" stroke-width="1.5"/>
+      <rect x="0" y="0" width="360" height="220" rx="16" fill="url(#dots)" opacity="0.5"/>
+      <rect x="0" y="0" width="360" height="4" rx="16 16 0 0" fill="url(#accentBlue)"/>
+
+      <g transform="translate(20, 30)">
+        <circle cx="0" cy="0" r="18" fill="url(#accentBlue)" opacity="0.15"/>
+        <text x="0" y="5" font-family="'JetBrains Mono', monospace" font-size="16" font-weight="700" fill="url(#accentBlue)" text-anchor="middle" dominant-baseline="middle" filter="url(#textGlow)">⚛</text>
+        <text x="45" y="16" font-family="'JetBrains Mono', monospace" font-size="14" font-weight="700" fill="#F0F6FC">FRONTEND &amp; BACKEND</text>
+        <text x="45" y="32" font-family="'JetBrains Mono', monospace" font-size="10" fill="#8B949E">6 technologies</text>
+      </g>
+
+      <g transform="translate(20, 60)" font-family="'JetBrains Mono', monospace" font-size="9" font-weight="600">
+        <g transform="translate(0, 0)">
+          <rect x="0" y="0" width="80" height="26" rx="13" fill="rgba(97,218,251,0.12)" stroke="rgba(97,218,251,0.3)" stroke-width="1"/>
+          <text x="40" y="17" text-anchor="middle" fill="#61DAFB" font-weight="700">React 19</text>
+        </g>
+        <g transform="translate(90, 0)">
+          <rect x="0" y="0" width="75" height="26" rx="13" fill="rgba(0,0,0,0.12)" stroke="rgba(255,255,255,0.3)" stroke-width="1"/>
+          <text x="37.5" y="17" text-anchor="middle" fill="#FFFFFF" font-weight="700">Next.js 15</text>
+        </g>
+        <g transform="translate(0, 36)">
+          <rect x="0" y="0" width="105" height="26" rx="13" fill="rgba(109,179,63,0.12)" stroke="rgba(109,179,63,0.3)" stroke-width="1"/>
+          <text x="52.5" y="17" text-anchor="middle" fill="#6DB33F">Spring Boot 3</text>
+        </g>
+        <g transform="translate(115, 36)">
+          <rect x="0" y="0" width="80" height="26" rx="13" fill="rgba(51,153,51,0.12)" stroke="rgba(51,153,51,0.3)" stroke-width="1"/>
+          <text x="40" y="17" text-anchor="middle" fill="#339933">Node.js 20</text>
+        </g>
+        <g transform="translate(0, 72)">
+          <rect x="0" y="0" width="95" height="26" rx="13" fill="rgba(0,0,0,0.12)" stroke="rgba(255,255,255,0.3)" stroke-width="1"/>
+          <text x="47.5" y="17" text-anchor="middle" fill="#FFFFFF">Express.js 5</text>
+        </g>
+        <g transform="translate(105, 72)">
+          <rect x="0" y="0" width="95" height="26" rx="13" fill="rgba(6,182,212,0.12)" stroke="rgba(6,182,212,0.3)" stroke-width="1"/>
+          <text x="47.5" y="17" text-anchor="middle" fill="#06B6D4">Tailwind CSS 4</text>
+        </g>
+      </g>
+
+      <g transform="translate(20, 115)" font-family="'JetBrains Mono', monospace" font-size="9" font-weight="500">
+        <g><text x="0" y="0" fill="#C9D1D9">React / Next.js</text><text x="300" y="0" fill="#8B949E" text-anchor="end">Advanced</text></g>
+        <rect x="0" y="8" width="260" height="6" rx="3" fill="#21262D"/>
+        <rect x="0" y="8" width="230" height="6" rx="3" fill="url(#accentBlue)"><animate attributeName="width" values="0;230" dur="1.5s" repeatCount="1" fill="freeze"/></rect>
+
+        <g transform="translate(0, 28)"><text x="0" y="0" fill="#C9D1D9">Spring Boot</text><text x="300" y="0" fill="#8B949E" text-anchor="end">Expert</text></g>
+        <rect x="0" y="36" width="260" height="6" rx="3" fill="#21262D"/>
+        <rect x="0" y="36" width="250" height="6" rx="3" fill="url(#accentGreen)"><animate attributeName="width" values="0;250" dur="1.5s" repeatCount="1" fill="freeze"/></rect>
+
+        <g transform="translate(0, 56)"><text x="0" y="0" fill="#C9D1D9">Node.js / Express</text><text x="300" y="0" fill="#8B949E" text-anchor="end">Advanced</text></g>
+        <rect x="0" y="64" width="260" height="6" rx="3" fill="#21262D"/>
+        <rect x="0" y="64" width="220" height="6" rx="3" fill="#339933"><animate attributeName="width" values="0;220" dur="1.5s" repeatCount="1" fill="freeze"/></rect>
+
+        <g transform="translate(0, 84)"><text x="0" y="0" fill="#C9D1D9">Tailwind CSS</text><text x="300" y="0" fill="#8B949E" text-anchor="end">Advanced</text></g>
+        <rect x="0" y="92" width="260" height="6" rx="3" fill="#21262D"/>
+        <rect x="0" y="92" width="210" height="6" rx="3" fill="#06B6D4"><animate attributeName="width" values="0;210" dur="1.5s" repeatCount="1" fill="freeze"/></rect>
+      </g>
+    </g>
+
+    <!-- Databases &amp; DevOps Card -->
+    <g transform="translate(800, 0)" filter="url(#cardGlow)">
+      <rect x="0" y="0" width="360" height="220" rx="16" fill="url(#cardBg)" stroke="rgba(168,85,247,0.15)" stroke-width="1.5"/>
+      <rect x="0" y="0" width="360" height="220" rx="16" fill="url(#dots)" opacity="0.5"/>
+      <rect x="0" y="0" width="360" height="4" rx="16 16 0 0" fill="url(#accentPurple)"/>
+
+      <g transform="translate(20, 30)">
+        <circle cx="0" cy="0" r="18" fill="url(#accentPurple)" opacity="0.15"/>
+        <text x="0" y="5" font-family="'JetBrains Mono', monospace" font-size="16" font-weight="700" fill="url(#accentPurple)" text-anchor="middle" dominant-baseline="middle" filter="url(#textGlow)">☸</text>
+        <text x="45" y="16" font-family="'JetBrains Mono', monospace" font-size="14" font-weight="700" fill="#F0F6FC">DATABASES &amp; DEVOPS</text>
+        <text x="45" y="32" font-family="'JetBrains Mono', monospace" font-size="10" fill="#8B949E">8 technologies</text>
+      </g>
+
+      <g transform="translate(20, 60)" font-family="'JetBrains Mono', monospace" font-size="9" font-weight="600">
+        <g transform="translate(0, 0)">
+          <rect x="0" y="0" width="80" height="26" rx="13" fill="rgba(71,162,72,0.12)" stroke="rgba(71,162,72,0.3)" stroke-width="1"/>
+          <text x="40" y="17" text-anchor="middle" fill="#47A248">MongoDB</text>
+        </g>
+        <g transform="translate(90, 0)">
+          <rect x="0" y="0" width="95" height="26" rx="13" fill="rgba(65,105,225,0.12)" stroke="rgba(65,105,225,0.3)" stroke-width="1"/>
+          <text x="47.5" y="17" text-anchor="middle" fill="#4169E1">PostgreSQL</text>
+        </g>
+        <g transform="translate(0, 36)">
+          <rect x="0" y="0" width="65" height="26" rx="13" fill="rgba(220,56,45,0.12)" stroke="rgba(220,56,45,0.3)" stroke-width="1"/>
+          <text x="32.5" y="17" text-anchor="middle" fill="#DC382D">Redis</text>
+        </g>
+        <g transform="translate(75, 36)">
+          <rect x="0" y="0" width="75" height="26" rx="13" fill="rgba(36,150,237,0.12)" stroke="rgba(36,150,237,0.3)" stroke-width="1"/>
+          <text x="37.5" y="17" text-anchor="middle" fill="#2496ED">Docker</text>
+        </g>
+        <g transform="translate(160, 36)">
+          <rect x="0" y="0" width="95" height="26" rx="13" fill="rgba(50,108,229,0.12)" stroke="rgba(50,108,229,0.3)" stroke-width="1"/>
+          <text x="47.5" y="17" text-anchor="middle" fill="#326CE5">Kubernetes</text>
+        </g>
+        <g transform="translate(0, 72)">
+          <rect x="0" y="0" width="55" height="26" rx="13" fill="rgba(240,80,50,0.12)" stroke="rgba(240,80,50,0.3)" stroke-width="1"/>
+          <text x="27.5" y="17" text-anchor="middle" fill="#F05032">Git</text>
+        </g>
+        <g transform="translate(65, 72)">
+          <rect x="0" y="0" width="105" height="26" rx="13" fill="rgba(32,136,255,0.12)" stroke="rgba(32,136,255,0.3)" stroke-width="1"/>
+          <text x="52.5" y="17" text-anchor="middle" fill="#2088FF">GitHub Actions</text>
+        </g>
+        <g transform="translate(180, 72)">
+          <rect x="0" y="0" width="65" height="26" rx="13" fill="rgba(0,150,57,0.12)" stroke="rgba(0,150,57,0.3)" stroke-width="1"/>
+          <text x="32.5" y="17" text-anchor="middle" fill="#009639">Nginx</text>
+        </g>
+      </g>
+
+      <g transform="translate(20, 115)" font-family="'JetBrains Mono', monospace" font-size="9" font-weight="500">
+        <g><text x="0" y="0" fill="#C9D1D9">PostgreSQL</text><text x="300" y="0" fill="#8B949E" text-anchor="end">Advanced</text></g>
+        <rect x="0" y="8" width="260" height="6" rx="3" fill="#21262D"/>
+        <rect x="0" y="8" width="230" height="6" rx="3" fill="#4169E1"><animate attributeName="width" values="0;230" dur="1.5s" repeatCount="1" fill="freeze"/></rect>
+
+        <g transform="translate(0, 28)"><text x="0" y="0" fill="#C9D1D9">MongoDB</text><text x="300" y="0" fill="#8B949E" text-anchor="end">Proficient</text></g>
+        <rect x="0" y="36" width="260" height="6" rx="3" fill="#21262D"/>
+        <rect x="0" y="36" width="190" height="6" rx="3" fill="#47A248"><animate attributeName="width" values="0;190" dur="1.5s" repeatCount="1" fill="freeze"/></rect>
+
+        <g transform="translate(0, 56)"><text x="0" y="0" fill="#C9D1D9">Redis</text><text x="300" y="0" fill="#8B949E" text-anchor="end">Proficient</text></g>
+        <rect x="0" y="64" width="260" height="6" rx="3" fill="#21262D"/>
+        <rect x="0" y="64" width="180" height="6" rx="3" fill="#DC382D"><animate attributeName="width" values="0;180" dur="1.5s" repeatCount="1" fill="freeze"/></rect>
+
+        <g transform="translate(0, 84)"><text x="0" y="0" fill="#C9D1D9">Docker / K8s</text><text x="300" y="0" fill="#8B949E" text-anchor="end">Advanced</text></g>
+        <rect x="0" y="92" width="260" height="6" rx="3" fill="#21262D"/>
+        <rect x="0" y="92" width="220" height="6" rx="3" fill="url(#accentPurple)"><animate attributeName="width" values="0;220" dur="1.5s" repeatCount="1" fill="freeze"/></rect>
+
+        <g transform="translate(0, 112)"><text x="0" y="0" fill="#C9D1D9">CI/CD &amp; Git</text><text x="300" y="0" fill="#8B949E" text-anchor="end">Advanced</text></g>
+        <rect x="0" y="120" width="260" height="6" rx="3" fill="#21262D"/>
+        <rect x="0" y="120" width="220" height="6" rx="3" fill="#2088FF"><animate attributeName="width" values="0;220" dur="1.5s" repeatCount="1" fill="freeze"/></rect>
+      </g>
+    </g>
+  </g>
+
+  <!-- Category Cards Row 2: Tools &amp; Practices -->
+  <g transform="translate(40, 270)">
+    <g filter="url(#cardGlow)">
+      <rect x="0" y="0" width="1120" height="220" rx="16" fill="url(#cardBg)" stroke="rgba(168,85,247,0.15)" stroke-width="1.5"/>
+      <rect x="0" y="0" width="1120" height="220" rx="16" fill="url(#dots)" opacity="0.5"/>
+      <rect x="0" y="0" width="1120" height="4" rx="16 16 0 0" fill="url(#accentPurple)"/>
+
+      <g transform="translate(20, 30)">
+        <circle cx="0" cy="0" r="18" fill="url(#accentPurple)" opacity="0.15"/>
+        <text x="0" y="5" font-family="'JetBrains Mono', monospace" font-size="16" font-weight="700" fill="url(#accentPurple)" text-anchor="middle" dominant-baseline="middle" filter="url(#textGlow)">🛠</text>
+        <text x="45" y="16" font-family="'JetBrains Mono', monospace" font-size="14" font-weight="700" fill="#F0F6FC">TOOLS &amp; PRACTICES</text>
+        <text x="45" y="32" font-family="'JetBrains Mono', monospace" font-size="10" fill="#8B949E">8 technologies &amp; methodologies</text>
+      </g>
+
+      <g transform="translate(20, 60)" font-family="'JetBrains Mono', monospace" font-size="9" font-weight="600">
+        <g transform="translate(0, 0)">
+          <rect x="0" y="0" width="90" height="26" rx="13" fill="rgba(0,122,204,0.12)" stroke="rgba(0,122,204,0.3)" stroke-width="1"/>
+          <text x="45" y="17" text-anchor="middle" fill="#007ACC">VS Code</text>
+        </g>
+        <g transform="translate(100, 0)">
+          <rect x="0" y="0" width="105" height="26" rx="13" fill="rgba(0,0,0,0.12)" stroke="rgba(255,255,255,0.3)" stroke-width="1"/>
+          <text x="52.5" y="17" text-anchor="middle" fill="#FFFFFF">IntelliJ IDEA</text>
+        </g>
+        <g transform="translate(215, 0)">
+          <rect x="0" y="0" width="80" height="26" rx="13" fill="rgba(255,108,55,0.12)" stroke="rgba(255,108,55,0.3)" stroke-width="1"/>
+          <text x="40" y="17" text-anchor="middle" fill="#FF6C37">Postman</text>
+        </g>
+        <g transform="translate(305, 0)">
+          <rect x="0" y="0" width="55" height="26" rx="13" fill="rgba(0,0,0,0.12)" stroke="rgba(255,255,255,0.3)" stroke-width="1"/>
+          <text x="27.5" y="17" text-anchor="middle" fill="#FFFFFF" font-weight="700">JWT</text>
+        </g>
+        <g transform="translate(370, 0)">
+          <rect x="0" y="0" width="85" height="26" rx="13" fill="rgba(255,108,55,0.12)" stroke="rgba(255,108,55,0.3)" stroke-width="1"/>
+          <text x="42.5" y="17" text-anchor="middle" fill="#FF6C37">REST API</text>
+        </g>
+        <g transform="translate(465, 0)">
+          <rect x="0" y="0" width="130" height="26" rx="13" fill="rgba(168,85,247,0.12)" stroke="rgba(168,85,247,0.3)" stroke-width="1"/>
+          <text x="65" y="17" text-anchor="middle" fill="#A855F7">MVC Architecture</text>
+        </g>
+        <g transform="translate(0, 36)">
+          <rect x="0" y="0" width="140" height="26" rx="13" fill="rgba(0,212,170,0.12)" stroke="rgba(0,212,170,0.3)" stroke-width="1"/>
+          <text x="70" y="17" text-anchor="middle" fill="#00D4AA">Microservices</text>
+        </g>
+        <g transform="translate(150, 36)">
+          <rect x="0" y="0" width="90" height="26" rx="13" fill="rgba(109,179,63,0.12)" stroke="rgba(109,179,63,0.3)" stroke-width="1"/>
+          <text x="45" y="17" text-anchor="middle" fill="#6DB33F">TDD</text>
+        </g>
+      </g>
+
+      <!-- Description area -->
+      <g transform="translate(20, 110)" font-family="'JetBrains Mono', monospace" font-size="10" fill="#8B949E" line-height="1.6">
+        <text x="0" y="0" font-weight="600" fill="#00D4AA">DEVELOPMENT PHILOSOPHY</text>
+        <text x="0" y="22">Clean architecture • Test-driven development • Container-first deployment</text>
+        <text x="0" y="38">Scalable microservices • API-first design • Observability built-in</text>
+        <text x="0" y="54">Performance optimization • Security by default • Documentation as code</text>
+
+        <text x="0" y="84" font-weight="600" fill="#5865F2">CURRENT EXPLORATIONS</text>
+        <text x="0" y="106">Helm charts &amp; ArgoCD for GitOps • Istio service mesh • Advanced caching strategies</text>
+        <text x="0" y="122">Distributed SQL (CockroachDB) • Query optimization • eBPF observability</text>
+        <text x="0" y="138">Advanced DP patterns • String algorithms (Suffix Array, Aho-Corasick) • Competitive programming</text>
+      </g>
+
+      <!-- Tech radar visualization -->
+      <g transform="translate(800, 50)">
+        <circle cx="0" cy="0" r="100" fill="none" stroke="#21262D" stroke-width="1"/>
+        <circle cx="0" cy="0" r="75" fill="none" stroke="#21262D" stroke-width="1" stroke-dasharray="4,4"/>
+        <circle cx="0" cy="0" r="50" fill="none" stroke="#21262D" stroke-width="1"/>
+        <circle cx="0" cy="0" r="25" fill="none" stroke="#21262D" stroke-width="1" stroke-dasharray="4,4"/>
+        <line x1="-100" y1="0" x2="100" y2="0" stroke="#21262D" stroke-width="0.5"/>
+        <line x1="0" y1="-100" x2="0" y2="100" stroke="#21262D" stroke-width="0.5"/>
+        <line x1="-70.7" y1="-70.7" x2="70.7" y2="70.7" stroke="#21262D" stroke-width="0.5"/>
+        <line x1="70.7" y1="-70.7" x2="-70.7" y2="70.7" stroke="#21262D" stroke-width="0.5"/>
+
+        <!-- Radar data polygon -->
+        <polygon points="0,-85 70.7,-70.7 85,0 70.7,70.7 0,85 -70.7,70.7 -85,0 -70.7,-70.7"
+                 fill="url(#accentCyan)" opacity="0.15" stroke="url(#accentCyan)" stroke-width="2"/>
+
+        <!-- Radar points -->
+        <circle cx="0" cy="-85" r="4" fill="#00D4AA" filter="url(#textGlow)"/>
+        <circle cx="70.7" cy="-70.7" r="4" fill="#5865F2" filter="url(#textGlow)"/>
+        <circle cx="85" cy="0" r="4" fill="#A855F7" filter="url(#textGlow)"/>
+        <circle cx="70.7" cy="70.7" r="4" fill="#6DB33F" filter="url(#textGlow)"/>
+        <circle cx="0" cy="85" r="4" fill="#ED8B00" filter="url(#textGlow)"/>
+        <circle cx="-70.7" cy="70.7" r="4" fill="#06B6D4" filter="url(#textGlow)"/>
+        <circle cx="-85" cy="0" r="4" fill="#DC382D" filter="url(#textGlow)"/>
+        <circle cx="-70.7" cy="-70.7" r="4" fill="#2496ED" filter="url(#textGlow)"/>
+
+        <!-- Labels -->
+        <g font-family="'JetBrains Mono', monospace" font-size="8" font-weight="600" text-anchor="middle" fill="#8B949E">
+          <text x="0" y="-98">Backend</text>
+          <text x="90" y="-80" text-anchor="start">Frontend</text>
+          <text x="100" y="5" text-anchor="start">DevOps</text>
+          <text x="90" y="90" text-anchor="start">Databases</text>
+          <text x="0" y="105">DSA</text>
+          <text x="-100" y="90" text-anchor="end">Tools</text>
+          <text x="-100" y="5" text-anchor="end">Architecture</text>
+          <text x="-90" y="-80" text-anchor="end">Testing</text>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

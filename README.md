@@ -6,11 +6,19 @@
 
 ---
 
+<div align="center">
+
+![Profile Header](assets/profile-header.svg)
+
+</div>
+
+---
+
 ## 👨‍💻 About Me
 
 <table>
 <tr>
-<td width="65%" valign="top">
+<td width="58%" valign="top">
 
 ### **Vedant Rathod**
 **Full-Stack Developer • Java Specialist • DSA Practitioner • Open Source Contributor**
@@ -26,7 +34,9 @@ I'm a passionate software engineer from **Maharashtra, India**, currently pursui
 **📫 Reach Me**: [vedantrathod914@gmail.com](mailto:vedantrathod914@gmail.com)
 
 </td>
-<td width="35%" align="center" valign="top">
+<td width="42%" align="center" valign="top">
+
+<div align="center">
 
 ![Profile Views](https://komarev.com/ghpvc/?username=vedant2403664104&style=for-the-badge&color=00D4AA&label=PROFILE+VIEWS)
 ![GitHub Followers](https://img.shields.io/github/followers/vedant2403664104?style=for-the-badge&color=5865F2&label=FOLLOWERS)
@@ -36,13 +46,30 @@ I'm a passionate software engineer from **Maharashtra, India**, currently pursui
 
 ![Snake Animation](output/snake-dark.svg)
 
+</div>
+
 </td>
 </tr>
 </table>
 
 ---
 
+<div align="center">
+
+![Tech Stack Header](assets/tech-header.svg)
+
+</div>
+
 ## 🛠️ Technology Stack
+
+<div align="center">
+
+![Tech Stack Visualization](assets/tech-stack-visualization.svg)
+
+</div>
+
+<details>
+<summary><b>📋 Detailed Technology Breakdown</b></summary>
 
 ### 💻 Languages
 <div align="center">
@@ -96,7 +123,15 @@ I'm a passionate software engineer from **Maharashtra, India**, currently pursui
 
 </div>
 
+</details>
+
 ---
+
+<div align="center">
+
+![Analytics Header](assets/analytics-header.svg)
+
+</div>
 
 ## 📊 GitHub Analytics
 
@@ -120,6 +155,12 @@ I'm a passionate software engineer from **Maharashtra, India**, currently pursui
 </div>
 
 ---
+
+<div align="center">
+
+![Projects Header](assets/projects-header.svg)
+
+</div>
 
 ## 🏆 Featured Projects
 
@@ -206,6 +247,12 @@ A curated collection of **fundamental Data Structures & Algorithms** implemented
 
 ---
 
+<div align="center">
+
+![Activity Header](assets/activity-header.svg)
+
+</div>
+
 ## 📈 Contribution Activity
 
 <div align="center">
@@ -215,6 +262,12 @@ A curated collection of **fundamental Data Structures & Algorithms** implemented
 </div>
 
 ---
+
+<div align="center">
+
+![Focus Header](assets/focus-header.svg)
+
+</div>
 
 ## 🎯 Current Focus & Learning
 
@@ -233,6 +286,12 @@ A curated collection of **fundamental Data Structures & Algorithms** implemented
 
 ---
 
+<div align="center">
+
+![Connect Header](assets/connect-header.svg)
+
+</div>
+
 ## 🤝 Let's Connect!
 
 <div align="center">
@@ -248,9 +307,7 @@ A curated collection of **fundamental Data Structures & Algorithms** implemented
 
 <div align="center">
 
-### 💭 *"The best way to predict the future is to create it."* — Peter Drucker
-
-![Footer](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,0D1117,00D4AA,5865F2,A855F7&height=120&section=footer&text=Thanks%20for%20visiting!&fontSize=22&fontColor=FFFFFF&animation=fadeIn&fontAlignY=40)
+![Footer](assets/footer.svg)
 
 </div>
 
@@ -269,13 +326,22 @@ This profile README is maintained in the **[vedant2403664104](https://github.com
 - 👁️ **Profile Views** — Live from Komarev API
 
 **Assets:**
-- `assets/hero-banner.svg` — Custom animated hero banner (this file)
+- `assets/hero-banner.svg` — Custom animated hero banner (preserved as-is)
+- `assets/profile-header.svg` — About Me section header
+- `assets/tech-header.svg` — Technology Stack section header
+- `assets/tech-stack-visualization.svg` — Interactive tech stack with proficiency bars & radar
+- `assets/analytics-header.svg` — GitHub Analytics section header
+- `assets/projects-header.svg` — Featured Projects section header
+- `assets/activity-header.svg` — Contribution Activity section header
+- `assets/focus-header.svg` — Current Focus & Learning section header
+- `assets/connect-header.svg` — Let's Connect section header
+- `assets/footer.svg` — Custom animated footer
 - `assets/anajsetu-card.svg` — AnajSetu project card
 - `assets/campusfit-card.svg` — CampusFit project card
 - `assets/algotoolkit-card.svg` — AlgoToolkit project card
 - `assets/social-card.svg` — Social preview card (for sharing)
 - `output/snake.svg` — Daily generated snake animation (dark theme)
 
-**Last Updated:** `2026-11-29` (auto-updated on each commit)
+**Last Updated:** `2026-12-01` (auto-updated on each commit)
 
 </details>
