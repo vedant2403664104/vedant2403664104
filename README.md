@@ -49,7 +49,7 @@ I'm a passionate software engineer from **Maharashtra, India**, currently pursui
 
 <div align="center">
 
-![Vedant's GitHub Stats](https://github-readme-stats.vercel.app/api?username=vedant2403664104&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&custom_title=📈%20GitHub%20Stats&title_color=00D4AA&icon_color=00D4AA&text_color=FFFFFF&bg_color=1A1B27&rank_icon=github)
+![Vedant's GitHub Stats](assets/github-stats.svg)
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=vedant2403664104&layout=compact&theme=tokyonight&hide_border=true&title_color=00D4AA&text_color=FFFFFF&bg_color=1A1B27&custom_title=🗣️%20Most%20Used%20Languages)
 
 </div>
@@ -157,7 +157,7 @@ A curated collection of **fundamental Data Structures & Algorithms** implemented
 
 <div align="center">
 
-![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=vedant2403664104&theme=tokyo-night&hide_border=true&bg_color=1A1B27&color=00D4AA&line=00D4AA&point=FFFFFF&area=true&area_color=00D4AA22)
+![Contribution Graph](assets/contribution-graph.svg)
 
 </div>
 

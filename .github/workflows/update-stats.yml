@@ -1,31 +1,39 @@
-name: Update Profile Stats
+name: Update Profile Analytics
 
 on:
   schedule:
-    # Run every 6 hours to keep stats fresh
-    - cron: "0 */6 * * *"
+    - cron: "17 0 * * *"
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths-ignore:
+      - "assets/github-stats.svg"
+      - "assets/contribution-graph.svg"
 
 permissions:
-  contents: read
+  contents: write
+
+concurrency:
+  group: profile-analytics
+  cancel-in-progress: true
 
 jobs:
-  update-readme:
-    name: Update README with fresh stats
+  generate:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout repository
-        uses: actions/checkout@v4
-
-      - name: Fetch GitHub stats
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Generate SVG cards
+        env:
+          GITHUB_TOKEN: \${{ secrets.GITHUB_TOKEN }}
+        run: python .github/scripts/generate_profile_analytics.py
+      - name: Commit updated SVGs
         run: |
-          # This workflow ensures the dynamic badges in README stay fresh
-          # The badges are served by external services (github-readme-stats, etc.)
-          # which auto-update. This job mainly verifies the repo is active.
-          echo "✅ Profile repository is active"
-          echo "📊 External badge services auto-update on each README render"
-
-      - name: Verify README accessibility
-        run: |
-          curl -sI "https://raw.githubusercontent.com/vedant2403664104/vedant2403664104/main/README.md" | head -1
-          echo "✅ README accessible"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/github-stats.svg assets/contribution-graph.svg
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "chore: refresh profile analytics SVGs"
+          git push
