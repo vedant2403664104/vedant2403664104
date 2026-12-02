@@ -1,347 +1,92 @@
-<div align="center">
-
-![Hero Banner](assets/hero-banner.svg)
-
-</div>
-
----
-
-<div align="center">
-
-![Profile Header](assets/profile-header.svg)
-
-</div>
-
----
-
-## 👨‍💻 About Me
-
-<table>
-<tr>
-<td width="58%" valign="top">
-
-### **Vedant Rathod**
-**Full-Stack Developer • Java Specialist • DSA Practitioner • Open Source Contributor**
-
-I'm a passionate software engineer from **Maharashtra, India**, currently pursuing **IT Engineering** while mastering **Java**, **Spring Boot**, **Full-Stack Development**, and **Data Structures & Algorithms**. I love building scalable applications that solve real-world problems—from food rescue platforms connecting communities to algorithmic toolkits for interview preparation.
-
----
-
-**🎓 Education**: IT Engineering Student  
-**💡 Philosophy**: *Code with purpose, learn with curiosity, build with empathy*  
-**🌱 Currently Exploring**: Spring Boot 3, Next.js 15, Docker & Kubernetes, System Design, Distributed Systems  
-**🤝 Open to**: Internships, Full-time Roles, Open Source Collaborations, Freelance Projects  
-**📫 Reach Me**: [vedantrathod914@gmail.com](mailto:vedantrathod914@gmail.com)
-
-</td>
-<td width="42%" align="center" valign="top">
-
-<div align="center">
-
-![Profile Views](https://komarev.com/ghpvc/?username=vedant2403664104&style=for-the-badge&color=00D4AA&label=PROFILE+VIEWS)
-![GitHub Followers](https://img.shields.io/github/followers/vedant2403664104?style=for-the-badge&color=5865F2&label=FOLLOWERS)
-![GitHub Stars](https://img.shields.io/github/stars/vedant2403664104?style=for-the-badge&color=FFD700&label=STARS)
-
-<br><br>
-
-![Snake Animation](output/snake-dark.svg)
-
-</div>
-
-</td>
-</tr>
-</table>
-
----
-
-<div align="center">
-
-![Tech Stack Header](assets/tech-header.svg)
-
-</div>
-
-## 🛠️ Technology Stack
-
-<div align="center">
-
-![Tech Stack Visualization](assets/tech-stack-visualization.svg)
-
-</div>
-
-<details>
-<summary><b>📋 Detailed Technology Breakdown</b></summary>
-
-### 💻 Languages
-<div align="center">
-
-![Java](https://img.shields.io/badge/Java-17+-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-ES2024-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-5.7-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![C](https://img.shields.io/badge/C-C11-00599C?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-20-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3.12-3776AB?style=for-the-badge&logo=python&logoColor=white)
-
-</div>
-
-### 🌐 Frontend & Backend
-<div align="center">
-
-![React](https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/Next.js-15-000000?style=for-the-badge&logo=next.js&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-3.2-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-20-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-5-000000?style=for-the-badge&logo=express&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-
-</div>
-
-### 🗄️ Databases & DevOps
-<div align="center">
-
-![MongoDB](https://img.shields.io/badge/MongoDB-7-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-16-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-7-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
-![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
-
-</div>
-
-### 🛠️ Tools & Practices
-<div align="center">
-
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellij-idea&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=json-web-tokens&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_API-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![MVC Architecture](https://img.shields.io/badge/MVC-Architecture-A855F7?style=for-the-badge)
-![Microservices](https://img.shields.io/badge/Microservices-Architecture-00D4AA?style=for-the-badge)
-![TDD](https://img.shields.io/badge/TDD-Test_Driven-6DB33F?style=for-the-badge)
-
-</div>
-
-</details>
-
----
-
-<div align="center">
-
-![Analytics Header](assets/analytics-header.svg)
-
-</div>
-
-## 📊 GitHub Analytics
-
-<div align="center">
-
-![Vedant's GitHub Stats](https://github-readme-stats.vercel.app/api?username=vedant2403664104&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&custom_title=📈%20GitHub%20Stats&title_color=00D4AA&icon_color=00D4AA&text_color=FFFFFF&bg_color=1A1B27&rank_icon=github)
-
-</div>
-
-<div align="center">
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=vedant2403664104&layout=compact&theme=tokyonight&hide_border=true&title_color=00D4AA&text_color=FFFFFF&bg_color=1A1B27&custom_title=🗣️%20Most%20Used%20Languages)
-![Streak Stats](https://streak-stats.demolab.com/?user=vedant2403664104&theme=tokyonight&hide_border=true&background=1A1B27&stroke=00D4AA&ring=00D4AA&fire=FF6B6B&currStreakLabel=00D4AA&sideNums=FFFFFF&sideLabels=8B949E)
-
-</div>
-
-<div align="center">
-
-![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=vedant2403664104&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&row=1&column=7)
-
-</div>
-
----
-
-<div align="center">
-
-![Projects Header](assets/projects-header.svg)
-
-</div>
-
-## 🏆 Featured Projects
-
-### 🥇 **AnajSetu Food Bridge** — *Full-Stack Food Rescue Platform*
-
-<div align="center">
-
-![AnajSetu Food Bridge](assets/anajsetu-card.svg)
-
-</div>
-
-**Tech Stack**: `Next.js 15` • `TypeScript` • `Spring Boot 3` • `PostgreSQL 16` • `JWT` • `Tailwind CSS 4` • `Radix UI` • `Docker` • `Redis`
-
-A comprehensive **food rescue ecosystem** connecting donors (restaurants/hotels), NGOs, and delivery partners to reduce food waste and fight hunger. Features role-based dashboards, real-time OTP authentication, food listing management, claim/delivery workflows, and feedback system.
-
-**Key Features:**
-- 🔐 **Phone-based OTP Auth** with JWT tokens — secure, passwordless login
-- 👥 **Multi-role System**: Donor / NGO / Delivery Partner dashboards
-- 📦 **Food Listing CRUD** with quantity tracking, expiry management, geolocation
-- 🚚 **Claim → Pickup → Delivery** workflow with OTP-verified status tracking
-- ⭐ **Feedback & Rating System** for transparency and trust
-- 📱 **Responsive UI** with dark/light theme, toast notifications, accessible components
-- 🐳 **Dockerized** with Nginx reverse proxy, health checks, multi-service orchestration
-
-[![View Repository](https://img.shields.io/badge/View_Repository-AnajSetu--Food--Bridge-00D4AA?style=for-the-badge&logo=github)](https://github.com/vedant2403664104/AnajSetu-Food-Bridge)
-[![View Backend](https://img.shields.io/badge/Spring_Boot-Backend-6DB33F?style=for-the-badge&logo=spring-boot)](https://github.com/vedant2403664104/AnajSetu-Food-Bridge/tree/main/backend)
-[![View Frontend](https://img.shields.io/badge/Next.js-Frontend-000000?style=for-the-badge&logo=next.js)](https://github.com/vedant2403664104/AnajSetu-Food-Bridge/tree/main/frontend)
-
----
-
-### 🥈 **CampusFit** — *Docker & Kubernetes Learning Project*
-
-<div align="center">
-
-![CampusFit](assets/campusfit-card.svg)
-
-</div>
-
-**Tech Stack**: `Node.js` • `Express` • `MongoDB` • `Mongoose` • `Docker` • `Docker Compose` • `Kubernetes` • `Nginx`
-
-A **student registration API** designed as a hands-on Docker and Kubernetes learning exercise. Clean MVC architecture with health checks, input validation, and comprehensive test scripts. Includes `Dockerfile`, `docker-compose.yml`, and complete Kubernetes manifests for deployment practice.
-
-**Key Features:**
-- 🏗️ **MVC Architecture** with controllers, models, routes separation
-- ✅ **Input Validation** with Mongoose schemas (name, membership: Basic/Premium/Elite)
-- 💚 **Health Endpoint** for container orchestration probes
-- 🐳 **Dockerized** with multi-stage builds, non-root user, MongoDB networking
-- ☸️ **K8s Ready**: Deployments (3 replicas), Services, ConfigMaps, Secrets, PVCs, Ingress
-- 🧪 **Test Script** for API endpoint verification
-
-[![View Repository](https://img.shields.io/badge/View_Repository-CampusFit-339933?style=for-the-badge&logo=github)](https://github.com/vedant2403664104/campus-fit)
-[![Docker Hub](https://img.shields.io/badge/Docker-Hub-2496ED?style=for-the-badge&logo=docker)](https://hub.docker.com/r/vedant2403664104/campus-fit)
-[![K8s Manifests](https://img.shields.io/badge/Kubernetes-Manifests-326CE5?style=for-the-badge&logo=kubernetes)](https://github.com/vedant2403664104/campus-fit/tree/main/k8s)
-
----
-
-### 🥉 **AlgoToolkit** — *DSA Implementation Library*
-
-<div align="center">
-
-![AlgoToolkit](assets/algotoolkit-card.svg)
-
-</div>
-
-**Tech Stack**: `Java 17+` • `C11` • `Data Structures` • `Algorithms` • `Graph Theory` • `Dynamic Programming` • `Backtracking`
-
-A curated collection of **fundamental Data Structures & Algorithms** implemented from scratch in Java and C. Covers graph algorithms, tree operations, dynamic programming, and classic problem-solving patterns — ideal for interview prep and conceptual mastery.
-
-**Algorithms Implemented:**
-
-| Category | Implementations |
-|----------|----------------|
-| **Graph Traversal** | BFS, DFS (implied) |
-| **Shortest Path** | Dijkstra, Floyd-Warshall |
-| **Minimum Spanning Tree** | Prim's Algorithm |
-| **Trees** | BST (Insert, Preorder/Inorder/Postorder) |
-| **Backtracking** | N-Queens, Hamiltonian Cycle |
-| **Dynamic Programming** | LCS (Longest Common Subsequence) |
-| **Search & Sort** | Binary Search, Merge Sort |
-| **Optimization** | Optimal Storage on Tapes |
-| **Hashing** | Basic Hash Table Demo |
-
-[![View Repository](https://img.shields.io/badge/View_Repository-AlgoToolkit-ED8B00?style=for-the-badge&logo=github)](https://github.com/vedant2403664104/Vedant_51)
-
----
-
-<div align="center">
-
-![Activity Header](assets/activity-header.svg)
-
-</div>
-
-## 📈 Contribution Activity
-
-<div align="center">
-
-![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=vedant2403664104&theme=tokyo-night&hide_border=true&bg_color=1A1B27&color=00D4AA&line=00D4AA&point=FFFFFF&area=true&area_color=00D4AA22)
-
-</div>
-
----
-
-<div align="center">
-
-![Focus Header](assets/focus-header.svg)
-
-</div>
-
-## 🎯 Current Focus & Learning
-
-<div align="center">
-
-| Area | Current Focus | Next Steps |
-|------|---------------|------------|
-| **Backend** | Spring Boot 3, Spring Security, JPA | Microservices, Event-Driven Architecture |
-| **Frontend** | Next.js 15 App Router, React 19, Server Components | Advanced Patterns, Performance Optimization |
-| **DevOps** | Docker, Kubernetes, GitHub Actions | Helm, ArgoCD, Service Mesh (Istio) |
-| **Databases** | PostgreSQL, Redis, MongoDB | Distributed SQL, Query Optimization |
-| **DSA** | Graph Algorithms, DP, Backtracking | Advanced DP, String Algorithms, Competitive Programming |
-| **System Design** | Scalability, Caching, Load Balancing | Distributed Systems, CAP Theorem, Consistency Patterns |
-
-</div>
-
----
-
-<div align="center">
-
-![Connect Header](assets/connect-header.svg)
-
-</div>
-
-## 🤝 Let's Connect!
-
-<div align="center">
-
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vedantrathod914@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/vedant-rathod)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/vedant2403664104)
-[![Twitter](https://img.shields.io/badge/X-1DA1F2?style=for-the-badge&logo=x&logoColor=white)](https://x.com/vedant_rathod)
-
-</div>
-
----
-
-<div align="center">
-
-![Footer](assets/footer.svg)
-
-</div>
-
----
-
-<details>
-<summary><b>🛠️ Repository Structure & Maintenance</b></summary>
-
-This profile README is maintained in the **[vedant2403664104](https://github.com/vedant2403664104/vedant2403664104)** repository (GitHub's special profile repository).
-
-**Auto-updating elements:**
-- 🐍 **Snake Animation** — Generated daily via GitHub Actions (`.github/workflows/snake.yml`)
-- 📊 **GitHub Stats** — Live from GitHub Readme Stats API
-- 🏆 **Trophies** — Live from GitHub Profile Trophy API
-- 📈 **Contribution Graph** — Live from GitHub Readme Activity Graph API
-- 👁️ **Profile Views** — Live from Komarev API
-
-**Assets:**
-- `assets/hero-banner.svg` — Custom animated hero banner (preserved as-is)
-- `assets/profile-header.svg` — About Me section header
-- `assets/tech-header.svg` — Technology Stack section header
-- `assets/tech-stack-visualization.svg` — Interactive tech stack with proficiency bars & radar
-- `assets/analytics-header.svg` — GitHub Analytics section header
-- `assets/projects-header.svg` — Featured Projects section header
-- `assets/activity-header.svg` — Contribution Activity section header
-- `assets/focus-header.svg` — Current Focus & Learning section header
-- `assets/connect-header.svg` — Let's Connect section header
-- `assets/footer.svg` — Custom animated footer
-- `assets/anajsetu-card.svg` — AnajSetu project card
-- `assets/campusfit-card.svg` — CampusFit project card
-- `assets/algotoolkit-card.svg` — AlgoToolkit project card
-- `assets/social-card.svg` — Social preview card (for sharing)
-- `output/snake.svg` — Daily generated snake animation (dark theme)
-
-**Last Updated:** `2026-12-01` (auto-updated on each commit)
-
-</details>
+PGRpdiBhbGlnbj0iY2VudGVyIj4KCiFbQWJvdXQgTWVdKGFzc2V0cy9jdXN0
+b20tYWJvdXQtaGVhZGVyLnN2ZykKCjwvZGl2PgoKIyDwn5KrIEFib3V0IE1l
+Ogog8J+SqyBBYm91dCBNZTxicj48YnI+LSDwn46TIENvbXB1dGVyIEVuZ2lu
+ZWVyaW5nIFN0dWRlbnQ8YnI+LSDwn5K7IFBhc3Npb25hdGUgYWJvdXQgU29m
+dHdhcmUgRGV2ZWxvcG1lbnQ8YnI+LSDwn5StIEN1cnJlbnRseSB3b3JraW5n
+IG9uIGV4Y2l0aW5nIHByb2plY3RzPGJyPi0g8J+MsSBFeHBsb3JpbmcgbmV3
+IHRlY2hub2xvZ2llcyBhbmQgRGV2T3BzPGJyPi0g8J+knSBPcGVuIHRvIGNv
+bGxhYm9yYXRpb24gYW5kIGxlYXJuaW5nPGJyPi0g8J+SrCBBc2sgbWUgYWJv
+dXQgcHJvZ3JhbW1pbmcsIHdlYiBkZXZlbG9wbWVudCBhbmQgdGVjaG5vbG9n
+eTxicj4tIOKaoSBJIGVuam95IHR1cm5pbmcgaWRlYXMgaW50byByZWFsLXdv
+cmxkIGFwcGxpY2F0aW9ucwoKCjxkaXYgYWxpZ249ImNlbnRlciI+CgohW1Rl
+Y2ggU3RhY2tdKGFzc2V0cy9jdXN0b20tdGVjaC1oZWFkZXIuc3ZnKQoKPC9k
+aXY+CgojIPCfkrsgVGVjaCBTdGFjazoKCiMjIyBMYW5ndWFnZXMKIVtKYXZh
+U2NyaXB0XShodHRwczovL2ltZy5zaGllbGRzLmlvL2JhZGdlL0phdmFTY3Jp
+cHQtRjdERjFFP3N0eWxlPWZvci10aGUtYmFkZ2UmbG9nbz1qYXZhc2NyaXB0
+JmxvZ29Db2xvcj1ibGFjaykKIVtKYXZhXShodHRwczovL2ltZy5zaGllbGRz
+LmlvL2JhZGdlL0phdmEtRUQ4QjAwP3N0eWxlPWZvci10aGUtYmFkZ2UmbG9n
+bz1vcGVuamRrJmxvZ29Db2xvcj13aGl0ZSkKIVtUeXBlU2NyaXB0XShodHRw
+czovL2ltZy5zaGllbGRzLmlvL2JhZGdlL1R5cGVTY3JpcHQtMzE3OEM2P3N0
+eWxlPWZvci10aGUtYmFkZ2UmbG9nbz10eXBlc2NyaXB0JmxvZ29Db2xvcj13
+aGl0ZSkKIVtIVE1MNV0oaHR0cHM6Ly9pbWcuc2hpZWxkcy5pby9iYWRnZS9I
+VE1MNS1FMzRGMjY/c3R5bGU9Zm9yLXRoZS1iYWRnZSZsb2dvPWh0bWw1Jmxv
+Z29Db2xvcj13aGl0ZSkKIVtDXShodHRwczovL2ltZy5zaGllbGRzLmlvL2Jh
+ZGdlL0MtMDA1OTlDP3N0eWxlPWZvci10aGUtYmFkZ2UmbG9nbz1jJmxvZ29D
+b2xvcj13aGl0ZSkKCiMjIyBGcmFtZXdvcmtzICYgQmFja2VuZAohW0V4cHJl
+c3MuanNdKGh0dHBzOi8vaW1nLnNoaWVsZHMuaW8vYmFkZ2UvRXhwcmVzcy5q
+cy00MDRkNTk/c3R5bGU9Zm9yLXRoZS1iYWRnZSZsb2dvPWV4cHJlc3MmbG9n
+b0NvbG9yPTYxREFGQikKIVtGYXN0QVBJXShodHRwczovL2ltZy5zaGllbGRz
+LmlvL2JhZGdlL0Zhc3RBUEktMDA1NTcxP3N0eWxlPWZvci10aGUtYmFkZ2Um
+bG9nbz1mYXN0YXBpJmxvZ29Db2xvcj13aGl0ZSkKIVtOb2RlLmpzXShodHRw
+czovL2ltZy5zaGllbGRzLmlvL2JhZGdlL05vZGUuanMtNkRBNTVGP3N0eWxl
+PWZvci10aGUtYmFkZ2UmbG9nbz1ub2RlZG90anMmbG9nb0NvbG9yPXdoaXRl
+KQohW1NwcmluZ10oaHR0cHM6Ly9pbWcuc2hpZWxkcy5pby9iYWRnZS9TcHJp
+bmctNkRCMzNGP3N0eWxlPWZvci10aGUtYmFkZ2UmbG9nbz1zcHJpbmcmbG9n
+b0NvbG9yPXdoaXRlKQohW0pXVF0oaHR0cHM6Ly9pbWcuc2hpZWxkcy5pby9i
+YWRnZS9KV1QtMDAwMDAwP3N0eWxlPWZvci10aGUtYmFkZ2UmbG9nbz1qc29u
+d2VidG9rZW5zJmxvZ29Db2xvcj13aGl0ZSkKIVtSZWFjdCBSb3V0ZXJdKGh0
+dHBzOi8vaW1nLnNoaWVsZHMuaW8vYmFkZ2UvUmVhY3RfUm91dGVyLUNBNDI0
+NT9zdHlsZT1mb3ItdGhlLWJhZGdlJmxvZ289cmVhY3Ryb3V0ZXImbG9nb0Nv
+bG9yPXdoaXRlKQohW1JlYWN0XShodHRwczovL2ltZy5zaGllbGRzLmlvL2Jh
+ZGdlL1JlYWN0LTIwMjMyYT9zdHlsZT1mb3ItdGhlLWJhZGdlJmxvZ289cmVh
+Y3QmbG9nb0NvbG9yPTYxREFGQikKCiMjIyBEYXRhICYgRGV2T3BzCiFbR2l0
+SHViIEFjdGlvbnNdKGh0dHBzOi8vaW1nLnNoaWVsZHMuaW8vYmFkZ2UvR2l0
+SHViX0FjdGlvbnMtMjY3MUU1P3N0eWxlPWZvci10aGUtYmFkZ2UmbG9nbz1n
+aXRodWJhY3Rpb25zJmxvZ29Db2xvcj13aGl0ZSkKIVtHaXRIdWJdKGh0dHBz
+Oi8vaW1nLnNoaWVsZHMuaW8vYmFkZ2UvR2l0SHViLTEyMTAxMT9zdHlsZT1m
+b3ItdGhlLWJhZGdlJmxvZ289Z2l0aHViJmxvZ29Db2xvcj13aGl0ZSkKIVtN
+eVNRTF0oaHR0cHM6Ly9pbWcuc2hpZWxkcy5pby9iYWRnZS9NeVNRTC00NDc5
+QTE/c3R5bGU9Zm9yLXRoZS1iYWRnZSZsb2dvPW15c3FsJmxvZ29Db2xvcj13
+aGl0ZSkKIVtNb25nb0RCXShodHRwczovL2ltZy5zaGllbGRzLmlvL2JhZGdl
+L01vbmdvREItNGVhOTRiP3N0eWxlPWZvci10aGUtYmFkZ2UmbG9nbz1tb25n
+b2RiJmxvZ29Db2xvcj13aGl0ZSkKIVtSZWRpc10oaHR0cHM6Ly9pbWcuc2hp
+ZWxkcy5pby9iYWRnZS9SZWRpcy1ERDAwMzE/c3R5bGU9Zm9yLXRoZS1iYWRn
+ZSZsb2dvPXJlZGlzJmxvZ29Db2xvcj13aGl0ZSkKIVtQb3N0Z3JlU1FMXSho
+dHRwczovL2ltZy5zaGllbGRzLmlvL2JhZGdlL1Bvc3RncmVTUUwtMzE2MTky
+P3N0eWxlPWZvci10aGUtYmFkZ2UmbG9nbz1wb3N0Z3Jlc3FsJmxvZ29Db2xv
+cj13aGl0ZSkKCgo8ZGl2IGFsaWduPSJjZW50ZXIiPgoKIVtHaXRIdWIgU3Rh
+dHNdKGFzc2V0cy9jdXN0b20tc3RhdHMtaGVhZGVyLnN2ZykKCjwvZGl2PgoK
+PGRpdiBhbGlnbj0iY2VudGVyIj4KCiFbR2l0SHViIFN0YXRzXShodHRwczov
+L2dpdGh1Yi1yZWFkbWUtc3RhdHMudmVyY2VsLmFwcC9hcGk/dXNlcm5hbWU9
+dmVkYW50MjQwMzY2NDEwNCZzaG93X2ljb25zPXRydWUmdGhlbWU9Z2l0aHVi
+X2RhcmsmaGlkZV9ib3JkZXI9dHJ1ZSZpbmNsdWRlX2FsbF9jb21taXRzPXRy
+dWUmY291bnRfcHJpdmF0ZT1mYWxzZSZ0aXRsZV9jb2xvcj0wMEQ0QUEmaWNv
+bl9jb2xvcj0wMEQ0QUEmdGV4dF9jb2xvcj1GRkZGRkYmYmdfY29sb3I9MEQx
+MTE3KQoKIVtUb3AgTGFuZ3VhZ2VzXShodHRwczovL2dpdGh1Yi1yZWFkbWUt
+c3RhdHMudmVyY2VsLmFwcC9hcGkvdG9wLWxhbmdzLz91c2VybmFtZT12ZWRh
+bnQyNDAzNjY0MTA0JmxheW91dD1jb21wYWN0JnRoZW1lPWdpdGh1Yl9kYXJr
+JmhpZGVfYm9yZGVyPXRydWUmdGl0bGVfY29sb3I9MDBENEFBJnRleHRfY29s
+b3I9RkZGRkZGJmJnX2NvbG9yPTBEMTExNykKCiFbU3RyZWFrIFN0YXRzXSho
+dHRwczovL3N0cmVhay1zdGF0cy5kZW1vbGFiLmNvbS8/dXNlcj12ZWRhbnQy
+NDAzNjY0MTA0JnRoZW1lPWdpdGh1Yl9kYXJrJmhpZGVfYm9yZGVyPXRydWUm
+YmFja2dyb3VuZD0wRDExMTcmc3Ryb2tlPTAwRDRBQSZyaW5nPTAwRDRBQSZm
+aXJlPUZGNkI2QiZjdXJyU3RyZWFrTGFiZWw9MDBENEFBKQoKPC9kaXY+Cgoj
+IyDwn4+GIEdpdEh1YiBUcm9waGllcwoKIVtHaXRIdWIgVHJvcGhpZXNdKGh0
+dHBzOi8vZ2l0aHViLXByb2ZpbGUtdHJvcGh5LnZlcmNlbC5hcHAvP3VzZXJu
+YW1lPXZlZGFudDI0MDM2NjQxMDQmdGhlbWU9ZGFyayZuby1mcmFtZT10cnVl
+Jm5vLWJnPXRydWUmbWFyZ2luLXc9NCZyb3c9MSZjb2x1bW49NykKCiMjIyDi
+nI3vuI8gUmFuZG9tIERldiBRdW90ZQoKIVtSYW5kb20gRGV2IFF1b3RlXSho
+dHRwczovL3F1b3Rlcy1naXRodWItcmVhZG1lLnZlcmNlbC5hcHAvYXBpP3R5
+cGU9aG9yaXpvbnRhbCZ0aGVtZT10b2t5b25pZ2h0KQoKIyMjIPCflJ0gVG9w
+IENvbnRyaWJ1dGVkIFJlcG8KCiFbVG9wIENvbnRyaWJ1dGVkIFJlcG9dKGh0
+dHBzOi8vZ2l0aHViLWNvbnRyaWJ1dG9yLXN0YXRzLnZlcmNlbC5hcHAvYXBp
+P3VzZXJuYW1lPXZlZGFudDI0MDM2NjQxMDQmbGltaXQ9NSZ0aGVtZT1kYXJr
+JmNvbWJpbmVfYWxsX3llYXJseV9jb250cmlidXRpb25zPXRydWUpCgoKPGRp
+diBhbGlnbj0iY2VudGVyIj4KCiFbRGl2aWRlcl0oYXNzZXRzL2N1c3RvbS1k
+aXZpZGVyLnN2ZykKCjwvZGl2PgoKPGRpdiBhbGlnbj0iY2VudGVyIj4KCiFb
+TGV0J3MgQ29ubmVjdF0oYXNzZXRzL2Nvbm5lY3QtaGVhZGVyLnN2ZykKCjwv
+ZGl2PgoKWyFbUHJvZmlsZSBWaWV3c10oaHR0cHM6Ly9rb21hcmV2LmNvbS9n
+aHB2Yy8/dXNlcm5hbWU9dmVkYW50MjQwMzY2NDEwNCZzdHlsZT1mb3ItdGhl
+LWJhZGdlJmNvbG9yPTU4NjVGMiZsYWJlbD1QUk9GSUxFK1ZJRVdTKV0oaHR0
+cHM6Ly92aXNpdGNvdW50Lml0c3ZnLmluKQoKPCEtLSBQcm91ZGx5IGNyZWF0
+ZWQgd2l0aCBHUFJNICggaHR0cHM6Ly9ncHJtLml0c3ZnLmluICkgLS0+
