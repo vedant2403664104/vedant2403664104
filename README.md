@@ -1,92 +1,87 @@
-PGRpdiBhbGlnbj0iY2VudGVyIj4KCiFbQWJvdXQgTWVdKGFzc2V0cy9jdXN0
-b20tYWJvdXQtaGVhZGVyLnN2ZykKCjwvZGl2PgoKIyDwn5KrIEFib3V0IE1l
-Ogog8J+SqyBBYm91dCBNZTxicj48YnI+LSDwn46TIENvbXB1dGVyIEVuZ2lu
-ZWVyaW5nIFN0dWRlbnQ8YnI+LSDwn5K7IFBhc3Npb25hdGUgYWJvdXQgU29m
-dHdhcmUgRGV2ZWxvcG1lbnQ8YnI+LSDwn5StIEN1cnJlbnRseSB3b3JraW5n
-IG9uIGV4Y2l0aW5nIHByb2plY3RzPGJyPi0g8J+MsSBFeHBsb3JpbmcgbmV3
-IHRlY2hub2xvZ2llcyBhbmQgRGV2T3BzPGJyPi0g8J+knSBPcGVuIHRvIGNv
-bGxhYm9yYXRpb24gYW5kIGxlYXJuaW5nPGJyPi0g8J+SrCBBc2sgbWUgYWJv
-dXQgcHJvZ3JhbW1pbmcsIHdlYiBkZXZlbG9wbWVudCBhbmQgdGVjaG5vbG9n
-eTxicj4tIOKaoSBJIGVuam95IHR1cm5pbmcgaWRlYXMgaW50byByZWFsLXdv
-cmxkIGFwcGxpY2F0aW9ucwoKCjxkaXYgYWxpZ249ImNlbnRlciI+CgohW1Rl
-Y2ggU3RhY2tdKGFzc2V0cy9jdXN0b20tdGVjaC1oZWFkZXIuc3ZnKQoKPC9k
-aXY+CgojIPCfkrsgVGVjaCBTdGFjazoKCiMjIyBMYW5ndWFnZXMKIVtKYXZh
-U2NyaXB0XShodHRwczovL2ltZy5zaGllbGRzLmlvL2JhZGdlL0phdmFTY3Jp
-cHQtRjdERjFFP3N0eWxlPWZvci10aGUtYmFkZ2UmbG9nbz1qYXZhc2NyaXB0
-JmxvZ29Db2xvcj1ibGFjaykKIVtKYXZhXShodHRwczovL2ltZy5zaGllbGRz
-LmlvL2JhZGdlL0phdmEtRUQ4QjAwP3N0eWxlPWZvci10aGUtYmFkZ2UmbG9n
-bz1vcGVuamRrJmxvZ29Db2xvcj13aGl0ZSkKIVtUeXBlU2NyaXB0XShodHRw
-czovL2ltZy5zaGllbGRzLmlvL2JhZGdlL1R5cGVTY3JpcHQtMzE3OEM2P3N0
-eWxlPWZvci10aGUtYmFkZ2UmbG9nbz10eXBlc2NyaXB0JmxvZ29Db2xvcj13
-aGl0ZSkKIVtIVE1MNV0oaHR0cHM6Ly9pbWcuc2hpZWxkcy5pby9iYWRnZS9I
-VE1MNS1FMzRGMjY/c3R5bGU9Zm9yLXRoZS1iYWRnZSZsb2dvPWh0bWw1Jmxv
-Z29Db2xvcj13aGl0ZSkKIVtDXShodHRwczovL2ltZy5zaGllbGRzLmlvL2Jh
-ZGdlL0MtMDA1OTlDP3N0eWxlPWZvci10aGUtYmFkZ2UmbG9nbz1jJmxvZ29D
-b2xvcj13aGl0ZSkKCiMjIyBGcmFtZXdvcmtzICYgQmFja2VuZAohW0V4cHJl
-c3MuanNdKGh0dHBzOi8vaW1nLnNoaWVsZHMuaW8vYmFkZ2UvRXhwcmVzcy5q
-cy00MDRkNTk/c3R5bGU9Zm9yLXRoZS1iYWRnZSZsb2dvPWV4cHJlc3MmbG9n
-b0NvbG9yPTYxREFGQikKIVtGYXN0QVBJXShodHRwczovL2ltZy5zaGllbGRz
-LmlvL2JhZGdlL0Zhc3RBUEktMDA1NTcxP3N0eWxlPWZvci10aGUtYmFkZ2Um
-bG9nbz1mYXN0YXBpJmxvZ29Db2xvcj13aGl0ZSkKIVtOb2RlLmpzXShodHRw
-czovL2ltZy5zaGllbGRzLmlvL2JhZGdlL05vZGUuanMtNkRBNTVGP3N0eWxl
-PWZvci10aGUtYmFkZ2UmbG9nbz1ub2RlZG90anMmbG9nb0NvbG9yPXdoaXRl
-KQohW1NwcmluZ10oaHR0cHM6Ly9pbWcuc2hpZWxkcy5pby9iYWRnZS9TcHJp
-bmctNkRCMzNGP3N0eWxlPWZvci10aGUtYmFkZ2UmbG9nbz1zcHJpbmcmbG9n
-b0NvbG9yPXdoaXRlKQohW0pXVF0oaHR0cHM6Ly9pbWcuc2hpZWxkcy5pby9i
-YWRnZS9KV1QtMDAwMDAwP3N0eWxlPWZvci10aGUtYmFkZ2UmbG9nbz1qc29u
-d2VidG9rZW5zJmxvZ29Db2xvcj13aGl0ZSkKIVtSZWFjdCBSb3V0ZXJdKGh0
-dHBzOi8vaW1nLnNoaWVsZHMuaW8vYmFkZ2UvUmVhY3RfUm91dGVyLUNBNDI0
-NT9zdHlsZT1mb3ItdGhlLWJhZGdlJmxvZ289cmVhY3Ryb3V0ZXImbG9nb0Nv
-bG9yPXdoaXRlKQohW1JlYWN0XShodHRwczovL2ltZy5zaGllbGRzLmlvL2Jh
-ZGdlL1JlYWN0LTIwMjMyYT9zdHlsZT1mb3ItdGhlLWJhZGdlJmxvZ289cmVh
-Y3QmbG9nb0NvbG9yPTYxREFGQikKCiMjIyBEYXRhICYgRGV2T3BzCiFbR2l0
-SHViIEFjdGlvbnNdKGh0dHBzOi8vaW1nLnNoaWVsZHMuaW8vYmFkZ2UvR2l0
-SHViX0FjdGlvbnMtMjY3MUU1P3N0eWxlPWZvci10aGUtYmFkZ2UmbG9nbz1n
-aXRodWJhY3Rpb25zJmxvZ29Db2xvcj13aGl0ZSkKIVtHaXRIdWJdKGh0dHBz
-Oi8vaW1nLnNoaWVsZHMuaW8vYmFkZ2UvR2l0SHViLTEyMTAxMT9zdHlsZT1m
-b3ItdGhlLWJhZGdlJmxvZ289Z2l0aHViJmxvZ29Db2xvcj13aGl0ZSkKIVtN
-eVNRTF0oaHR0cHM6Ly9pbWcuc2hpZWxkcy5pby9iYWRnZS9NeVNRTC00NDc5
-QTE/c3R5bGU9Zm9yLXRoZS1iYWRnZSZsb2dvPW15c3FsJmxvZ29Db2xvcj13
-aGl0ZSkKIVtNb25nb0RCXShodHRwczovL2ltZy5zaGllbGRzLmlvL2JhZGdl
-L01vbmdvREItNGVhOTRiP3N0eWxlPWZvci10aGUtYmFkZ2UmbG9nbz1tb25n
-b2RiJmxvZ29Db2xvcj13aGl0ZSkKIVtSZWRpc10oaHR0cHM6Ly9pbWcuc2hp
-ZWxkcy5pby9iYWRnZS9SZWRpcy1ERDAwMzE/c3R5bGU9Zm9yLXRoZS1iYWRn
-ZSZsb2dvPXJlZGlzJmxvZ29Db2xvcj13aGl0ZSkKIVtQb3N0Z3JlU1FMXSho
-dHRwczovL2ltZy5zaGllbGRzLmlvL2JhZGdlL1Bvc3RncmVTUUwtMzE2MTky
-P3N0eWxlPWZvci10aGUtYmFkZ2UmbG9nbz1wb3N0Z3Jlc3FsJmxvZ29Db2xv
-cj13aGl0ZSkKCgo8ZGl2IGFsaWduPSJjZW50ZXIiPgoKIVtHaXRIdWIgU3Rh
-dHNdKGFzc2V0cy9jdXN0b20tc3RhdHMtaGVhZGVyLnN2ZykKCjwvZGl2PgoK
-PGRpdiBhbGlnbj0iY2VudGVyIj4KCiFbR2l0SHViIFN0YXRzXShodHRwczov
-L2dpdGh1Yi1yZWFkbWUtc3RhdHMudmVyY2VsLmFwcC9hcGk/dXNlcm5hbWU9
-dmVkYW50MjQwMzY2NDEwNCZzaG93X2ljb25zPXRydWUmdGhlbWU9Z2l0aHVi
-X2RhcmsmaGlkZV9ib3JkZXI9dHJ1ZSZpbmNsdWRlX2FsbF9jb21taXRzPXRy
-dWUmY291bnRfcHJpdmF0ZT1mYWxzZSZ0aXRsZV9jb2xvcj0wMEQ0QUEmaWNv
-bl9jb2xvcj0wMEQ0QUEmdGV4dF9jb2xvcj1GRkZGRkYmYmdfY29sb3I9MEQx
-MTE3KQoKIVtUb3AgTGFuZ3VhZ2VzXShodHRwczovL2dpdGh1Yi1yZWFkbWUt
-c3RhdHMudmVyY2VsLmFwcC9hcGkvdG9wLWxhbmdzLz91c2VybmFtZT12ZWRh
-bnQyNDAzNjY0MTA0JmxheW91dD1jb21wYWN0JnRoZW1lPWdpdGh1Yl9kYXJr
-JmhpZGVfYm9yZGVyPXRydWUmdGl0bGVfY29sb3I9MDBENEFBJnRleHRfY29s
-b3I9RkZGRkZGJmJnX2NvbG9yPTBEMTExNykKCiFbU3RyZWFrIFN0YXRzXSho
-dHRwczovL3N0cmVhay1zdGF0cy5kZW1vbGFiLmNvbS8/dXNlcj12ZWRhbnQy
-NDAzNjY0MTA0JnRoZW1lPWdpdGh1Yl9kYXJrJmhpZGVfYm9yZGVyPXRydWUm
-YmFja2dyb3VuZD0wRDExMTcmc3Ryb2tlPTAwRDRBQSZyaW5nPTAwRDRBQSZm
-aXJlPUZGNkI2QiZjdXJyU3RyZWFrTGFiZWw9MDBENEFBKQoKPC9kaXY+Cgoj
-IyDwn4+GIEdpdEh1YiBUcm9waGllcwoKIVtHaXRIdWIgVHJvcGhpZXNdKGh0
-dHBzOi8vZ2l0aHViLXByb2ZpbGUtdHJvcGh5LnZlcmNlbC5hcHAvP3VzZXJu
-YW1lPXZlZGFudDI0MDM2NjQxMDQmdGhlbWU9ZGFyayZuby1mcmFtZT10cnVl
-Jm5vLWJnPXRydWUmbWFyZ2luLXc9NCZyb3c9MSZjb2x1bW49NykKCiMjIyDi
-nI3vuI8gUmFuZG9tIERldiBRdW90ZQoKIVtSYW5kb20gRGV2IFF1b3RlXSho
-dHRwczovL3F1b3Rlcy1naXRodWItcmVhZG1lLnZlcmNlbC5hcHAvYXBpP3R5
-cGU9aG9yaXpvbnRhbCZ0aGVtZT10b2t5b25pZ2h0KQoKIyMjIPCflJ0gVG9w
-IENvbnRyaWJ1dGVkIFJlcG8KCiFbVG9wIENvbnRyaWJ1dGVkIFJlcG9dKGh0
-dHBzOi8vZ2l0aHViLWNvbnRyaWJ1dG9yLXN0YXRzLnZlcmNlbC5hcHAvYXBp
-P3VzZXJuYW1lPXZlZGFudDI0MDM2NjQxMDQmbGltaXQ9NSZ0aGVtZT1kYXJr
-JmNvbWJpbmVfYWxsX3llYXJseV9jb250cmlidXRpb25zPXRydWUpCgoKPGRp
-diBhbGlnbj0iY2VudGVyIj4KCiFbRGl2aWRlcl0oYXNzZXRzL2N1c3RvbS1k
-aXZpZGVyLnN2ZykKCjwvZGl2PgoKPGRpdiBhbGlnbj0iY2VudGVyIj4KCiFb
-TGV0J3MgQ29ubmVjdF0oYXNzZXRzL2Nvbm5lY3QtaGVhZGVyLnN2ZykKCjwv
-ZGl2PgoKWyFbUHJvZmlsZSBWaWV3c10oaHR0cHM6Ly9rb21hcmV2LmNvbS9n
-aHB2Yy8/dXNlcm5hbWU9dmVkYW50MjQwMzY2NDEwNCZzdHlsZT1mb3ItdGhl
-LWJhZGdlJmNvbG9yPTU4NjVGMiZsYWJlbD1QUk9GSUxFK1ZJRVdTKV0oaHR0
-cHM6Ly92aXNpdGNvdW50Lml0c3ZnLmluKQoKPCEtLSBQcm91ZGx5IGNyZWF0
-ZWQgd2l0aCBHUFJNICggaHR0cHM6Ly9ncHJtLml0c3ZnLmluICkgLS0+
+<div align="center">
+
+![About Me](assets/custom-about-header.svg)
+
+</div>
+
+# 💫 About Me:
+ 💫 About Me<br><br>- 🎓 Computer Engineering Student<br>- 💻 Passionate about Software Development<br>- 🔭 Currently working on exciting projects<br>- 🌱 Exploring new technologies and DevOps<br>- 🤝 Open to collaboration and learning<br>- 💬 Ask me about programming, web development and technology<br>- ⚡ I enjoy turning ideas into real-world applications
+
+
+<div align="center">
+
+![Tech Stack](assets/custom-tech-header.svg)
+
+</div>
+
+# 💻 Tech Stack:
+
+### Languages
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+
+### Frameworks & Backend
+![Express.js](https://img.shields.io/badge/Express.js-404d59?style=for-the-badge&logo=express&logoColor=61DAFB)
+![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-6DA55F?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Spring](https://img.shields.io/badge/Spring-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
+![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
+![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=reactrouter&logoColor=white)
+![React](https://img.shields.io/badge/React-20232a?style=for-the-badge&logo=react&logoColor=61DAFB)
+
+### Data & DevOps
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2671E5?style=for-the-badge&logo=githubactions&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-121011?style=for-the-badge&logo=github&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-4ea94b?style=for-the-badge&logo=mongodb&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DD0031?style=for-the-badge&logo=redis&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+
+
+<div align="center">
+
+![GitHub Stats](assets/custom-stats-header.svg)
+
+</div>
+
+<div align="center">
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=vedant2403664104&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&count_private=false&title_color=00D4AA&icon_color=00D4AA&text_color=FFFFFF&bg_color=0D1117)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=vedant2403664104&layout=compact&theme=github_dark&hide_border=true&title_color=00D4AA&text_color=FFFFFF&bg_color=0D1117)
+
+![Streak Stats](https://streak-stats.demolab.com/?user=vedant2403664104&theme=github_dark&hide_border=true&background=0D1117&stroke=00D4AA&ring=00D4AA&fire=FF6B6B&currStreakLabel=00D4AA)
+
+</div>
+
+## 🏆 GitHub Trophies
+
+![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=vedant2403664104&theme=dark&no-frame=true&no-bg=true&margin-w=4&row=1&column=7)
+
+### ✍️ Random Dev Quote
+
+![Random Dev Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
+
+### 🔝 Top Contributed Repo
+
+![Top Contributed Repo](https://github-contributor-stats.vercel.app/api?username=vedant2403664104&limit=5&theme=dark&combine_all_yearly_contributions=true)
+
+
+<div align="center">
+
+![Divider](assets/custom-divider.svg)
+
+</div>
+
+<div align="center">
+
+![Let's Connect](assets/connect-header.svg)
+
+</div>
+
+[![Profile Views](https://komarev.com/ghpvc/?username=vedant2403664104&style=for-the-badge&color=5865F2&label=PROFILE+VIEWS)](https://visitcount.itsvg.in)
+
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
