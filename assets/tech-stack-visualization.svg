@@ -234,7 +234,7 @@
         <text x="0" y="0" font-weight="600" fill="#F8FAFC">SELECTED PROFICIENCY</text>
 
         <!-- Java - Expert -->
-        <g class="prof-row" transform="translate(0, 28)">
+        <g class="prof-row" transform="translate(0, 22)">
           <text x="0" y="0" fill="#E2E8F0">Java</text>
           <text x="450" y="0" fill="#94A3B8" text-anchor="end">Expert</text>
           <rect x="0" y="10" width="450" height="10" rx="5" fill="url(#trackBg)" stroke="#1E293B" stroke-width="0.5"/>
@@ -245,7 +245,7 @@
         </g>
 
         <!-- TypeScript - Advanced -->
-        <g class="prof-row" transform="translate(0, 62)">
+        <g class="prof-row" transform="translate(0, 52)">
           <text x="0" y="0" fill="#E2E8F0">TypeScript</text>
           <text x="450" y="0" fill="#94A3B8" text-anchor="end">Advanced</text>
           <rect x="0" y="10" width="450" height="10" rx="5" fill="url(#trackBg)" stroke="#1E293B" stroke-width="0.5"/>
@@ -256,7 +256,7 @@
         </g>
 
         <!-- JavaScript - Advanced -->
-        <g class="prof-row" transform="translate(0, 96)">
+        <g class="prof-row" transform="translate(0, 82)">
           <text x="0" y="0" fill="#E2E8F0">JavaScript</text>
           <text x="450" y="0" fill="#94A3B8" text-anchor="end">Advanced</text>
           <rect x="0" y="10" width="450" height="10" rx="5" fill="url(#trackBg)" stroke="#1E293B" stroke-width="0.5"/>
@@ -267,7 +267,7 @@
         </g>
 
         <!-- C/C++ - Proficient -->
-        <g class="prof-row" transform="translate(0, 130)">
+        <g class="prof-row" transform="translate(0, 112)">
           <text x="0" y="0" fill="#E2E8F0">C / C++</text>
           <text x="450" y="0" fill="#94A3B8" text-anchor="end">Proficient</text>
           <rect x="0" y="10" width="450" height="10" rx="5" fill="url(#trackBg)" stroke="#1E293B" stroke-width="0.5"/>
@@ -427,9 +427,9 @@
         </g>
       </g>
 
-      <line x1="24" y1="236" x2="516" y2="236" stroke="#1E293B" stroke-width="1"/>
+      <line x1="24" y1="232" x2="516" y2="232" stroke="#1E293B" stroke-width="1"/>
 
-      <g transform="translate(24, 252)" font-size="11" font-weight="500">
+      <g transform="translate(24, 244)" font-size="11" font-weight="500">
         <text x="0" y="0" font-weight="600" fill="#F8FAFC">SELECTED PROFICIENCY</text>
 
         <!-- PostgreSQL - Advanced -->

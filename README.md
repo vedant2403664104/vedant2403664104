@@ -155,15 +155,6 @@ A curated collection of **fundamental Data Structures & Algorithms** implemented
 
 </div>
 
-<div align="center">
-
-## 📈 Contribution Activity
-
-<img src="assets/contribution-graph.svg" alt="GitHub contribution activity over the last year" width="100%" />
-
-</div>
-
----
 
 <div align="center">
 
@@ -232,7 +223,6 @@ This profile README is maintained in the **[vedant2403664104](https://github.com
 - `assets/tech-stack-visualization.svg` — Live technology stack and public-repository language usage (1200×1040)
 - `assets/analytics-header.svg` — GitHub Analytics section header
 - `assets/projects-header.svg` — Featured Projects section header
-- `assets/activity-header.svg` — Contribution Activity section header
 - `assets/focus-header.svg` — Current Focus & Learning section header
 - `assets/connect-header.svg` — Let's Connect section header
 - `assets/footer.svg` — Custom footer (1200×100)
