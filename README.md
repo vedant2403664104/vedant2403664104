@@ -1,87 +1,245 @@
 <div align="center">
 
-![About Me](assets/custom-about-header.svg)
+![Hero Banner](assets/hero-banner.svg)
 
 </div>
 
-# 💫 About Me:
- 💫 About Me<br><br>- 🎓 Computer Engineering Student<br>- 💻 Passionate about Software Development<br>- 🔭 Currently working on exciting projects<br>- 🌱 Exploring new technologies and DevOps<br>- 🤝 Open to collaboration and learning<br>- 💬 Ask me about programming, web development and technology<br>- ⚡ I enjoy turning ideas into real-world applications
+---
 
+## 👨‍💻 About Me
+
+**Vedant Rathod**  
+**Full-Stack Developer • Java Specialist • DSA Practitioner • Open Source Contributor**
+
+I'm a passionate software engineer from **Maharashtra, India**, currently pursuing **IT Engineering** while mastering **Java**, **Spring Boot**, **Full-Stack Development**, and **Data Structures & Algorithms**. I love building scalable applications that solve real-world problems—from food rescue platforms connecting communities to algorithmic toolkits for interview preparation.
+
+---
+
+**🎓 Education**: IT Engineering Student  
+**💡 Philosophy**: *Code with purpose, learn with curiosity, build with empathy*  
+**🌱 Currently Exploring**: Spring Boot 3, Next.js 15, Docker & Kubernetes, System Design, Distributed Systems  
+**🤝 Open to**: Internships, Full-time Roles, Open Source Collaborations, Freelance Projects  
+**📫 Reach Me**: [vedantrathod914@gmail.com](mailto:vedantrathod914@gmail.com)
+
+---
 
 <div align="center">
 
-![Tech Stack](assets/custom-tech-header.svg)
+![Tech Stack Header](assets/tech-header.svg)
 
 </div>
 
-# 💻 Tech Stack:
-
-### Languages
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-
-### Frameworks & Backend
-![Express.js](https://img.shields.io/badge/Express.js-404d59?style=for-the-badge&logo=express&logoColor=61DAFB)
-![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-6DA55F?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Spring](https://img.shields.io/badge/Spring-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
-![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
-![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=reactrouter&logoColor=white)
-![React](https://img.shields.io/badge/React-20232a?style=for-the-badge&logo=react&logoColor=61DAFB)
-
-### Data & DevOps
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2671E5?style=for-the-badge&logo=githubactions&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-121011?style=for-the-badge&logo=github&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-4ea94b?style=for-the-badge&logo=mongodb&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DD0031?style=for-the-badge&logo=redis&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-
+## 🛠️ Technology Stack
 
 <div align="center">
 
-![GitHub Stats](assets/custom-stats-header.svg)
+![Tech Stack Visualization](assets/tech-stack-visualization.svg)
 
 </div>
+
+---
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=vedant2403664104&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&count_private=false&title_color=00D4AA&icon_color=00D4AA&text_color=FFFFFF&bg_color=0D1117)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=vedant2403664104&layout=compact&theme=github_dark&hide_border=true&title_color=00D4AA&text_color=FFFFFF&bg_color=0D1117)
-
-![Streak Stats](https://streak-stats.demolab.com/?user=vedant2403664104&theme=github_dark&hide_border=true&background=0D1117&stroke=00D4AA&ring=00D4AA&fire=FF6B6B&currStreakLabel=00D4AA)
+![Analytics Header](assets/analytics-header.svg)
 
 </div>
 
-## 🏆 GitHub Trophies
-
-![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=vedant2403664104&theme=dark&no-frame=true&no-bg=true&margin-w=4&row=1&column=7)
-
-### ✍️ Random Dev Quote
-
-![Random Dev Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
-
-### 🔝 Top Contributed Repo
-
-![Top Contributed Repo](https://github-contributor-stats.vercel.app/api?username=vedant2403664104&limit=5&theme=dark&combine_all_yearly_contributions=true)
-
+## 📊 GitHub Analytics
 
 <div align="center">
 
-![Divider](assets/custom-divider.svg)
+![Vedant's GitHub Stats](https://github-readme-stats.vercel.app/api?username=vedant2403664104&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&custom_title=📈%20GitHub%20Stats&title_color=00D4AA&icon_color=00D4AA&text_color=FFFFFF&bg_color=1A1B27&rank_icon=github)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=vedant2403664104&layout=compact&theme=tokyonight&hide_border=true&title_color=00D4AA&text_color=FFFFFF&bg_color=1A1B27&custom_title=🗣️%20Most%20Used%20Languages)
 
 </div>
+
+---
 
 <div align="center">
 
-![Let's Connect](assets/connect-header.svg)
+![Projects Header](assets/projects-header.svg)
 
 </div>
 
-[![Profile Views](https://komarev.com/ghpvc/?username=vedant2403664104&style=for-the-badge&color=5865F2&label=PROFILE+VIEWS)](https://visitcount.itsvg.in)
+## 🏆 Featured Projects
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+### 🥇 **AnajSetu Food Bridge** — *Full-Stack Food Rescue Platform*
+
+<div align="center">
+
+![AnajSetu Food Bridge](assets/anajsetu-card.svg)
+
+</div>
+
+**Tech Stack**: `Next.js 15` • `TypeScript` • `Spring Boot 3` • `PostgreSQL 16` • `JWT` • `Tailwind CSS 4` • `Radix UI` • `Docker` • `Redis`
+
+A comprehensive **food rescue ecosystem** connecting donors (restaurants/hotels), NGOs, and delivery partners to reduce food waste and fight hunger. Features role-based dashboards, real-time OTP authentication, food listing management, claim/delivery workflows, and feedback system.
+
+**Key Features:**
+- 🔐 **Phone-based OTP Auth** with JWT tokens — secure, passwordless login
+- 👥 **Multi-role System**: Donor / NGO / Delivery Partner dashboards
+- 📦 **Food Listing CRUD** with quantity tracking, expiry management, geolocation
+- 🚚 **Claim → Pickup → Delivery** workflow with OTP-verified status tracking
+- ⭐ **Feedback & Rating System** for transparency and trust
+- 📱 **Responsive UI** with dark/light theme, toast notifications, accessible components
+- 🐳 **Dockerized** with Nginx reverse proxy, health checks, multi-service orchestration
+
+[![View Repository](https://img.shields.io/badge/View_Repository-AnajSetu--Food--Bridge-00D4AA?style=for-the-badge&logo=github)](https://github.com/vedant2403664104/AnajSetu-Food-Bridge)
+[![View Backend](https://img.shields.io/badge/Spring_Boot-Backend-6DB33F?style=for-the-badge&logo=spring-boot)](https://github.com/vedant2403664104/AnajSetu-Food-Bridge/tree/main/backend)
+[![View Frontend](https://img.shields.io/badge/Next.js-Frontend-000000?style=for-the-badge&logo=next.js)](https://github.com/vedant2403664104/AnajSetu-Food-Bridge/tree/main/frontend)
+
+---
+
+### 🥈 **CampusFit** — *Docker & Kubernetes Learning Project*
+
+<div align="center">
+
+![CampusFit](assets/campusfit-card.svg)
+
+</div>
+
+**Tech Stack**: `Node.js` • `Express` • `MongoDB` • `Mongoose` • `Docker` • `Docker Compose` • `Kubernetes` • `Nginx`
+
+A **student registration API** designed as a hands-on Docker and Kubernetes learning exercise. Clean MVC architecture with health checks, input validation, and comprehensive test scripts. Includes `Dockerfile`, `docker-compose.yml`, and complete Kubernetes manifests for deployment practice.
+
+**Key Features:**
+- 🏗️ **MVC Architecture** with controllers, models, routes separation
+- ✅ **Input Validation** with Mongoose schemas (name, membership: Basic/Premium/Elite)
+- 💚 **Health Endpoint** for container orchestration probes
+- 🐳 **Dockerized** with multi-stage builds, non-root user, MongoDB networking
+- ☸️ **K8s Ready**: Deployments (3 replicas), Services, ConfigMaps, Secrets, PVCs, Ingress
+- 🧪 **Test Script** for API endpoint verification
+
+[![View Repository](https://img.shields.io/badge/View_Repository-CampusFit-339933?style=for-the-badge&logo=github)](https://github.com/vedant2403664104/campus-fit)
+[![Docker Hub](https://img.shields.io/badge/Docker-Hub-2496ED?style=for-the-badge&logo=docker)](https://hub.docker.com/r/vedant2403664104/campus-fit)
+[![K8s Manifests](https://img.shields.io/badge/Kubernetes-Manifests-326CE5?style=for-the-badge&logo=kubernetes)](https://github.com/vedant2403664104/campus-fit/tree/main/k8s)
+
+---
+
+### 🥉 **AlgoToolkit** — *DSA Implementation Library*
+
+<div align="center">
+
+![AlgoToolkit](assets/algotoolkit-card.svg)
+
+</div>
+
+**Tech Stack**: `Java 17+` • `C11` • `Data Structures` • `Algorithms` • `Graph Theory` • `Dynamic Programming` • `Backtracking`
+
+A curated collection of **fundamental Data Structures & Algorithms** implemented from scratch in Java and C. Covers graph algorithms, tree operations, dynamic programming, and classic problem-solving patterns — ideal for interview prep and conceptual mastery.
+
+**Algorithms Implemented:**
+
+| Category | Implementations |
+|----------|----------------|
+| **Graph Traversal** | BFS, DFS (implied) |
+| **Shortest Path** | Dijkstra, Floyd-Warshall |
+| **Minimum Spanning Tree** | Prim's Algorithm |
+| **Trees** | BST (Insert, Preorder/Inorder/Postorder) |
+| **Backtracking** | N-Queens, Hamiltonian Cycle |
+| **Dynamic Programming** | LCS (Longest Common Subsequence) |
+| **Search & Sort** | Binary Search, Merge Sort |
+| **Optimization** | Optimal Storage on Tapes |
+| **Hashing** | Basic Hash Table Demo |
+
+[![View Repository](https://img.shields.io/badge/View_Repository-AlgoToolkit-ED8B00?style=for-the-badge&logo=github)](https://github.com/vedant2403664104/Vedant_51)
+
+---
+
+<div align="center">
+
+![Activity Header](assets/activity-header.svg)
+
+</div>
+
+## 📈 Contribution Activity
+
+<div align="center">
+
+![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=vedant2403664104&theme=tokyo-night&hide_border=true&bg_color=1A1B27&color=00D4AA&line=00D4AA&point=FFFFFF&area=true&area_color=00D4AA22)
+
+</div>
+
+---
+
+<div align="center">
+
+![Focus Header](assets/focus-header.svg)
+
+</div>
+
+## 🎯 Current Focus & Learning
+
+<div align="center">
+
+| Area | Current Focus | Next Steps |
+|------|---------------|------------|
+| **Backend** | Spring Boot 3, Spring Security, JPA | Microservices, Event-Driven Architecture |
+| **Frontend** | Next.js 15 App Router, React 19, Server Components | Advanced Patterns, Performance Optimization |
+| **DevOps** | Docker, Kubernetes, GitHub Actions | Helm, ArgoCD, Service Mesh (Istio) |
+| **Databases** | PostgreSQL, Redis, MongoDB | Distributed SQL, Query Optimization |
+| **DSA** | Graph Algorithms, DP, Backtracking | Advanced DP, String Algorithms, Competitive Programming |
+| **System Design** | Scalability, Caching, Load Balancing | Distributed Systems, CAP Theorem, Consistency Patterns |
+
+</div>
+
+---
+
+<div align="center">
+
+![Connect Header](assets/connect-header.svg)
+
+</div>
+
+## 🤝 Let's Connect!
+
+<div align="center">
+
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vedantrathod914@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/vedant-rathod)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/vedant2403664104)
+[![Twitter](https://img.shields.io/badge/X-1DA1F2?style=for-the-badge&logo=x&logoColor=white)](https://x.com/vedant_rathod)
+
+</div>
+
+---
+
+<div align="center">
+
+![Footer](assets/footer.svg)
+
+</div>
+
+---
+
+<details>
+<summary><b>🛠️ Repository Structure & Maintenance</b></summary>
+
+This profile README is maintained in the **[vedant2403664104](https://github.com/vedant2403664104/vedant2403664104)** repository (GitHub's special profile repository).
+
+**Auto-updating elements:**
+- 🐍 **Snake Animation** — Generated daily via GitHub Actions (`.github/workflows/snake.yml`)
+- 📊 **GitHub Stats** — Live from GitHub Readme Stats API
+- 📈 **Contribution Graph** — Live from GitHub Readme Activity Graph API
+
+**Assets:**
+- `assets/hero-banner.svg` — Custom hero banner (200px height)
+- `assets/profile-header.svg` — Section header (1200×120, unified design system)
+- `assets/tech-header.svg` — Technology Stack section header
+- `assets/tech-stack-visualization.svg` — Interactive tech stack with proficiency bars (1200×880)
+- `assets/analytics-header.svg` — GitHub Analytics section header
+- `assets/projects-header.svg` — Featured Projects section header
+- `assets/activity-header.svg` — Contribution Activity section header
+- `assets/focus-header.svg` — Current Focus & Learning section header
+- `assets/connect-header.svg` — Let's Connect section header
+- `assets/footer.svg` — Custom footer (1200×100)
+- `assets/anajsetu-card.svg` — AnajSetu project card (1000×420, unified design)
+- `assets/campusfit-card.svg` — CampusFit project card (1000×420, unified design)
+- `assets/algotoolkit-card.svg` — AlgoToolkit project card (1000×420, unified design)
+- `assets/social-card.svg` — Social preview card (for sharing)
+- `output/snake-dark.svg` — Daily generated snake animation (dark theme)
+
+**Last Updated:** `2026-12-02` (auto-updated on each commit)
+
+</details>
