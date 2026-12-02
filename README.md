@@ -74,18 +74,17 @@ I'm an IT Engineering student from **Maharashtra, India**, passionate about buil
 
 </div>
 
-**Tech Stack**: `Next.js 15` • `TypeScript` • `Spring Boot 3` • `PostgreSQL 16` • `JWT` • `Tailwind CSS 4` • `Radix UI` • `Docker` • `Redis`
+**Tech Stack:** `Next.js 16` • `React 19` • `TypeScript` • `Spring Boot 4` • `Java 25` • `MySQL` • `JWT` • `Tailwind CSS 4` • `Radix UI`
 
-A comprehensive **food rescue ecosystem** connecting donors (restaurants/hotels), NGOs, and delivery partners to reduce food waste and fight hunger. Features role-based dashboards, real-time OTP authentication, food listing management, claim/delivery workflows, and feedback system.
+A full-stack food rescue platform built to connect food donors, NGOs, and delivery partners. It brings together a Next.js frontend and a Spring Boot backend for managing food listings and coordinating claims and pickups.
 
 **Key Features:**
-- 🔐 **Phone-based OTP Auth** with JWT tokens — secure, passwordless login
-- 👥 **Multi-role System**: Donor / NGO / Delivery Partner dashboards
-- 📦 **Food Listing CRUD** with quantity tracking, expiry management, geolocation
-- 🚚 **Claim → Pickup → Delivery** workflow with OTP-verified status tracking
-- ⭐ **Feedback & Rating System** for transparency and trust
-- 📱 **Responsive UI** with dark/light theme, toast notifications, accessible components
-- 🐳 **Dockerized** with Nginx reverse proxy, health checks, multi-service orchestration
+- 🔐 **Authentication:** OTP-related user flows and JWT service implementation
+- 👥 **User Interfaces:** Dedicated authentication and dashboard areas
+- 📦 **Food Listings:** Backend endpoints and services for food listing operations
+- 🚚 **Claims & Pickups:** Separate claim and pickup workflows
+- ⭐ **Feedback:** Feedback endpoints and service layer
+- ♻️ **Additional Modules:** Compost, notifications, and payment integrations
 
 [![View Repository](https://img.shields.io/badge/View_Repository-AnajSetu--Food--Bridge-00D4AA?style=for-the-badge&logo=github)](https://github.com/vedant2403664104/AnajSetu-Food-Bridge)
 [![View Backend](https://img.shields.io/badge/Spring_Boot-Backend-6DB33F?style=for-the-badge&logo=spring-boot)](https://github.com/vedant2403664104/AnajSetu-Food-Bridge/tree/main/backend)
@@ -93,7 +92,7 @@ A comprehensive **food rescue ecosystem** connecting donors (restaurants/hotels)
 
 ---
 
-### 🥈 **CampusFit** — *Docker & Kubernetes Learning Project*
+### 🥈 **CampusFit** — *Containerization & Kubernetes Practice Project*
 
 <div align="center">
 
@@ -101,17 +100,18 @@ A comprehensive **food rescue ecosystem** connecting donors (restaurants/hotels)
 
 </div>
 
-**Tech Stack**: `Node.js` • `Express` • `MongoDB` • `Mongoose` • `Docker` • `Docker Compose` • `Kubernetes` • `Nginx`
+**Tech Stack:** `Node.js` • `Express.js` • `MongoDB` • `Mongoose` • `Docker` • `Kubernetes`
 
-A **student registration API** designed as a hands-on Docker and Kubernetes learning exercise. Clean MVC architecture with health checks, input validation, and comprehensive test scripts. Includes `Dockerfile`, `docker-compose.yml`, and complete Kubernetes manifests for deployment practice.
+A student registration REST API built with Express.js and MongoDB. The project uses a separated routes/controllers/models structure and includes containerization and Kubernetes deployment configurations for hands-on DevOps practice.
 
 **Key Features:**
-- 🏗️ **MVC Architecture** with controllers, models, routes separation
-- ✅ **Input Validation** with Mongoose schemas (name, membership: Basic/Premium/Elite)
-- 💚 **Health Endpoint** for container orchestration probes
-- 🐳 **Dockerized** with multi-stage builds, non-root user, MongoDB networking
-- ☸️ **K8s Ready**: Deployments (3 replicas), Services, ConfigMaps, Secrets, PVCs, Ingress
-- 🧪 **Test Script** for API endpoint verification
+- 🏗️ **MVC-style Structure:** Separate routes, controllers, and student model
+- ✅ **Student Registration:** Membership options with request validation
+- 💚 **Health Endpoint:** `GET /health` for application health checks
+- 🐳 **Docker:** Dockerfile for building and running the Node.js application
+- ☸️ **Kubernetes:** Application and MongoDB deployments, services, ConfigMap, Secret, Ingress, and persistent volume claim
+- 📈 **Deployment Configuration:** Two application replicas, resource requests/limits, and readiness/liveness probes
+- 🧪 **API Test Script:** Shell script covering health, registration, validation, and invalid-route responses
 
 [![View Repository](https://img.shields.io/badge/View_Repository-CampusFit-339933?style=for-the-badge&logo=github)](https://github.com/vedant2403664104/campus-fit)
 [![Docker Hub](https://img.shields.io/badge/Docker-Hub-2496ED?style=for-the-badge&logo=docker)](https://hub.docker.com/r/vedant2403664104/campus-fit)
@@ -119,7 +119,7 @@ A **student registration API** designed as a hands-on Docker and Kubernetes lear
 
 ---
 
-### 🥉 **AlgoToolkit** — *DSA Implementation Library*
+### 🥉 **AlgoToolkit** — *Data Structures & Algorithms Collection*
 
 <div align="center">
 
@@ -127,27 +127,25 @@ A **student registration API** designed as a hands-on Docker and Kubernetes lear
 
 </div>
 
-**Tech Stack**: `Java 17+` • `C11` • `Data Structures` • `Algorithms` • `Graph Theory` • `Dynamic Programming` • `Backtracking`
+**Tech Stack:** `Java` • `C` • `Data Structures` • `Algorithms`
 
-A curated collection of **fundamental Data Structures & Algorithms** implemented from scratch in Java and C. Covers graph algorithms, tree operations, dynamic programming, and classic problem-solving patterns — ideal for interview prep and conceptual mastery.
+A collection of data structure and algorithm implementations written in Java and C. The repository includes graph algorithms, tree operations, backtracking problems, dynamic programming, searching, sorting, and a basic hashing example.
 
-**Algorithms Implemented:**
+**Implementations in the repository:**
 
 | Category | Implementations |
 |----------|----------------|
-| **Graph Traversal** | BFS, DFS (implied) |
-| **Shortest Path** | Dijkstra, Floyd-Warshall |
+| **Graph Traversal** | Breadth-First Search (BFS) |
+| **Shortest Path** | Dijkstra's Algorithm, Floyd-Warshall |
 | **Minimum Spanning Tree** | Prim's Algorithm |
-| **Trees** | BST (Insert, Preorder/Inorder/Postorder) |
+| **Trees** | Binary Search Tree (BST) |
 | **Backtracking** | N-Queens, Hamiltonian Cycle |
-| **Dynamic Programming** | LCS (Longest Common Subsequence) |
-| **Search & Sort** | Binary Search, Merge Sort |
+| **Dynamic Programming** | Longest Common Subsequence (LCS) |
+| **Search & Sort** | Search implementation, Merge Sort |
 | **Optimization** | Optimal Storage on Tapes |
-| **Hashing** | Basic Hash Table Demo |
+| **Hashing** | Basic string hash function |
 
 [![View Repository](https://img.shields.io/badge/View_Repository-AlgoToolkit-ED8B00?style=for-the-badge&logo=github)](https://github.com/vedant2403664104/Vedant_51)
-
----
 
 
 
