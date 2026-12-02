@@ -1,46 +1,99 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" width="800" height="400">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 420" width="1000" height="420">
+  <title>CampusFit — Docker &amp; Kubernetes Learning Project</title>
+  <desc>Project card for CampusFit</desc>
+
   <defs>
     <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0D1117"/><stop offset="100%" stop-color="#161B22"/>
+      <stop offset="0%" stop-color="#152036"/>
+      <stop offset="100%" stop-color="#0D1426"/>
     </linearGradient>
-    <linearGradient id="accentGradient" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#339933"/><stop offset="50%" stop-color="#2496ED"/><stop offset="100%" stop-color="#326CE5"/>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10B981"/>
+      <stop offset="50%" stop-color="#06B6D4"/>
+      <stop offset="100%" stop-color="#3B82F6"/>
     </linearGradient>
-    <filter id="glow"><feGaussianBlur stdDeviation="3" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-    <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#21262D"/></pattern>
+    <pattern id="dotsPattern" width="30" height="30" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#1E293B" opacity="0.4"/>
+    </pattern>
+    <symbol id="iconK8s" viewBox="0 0 24 24">
+      <path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+    </symbol>
   </defs>
-  <rect width="800" height="400" rx="16" fill="url(#cardBg)"/>
-  <rect width="800" height="400" rx="16" fill="url(#dots)" opacity="0.5"/>
-  <rect x="0" y="0" width="800" height="4" rx="16 16 0 0" fill="url(#accentGradient)"/>
-  <circle cx="400" cy="80" r="40" fill="url(#accentGradient)" opacity="0.2"/>
-  <text x="400" y="90" font-family="'JetBrains Mono', monospace" font-size="32" font-weight="700" fill="url(#accentGradient)" text-anchor="middle" dominant-baseline="middle" filter="url(#glow)">☸️</text>
-  <text x="400" y="150" font-family="'JetBrains Mono', 'Fira Code', monospace" font-size="28" font-weight="700" fill="#F0F6FC" text-anchor="middle">CampusFit</text>
-  <text x="400" y="185" font-family="'JetBrains Mono', monospace" font-size="13" fill="#8B949E" text-anchor="middle" letter-spacing="1">Docker &amp; Kubernetes Learning Project</text>
-  <line x1="200" y1="210" x2="600" y2="210" stroke="url(#accentGradient)" stroke-width="1" opacity="0.5"/>
-  <g font-family="'JetBrains Mono', monospace" font-size="11" text-anchor="middle">
-    <text x="150" y="250" fill="#339933">Node.js</text>
-    <text x="280" y="250" fill="#000000">Express</text>
-    <text x="400" y="250" fill="#47A248">MongoDB</text>
-    <text x="530" y="250" fill="#2496ED">Docker</text>
-    <text x="650" y="250" fill="#326CE5">Kubernetes</text>
-    <text x="150" y="280" fill="#8B949E">Mongoose</text>
-    <text x="280" y="280" fill="#00D4AA">Nginx</text>
-    <text x="400" y="280" fill="#A855F7">Multi-Stage Build</text>
-    <text x="560" y="280" fill="#6DB33F">Health Checks</text>
-  </g>
-  <text x="400" y="320" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="600" fill="#C9D1D9" text-anchor="middle">🏗️ MVC Architecture  •  ✅ Input Validation  •  💚 Health Endpoint  •  🐳 Docker Compose  •  ☸️ K8s Manifests</text>
-  <g font-family="'JetBrains Mono', monospace" font-size="11" text-anchor="middle">
-    <a href="https://github.com/vedant2403664104/campus-fit" target="_blank">
-      <rect x="100" y="345" width="190" height="35" rx="6" fill="#339933" opacity="0.9"/>
-      <text x="195" y="368" fill="#0D1117" font-weight="600">View Repository</text>
-    </a>
-    <a href="https://hub.docker.com/r/vedant2403664104/campus-fit" target="_blank">
-      <rect x="305" y="345" width="190" height="35" rx="6" fill="#2496ED" opacity="0.2" stroke="#2496ED" stroke-width="1"/>
-      <text x="400" y="368" fill="#2496ED" font-weight="600">Docker Hub</text>
-    </a>
-    <a href="https://github.com/vedant2403664104/campus-fit/tree/main/k8s" target="_blank">
-      <rect x="510" y="345" width="190" height="35" rx="6" fill="#326CE5" opacity="0.2" stroke="#326CE5" stroke-width="1"/>
-      <text x="605" y="368" fill="#326CE5" font-weight="600">K8s Manifests</text>
-    </a>
+
+  <rect width="1000" height="420" rx="16" fill="url(#cardBg)" stroke="#334155" stroke-width="1"/>
+  <rect width="1000" height="420" rx="16" fill="url(#dotsPattern)"/>
+  <rect x="0" y="0" width="1000" height="4" rx="16 16 0 0" fill="url(#accentGrad)"/>
+
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif">
+    <!-- Icon -->
+    <svg x="476" y="36" width="48" height="48" viewBox="0 0 24 24">
+      <use href="#iconK8s" fill="url(#accentGrad)"/>
+    </svg>
+
+    <!-- Title -->
+    <text x="500" y="110" font-size="26" font-weight="700" fill="#F8FAFC" text-anchor="middle">CampusFit</text>
+    <text x="500" y="140" font-size="13" font-weight="400" fill="#94A3B8" text-anchor="middle" letter-spacing="0.5px">Docker &amp; Kubernetes Learning Project</text>
+
+    <!-- Divider -->
+    <line x1="300" y1="160" x2="700" y2="160" stroke="url(#accentGrad)" stroke-width="1" opacity="0.5"/>
+
+    <!-- Tech Stack Tags -->
+    <g font-size="12" font-weight="500" text-anchor="middle">
+      <g transform="translate(180, 200)">
+        <rect x="-40" y="-14" width="80" height="28" rx="6" fill="#339933" opacity="0.15" stroke="#339933" stroke-width="1" stroke-opacity="0.3"/>
+        <text x="0" y="4" fill="#339933">Node.js</text>
+      </g>
+      <g transform="translate(330, 200)">
+        <rect x="-35" y="-14" width="70" height="28" rx="6" fill="#000000" opacity="0.15" stroke="#FFFFFF" stroke-width="1" stroke-opacity="0.3"/>
+        <text x="0" y="4" fill="#FFFFFF">Express</text>
+      </g>
+      <g transform="translate(480, 200)">
+        <rect x="-45" y="-14" width="90" height="28" rx="6" fill="#47A248" opacity="0.15" stroke="#47A248" stroke-width="1" stroke-opacity="0.3"/>
+        <text x="0" y="4" fill="#47A248">MongoDB</text>
+      </g>
+      <g transform="translate(630, 200)">
+        <rect x="-35" y="-14" width="70" height="28" rx="6" fill="#2496ED" opacity="0.15" stroke="#2496ED" stroke-width="1" stroke-opacity="0.3"/>
+        <text x="0" y="4" fill="#2496ED">Docker</text>
+      </g>
+      <g transform="translate(780, 200)">
+        <rect x="-45" y="-14" width="90" height="28" rx="6" fill="#326CE5" opacity="0.15" stroke="#326CE5" stroke-width="1" stroke-opacity="0.3"/>
+        <text x="0" y="4" fill="#326CE5">Kubernetes</text>
+      </g>
+      <g transform="translate(180, 250)">
+        <rect x="-40" y="-14" width="80" height="28" rx="6" fill="#8B949E" opacity="0.15" stroke="#8B949E" stroke-width="1" stroke-opacity="0.3"/>
+        <text x="0" y="4" fill="#8B949E">Mongoose</text>
+      </g>
+      <g transform="translate(330, 250)">
+        <rect x="-35" y="-14" width="70" height="28" rx="6" fill="#00D4AA" opacity="0.15" stroke="#00D4AA" stroke-width="1" stroke-opacity="0.3"/>
+        <text x="0" y="4" fill="#00D4AA">Nginx</text>
+      </g>
+      <g transform="translate(480, 250)">
+        <rect x="-55" y="-14" width="110" height="28" rx="6" fill="#A855F7" opacity="0.15" stroke="#A855F7" stroke-width="1" stroke-opacity="0.3"/>
+        <text x="0" y="4" fill="#A855F7">Multi-Stage Build</text>
+      </g>
+      <g transform="translate(680, 250)">
+        <rect x="-45" y="-14" width="90" height="28" rx="6" fill="#10B981" opacity="0.15" stroke="#10B981" stroke-width="1" stroke-opacity="0.3"/>
+        <text x="0" y="4" fill="#10B981">Health Checks</text>
+      </g>
+    </g>
+
+    <!-- Key Features -->
+    <text x="500" y="295" font-size="12" font-weight="500" fill="#CBD5E1" text-anchor="middle">🏗️ MVC Architecture  •  ✅ Input Validation  •  💚 Health Endpoint  •  🐳 Docker Compose  •  ☸️ K8s Manifests</text>
+
+    <!-- Action Buttons -->
+    <g font-size="12" font-weight="600" text-anchor="middle">
+      <a href="https://github.com/vedant2403664104/campus-fit" target="_blank">
+        <rect x="150" y="320" width="200" height="40" rx="8" fill="url(#accentGrad)"/>
+        <text x="250" y="346" fill="#0A0F1A">View Repository</text>
+      </a>
+      <a href="https://hub.docker.com/r/vedant2403664104/campus-fit" target="_blank">
+        <rect x="400" y="320" width="180" height="40" rx="8" fill="#2496ED" opacity="0.15" stroke="#2496ED" stroke-width="1"/>
+        <text x="490" y="346" fill="#2496ED">Docker Hub</text>
+      </a>
+      <a href="https://github.com/vedant2403664104/campus-fit/tree/main/k8s" target="_blank">
+        <rect x="630" y="320" width="180" height="40" rx="8" fill="#326CE5" opacity="0.15" stroke="#326CE5" stroke-width="1"/>
+        <text x="720" y="346" fill="#326CE5">K8s Manifests</text>
+      </a>
+    </g>
   </g>
 </svg>
