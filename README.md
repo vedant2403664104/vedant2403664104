@@ -21,12 +21,6 @@ I'm an IT Engineering student from **Maharashtra, India**, passionate about buil
 
 ---
 
-**🎓 Education**: IT Engineering Student  
-**💡 Philosophy**: *Code with purpose, learn with curiosity, build with empathy*  
-**🌱 Currently Exploring**: Spring Boot 3, Next.js 15, Docker & Kubernetes, System Design, Distributed Systems  
-**🤝 Open to**: Internships, Full-time Roles, Open Source Collaborations, Freelance Projects  
-**📫 Reach Me**: [vedantrathod914@gmail.com](mailto:vedantrathod914@gmail.com)
-
 ---
 
 <div align="center">
