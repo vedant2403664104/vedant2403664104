@@ -9,6 +9,7 @@ on:
     paths-ignore:
       - "assets/github-stats.svg"
       - "assets/contribution-graph.svg"
+      - "assets/tech-stack-visualization.svg"
 
 permissions:
   contents: write

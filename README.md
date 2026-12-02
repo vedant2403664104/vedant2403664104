@@ -29,11 +29,13 @@ I'm a passionate software engineer from **Maharashtra, India**, currently pursui
 
 </div>
 
-## 🛠️ Technology Stack
-
 <div align="center">
 
-![Tech Stack Visualization](assets/tech-stack-visualization.svg?v=f08aee4)
+## 🛠️ Technology Stack
+
+<img src="assets/tech-stack-visualization.svg" alt="Live technology stack and language usage" width="100%" />
+
+<sub>Language usage is calculated from public repository code and refreshed automatically.</sub>
 
 </div>
 
@@ -153,11 +155,11 @@ A curated collection of **fundamental Data Structures & Algorithms** implemented
 
 </div>
 
-## 📈 Contribution Activity
-
 <div align="center">
 
-![Contribution Graph](assets/contribution-graph.svg)
+## 📈 Contribution Activity
+
+<img src="assets/contribution-graph.svg" alt="GitHub contribution activity over the last year" width="100%" />
 
 </div>
 
@@ -227,7 +229,7 @@ This profile README is maintained in the **[vedant2403664104](https://github.com
 - `assets/hero-banner.svg` — Custom hero banner (200px height)
 - `assets/profile-header.svg` — Section header (1200×120, unified design system)
 - `assets/tech-header.svg` — Technology Stack section header
-- `assets/tech-stack-visualization.svg` — Interactive tech stack with proficiency bars (1200×1040)
+- `assets/tech-stack-visualization.svg` — Live technology stack and public-repository language usage (1200×1040)
 - `assets/analytics-header.svg` — GitHub Analytics section header
 - `assets/projects-header.svg` — Featured Projects section header
 - `assets/activity-header.svg` — Contribution Activity section header
