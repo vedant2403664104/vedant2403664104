@@ -33,7 +33,7 @@ I'm a passionate software engineer from **Maharashtra, India**, currently pursui
 
 <div align="center">
 
-![Tech Stack Visualization](assets/tech-stack-visualization.svg)
+![Tech Stack Visualization](assets/tech-stack-visualization.svg?v=f08aee4)
 
 </div>
 
@@ -227,7 +227,7 @@ This profile README is maintained in the **[vedant2403664104](https://github.com
 - `assets/hero-banner.svg` — Custom hero banner (200px height)
 - `assets/profile-header.svg` — Section header (1200×120, unified design system)
 - `assets/tech-header.svg` — Technology Stack section header
-- `assets/tech-stack-visualization.svg` — Interactive tech stack with proficiency bars (1200×880)
+- `assets/tech-stack-visualization.svg` — Interactive tech stack with proficiency bars (1200×1040)
 - `assets/analytics-header.svg` — GitHub Analytics section header
 - `assets/projects-header.svg` — Featured Projects section header
 - `assets/activity-header.svg` — Contribution Activity section header
