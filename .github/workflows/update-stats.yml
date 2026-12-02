@@ -27,7 +27,7 @@ jobs:
           python-version: "3.x"
       - name: Generate SVG cards
         env:
-          GITHUB_TOKEN: \${{ secrets.GITHUB_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python .github/scripts/generate_profile_analytics.py
       - name: Commit updated SVGs
         run: |
