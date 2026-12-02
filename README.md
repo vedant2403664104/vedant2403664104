@@ -6,12 +6,18 @@
 
 ---
 
-## 👨‍💻 About Me
+## 🌱 About Me
 
 **Vedant Rathod**  
-**Full-Stack Developer • Java Specialist • DSA Practitioner • Open Source Contributor**
+**IT Engineering Student | Java & Spring Boot Developer | Practicing MERN Stack | DSA Enthusiast**
 
-I'm a passionate software engineer from **Maharashtra, India**, currently pursuing **IT Engineering** while mastering **Java**, **Spring Boot**, **Full-Stack Development**, and **Data Structures & Algorithms**. I love building scalable applications that solve real-world problems—from food rescue platforms connecting communities to algorithmic toolkits for interview preparation.
+I'm an IT Engineering student from **Maharashtra, India**, passionate about building useful software and learning by creating real projects. I work with **Java and Spring Boot**, and I'm currently practicing the **MERN stack (MongoDB, Express.js, React, and Node.js)** to grow my full-stack development skills. I also enjoy solving problems with data structures and algorithms and exploring DevOps through hands-on work.
+
+- 🎓 **Education:** IT Engineering
+- 💻 **Core interests:** Backend development, full-stack applications, and DSA
+- 🚀 **Currently learning:** MERN stack, Spring Boot, Docker, Kubernetes, and system design
+- 🤝 **Open to:** Internships, open-source collaboration, and interesting project opportunities
+- 📫 **Reach me:** [vedantrathod914@gmail.com](mailto:vedantrathod914@gmail.com)
 
 ---
 
