@@ -31,7 +31,7 @@ def tech():
   for j,item in enumerate(items):
    px=x+26+(j%3)*164; py=y+90+(j//3)*44
    pills.append(f'<rect x="{px}" y="{py-22}" width="148" height="30" rx="9" fill="{PANEL2}" stroke="{BORDER}"/><text x="{px+74}" y="{py-2}" text-anchor="middle" fill="{COLORS[j%len(COLORS)]}" font-size="12">{html.escape(item)}</text>')
-  cards.append(f'<rect x="{x}" y="{y}" width="540" height="{h}" rx="18" fill="{PANEL}" stroke="{BORDER}"/><rect x="{x}" y="{y}" width="540" height="5" rx="2" fill="{ACCENT}"/><text x="{x+26}" y="{y+48}" fill="{TEXT}" font-size="19" font-weight="700">{title}</text>{"".join(pills)}')
+  cards.append(f'<rect x="{x}" y="{y}" width="540" height="{h}" rx="18" fill="{PANEL}" stroke="{BORDER}"/><rect x="{x}" y="{y}" width="540" height="5" rx="2" fill="{ACCENT}"/><text x="{x+26}" y="{y+48}" fill="{TEXT}" font-size="19" font-weight="700">{html.escape(title)}</text>{"".join(pills)}')
  return f'<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1040" viewBox="0 0 1200 1040"><title>Live Technology Stack and Language Usage</title><rect width="1200" height="1040" rx="22" fill="{BG}"/><text x="50" y="62" fill="{ACCENT}" font-size="30" font-weight="700">TECHNOLOGY STACK</text><text x="50" y="91" fill="{MUTED}" font-size="15">Languages, frameworks, infrastructure and engineering tools</text><rect x="50" y="112" width="1100" height="1" fill="{BORDER}"/>{lc}{"".join(cards)}<text x="50" y="1015" fill="{MUTED}" font-size="11">Percentages show repository code size, not skill level. Updated {today.isoformat()}.</text></svg>'
 def stats():
  items=[("COMMITS",c["totalCommitContributions"],COLORS[0]),("PULL REQUESTS",c["totalPullRequestContributions"],COLORS[1]),("ISSUES",c["totalIssueContributions"],COLORS[2]),("STARS",stars,ACCENT)]; out=[]
