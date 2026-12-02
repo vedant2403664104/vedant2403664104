@@ -149,11 +149,6 @@ A curated collection of **fundamental Data Structures & Algorithms** implemented
 
 ---
 
-<div align="center">
-
-![Activity Header](assets/activity-header.svg)
-
-</div>
 
 
 <div align="center">
@@ -214,7 +209,6 @@ This profile README is maintained in the **[vedant2403664104](https://github.com
 **Auto-updating elements:**
 - 🐍 **Snake Animation** — Generated daily via GitHub Actions (`.github/workflows/snake.yml`)
 - 📊 **GitHub Stats** — Live from GitHub Readme Stats API
-- 📈 **Contribution Graph** — Live from GitHub Readme Activity Graph API
 
 **Assets:**
 - `assets/hero-banner.svg` — Custom hero banner (200px height)
