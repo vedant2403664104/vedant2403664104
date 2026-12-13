@@ -64,8 +64,6 @@ A few projects and collaborations from my build-and-learn journey.
 ## 06 / CONNECT
 
 <div align="center">
-  <a href="https://github.com/vedant2403664104"><img src="assets/social-card.svg" width="100%" alt="GitHub profile and contact links" /></a>
-  <br/>
   <img src="assets/footer-motion.svg" width="100%" alt="Animated build learn deploy repeat footer" />
   <br/>
   <sub>BUILD / LEARN / DEPLOY / REPEAT</sub>
