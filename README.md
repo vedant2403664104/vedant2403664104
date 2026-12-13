@@ -2,6 +2,8 @@
 
 <img src="assets/hero-banner.svg" width="100%" alt="Vedant Rathod — animated developer signal observatory" />
 
+<img src="assets/terminal-card.svg" width="100%" alt="Animated terminal identity card" />
+
 <p>
   <img src="https://komarev.com/ghpvc/?username=vedant2403664104&style=for-the-badge&color=0d1b24&label=PROFILE+SIGNALS" alt="Profile views" />
   <img src="https://img.shields.io/github/followers/vedant2403664104?style=for-the-badge&color=0d1b24&labelColor=0d1b24&logo=github" alt="GitHub followers" />
