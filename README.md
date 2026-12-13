@@ -1,87 +1,92 @@
 <div align="center">
 
-<img src="assets/hero-banner.svg" width="100%" alt="Vedant Rathod — Cyberpunk developer banner" />
+<img src="assets/hero-banner.svg" width="100%" alt="Vedant Rathod — animated neon developer portfolio" />
 
-<a href="https://github.com/vedant2403664104"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=39F5FF&center=true&vCenter=true&width=700&lines=Building+for+the+web.;Learning+MERN+%2B+DevOps.;Exploring+Linux+and+Networking.;Practicing+DSA%2C+one+problem+at+a+time." alt="Animated typing intro" /></a>
+<a href="https://github.com/vedant2403664104"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=2600&pause=850&color=39F5FF&center=true&vCenter=true&width=760&lines=Hello%2C+world.+I'm+Vedant.;Learning+MERN+%2B+DevOps.;Exploring+Linux+and+Networking.;Practicing+DSA.+Building+in+public." alt="Animated typing introduction" /></a>
 
-[![GitHub](https://img.shields.io/badge/GitHub-vedant2403664104-0B1020?style=for-the-badge&logo=github&logoColor=39F5FF)](https://github.com/vedant2403664104)
-[![Profile Views](https://komarev.com/ghpvc/?username=vedant2403664104&style=for-the-badge&color=7C3AED&label=PROFILE+VIEWS)](https://github.com/vedant2403664104)
-
-</div>
-
----
-
-## 01 / WHO AM I?
-
-**Vedant Rathod** · IT Engineering Student
-
-I'm an IT engineering student who enjoys understanding how software is built, shipped, and run. I learn by experimenting with projects, exploring Linux, and solving problems one step at a time.
-
-- 🧩 Building my full-stack foundation with the **MERN stack**
-- ⚙️ Learning **DevOps** through Docker, Kubernetes, and deployment workflows
-- 🐧 Exploring **Linux and Linux networking**
-- 🧠 Consistently practicing **DSA**
-- 🤝 Interested in collaborative projects and learning from the developer community
-
----
-
-## 02 / TECH RADAR
-
-<div align="center">
-
-| FULL-STACK | DEVOPS | SYSTEMS | PROBLEM SOLVING |
-|:---:|:---:|:---:|:---:|
-| MongoDB · Express · React · Node.js | Docker · Kubernetes · GitHub Actions | Linux · Networking | DSA |
-
-<img src="https://skillicons.dev/icons?i=mongodb,express,react,nodejs,docker,kubernetes,linux,bash,git,github&theme=dark" alt="Technologies and tools" />
+<img src="https://komarev.com/ghpvc/?username=vedant2403664104&style=for-the-badge&color=7C3AED&label=VISITORS" alt="Profile visitors" />
+<img src="https://img.shields.io/github/followers/vedant2403664104?style=for-the-badge&color=111827&labelColor=111827&logo=github&label=FOLLOWERS" alt="GitHub followers" />
+<img src="https://img.shields.io/github/stars/vedant2403664104?affiliations=OWNER%2CCOLLABORATOR&style=for-the-badge&color=111827&labelColor=111827&logo=github&label=STARS" alt="GitHub stars" />
 
 </div>
 
 ---
 
-## 03 / SELECTED BUILDS
+<div align="center">
+<img src="assets/terminal-card.svg" width="100%" alt="Animated terminal identity card" />
+</div>
+
+## 01 // ABOUT ME
+
+I'm **Vedant Rathod**, an IT engineering student interested in how software is built, deployed, and operated. I learn by building projects, experimenting with Linux, and solving problems step by step.
+
+- ◈ Learning **MERN Stack** for full-stack development
+- ◈ Exploring **DevOps**, containers, CI/CD, and deployment
+- ◈ Learning **Linux & Linux Networking**
+- ◈ Practicing **DSA**
+- ◈ Interested in building useful projects and understanding the systems behind them
+
+## 02 // THE TOOLKIT
 
 <div align="center">
 
-<a href="https://github.com/vedant2403664104/Infra_Plus"><img src="https://github-readme-stats.vercel.app/api/pin/?username=vedant2403664104&repo=Infra_Plus&theme=tokyonight&hide_border=true&bg_color=080D1A&title_color=39F5FF&icon_color=9B8CFF" alt="Infra Plus repository card" /></a>
-<a href="https://github.com/vedant2403664104/campus-fit"><img src="https://github-readme-stats.vercel.app/api/pin/?username=vedant2403664104&repo=campus-fit&theme=tokyonight&hide_border=true&bg_color=080D1A&title_color=39F5FF&icon_color=9B8CFF" alt="CampusFit repository card" /></a>
-<a href="https://github.com/vedant2403664104/Vedant_51"><img src="https://github-readme-stats.vercel.app/api/pin/?username=vedant2403664104&repo=Vedant_51&theme=tokyonight&hide_border=true&bg_color=080D1A&title_color=39F5FF&icon_color=9B8CFF" alt="AlgoToolkit repository card" /></a>
+<img src="assets/tech-radar.svg" width="100%" alt="Animated technology radar" />
+
+<img src="https://skillicons.dev/icons?i=mongodb,express,react,nodejs,docker,kubernetes,linux,bash,git,github&theme=dark" alt="MERN, DevOps, Linux and development tools" />
 
 </div>
 
-- **[Infra_Plus](https://github.com/vedant2403664104/Infra_Plus)** — An evolving project; explore the repository for its current implementation.
-- **[CampusFit](https://github.com/vedant2403664104/campus-fit)** — Student registration API with Docker and Kubernetes practice.
-- **[AlgoToolkit](https://github.com/vedant2403664104/Vedant_51)** — DSA implementations and algorithm practice.
+## 03 // PROJECT EXHIBITION
 
----
-
-## 04 / LIVE GITHUB SIGNAL
+*A selection of repositories from my build-and-learn journey.*
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=vedant2403664104&show_icons=true&hide_border=true&bg_color=080D1A&title_color=39F5FF&icon_color=9B8CFF&text_color=C9D5E8&rank_icon=github" alt="GitHub statistics" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vedant2403664104&layout=compact&hide_border=true&bg_color=080D1A&title_color=39F5FF&text_color=C9D5E8" alt="Most used languages" />
-
-<img src="https://streak-stats.demolab.com?user=vedant2403664104&theme=tokyonight&hide_border=true&background=080D1A&ring=39F5FF&fire=9B8CFF&currStreakLabel=39F5FF" alt="GitHub contribution streak" />
-
-### CONTRIBUTION TRAIL
-
-<img src="output/snake.svg" alt="Animated contribution snake" width="100%" />
+<a href="https://github.com/vedant2403664104/Infra_Plus"><img src="assets/infra-card.svg" width="49%" alt="InfraPulse project card" /></a>
+<a href="https://github.com/vedant2403664104/campus-fit"><img src="assets/campus-card.svg" width="49%" alt="CampusFit project card" /></a>
+<a href="https://github.com/vedant2403664104/AnajSetu-Food-Bridge"><img src="assets/anajsetu-card.svg" width="49%" alt="AnajSetu project card" /></a>
+<a href="https://github.com/vedant2403664104/Vedant_51"><img src="assets/algo-card.svg" width="49%" alt="DSA practice project card" /></a>
 
 </div>
 
----
+| PROJECT | WHAT IT IS |
+|:--|:--|
+| [InfraPulse](https://github.com/vedant2403664104/Infra_Plus) | Early-stage infrastructure monitoring platform; architecture and MVP scope are defined, implementation is in progress. |
+| [CampusFit](https://github.com/vedant2403664104/campus-fit) | Node.js student-registration application used to learn Docker and container networking. |
+| [AnajSetu — Food Bridge](https://github.com/vedant2403664104/AnajSetu-Food-Bridge) | Food-bridge project repository. |
+| [DSA Practice](https://github.com/vedant2403664104/Vedant_51) | Algorithm and problem-solving practice. |
 
-## 05 / CONNECT
+## 04 // GITHUB TELEMETRY
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-Profile-111827?style=for-the-badge&logo=github)](https://github.com/vedant2403664104)
-[![Email](https://img.shields.io/badge/Email-Contact-111827?style=for-the-badge&logo=gmail&logoColor=EA4335)](mailto:vedantrathod914@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-111827?style=for-the-badge&logo=linkedin&logoColor=0A66C2)](https://linkedin.com/in/vedant-rathod)
+<img src="https://github-readme-stats.vercel.app/api?username=vedant2403664104&show_icons=true&hide_border=true&bg_color=080D1A&title_color=39F5FF&icon_color=9B8CFF&text_color=C9D5E8&rank_icon=github" height="175" alt="GitHub statistics" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vedant2403664104&layout=compact&hide_border=true&bg_color=080D1A&title_color=39F5FF&text_color=C9D5E8" height="175" alt="Most used languages" />
 
-<img src="assets/footer-motion.svg" width="100%" alt="Animated neon footer" />
+<img src="https://streak-stats.demolab.com?user=vedant2403664104&theme=tokyonight&hide_border=true&background=080D1A&ring=39F5FF&fire=9B8CFF&currStreakLabel=39F5FF" width="80%" alt="GitHub contribution streak" />
 
-<sub>⚡ Learning in public. Building one commit at a time.</sub>
+</div>
+
+## 05 // CONTRIBUTION MATRIX
+
+<div align="center">
+
+<img src="output/snake.svg" width="100%" alt="Animated contribution snake generated by GitHub Actions" />
+
+<sub>Contribution animation is generated and refreshed by the profile repository's GitHub Actions workflow.</sub>
+
+</div>
+
+## 06 // TRANSMISSION
+
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-101827?style=for-the-badge&logo=github&logoColor=39F5FF)](https://github.com/vedant2403664104)
+
+<img src="assets/footer-motion.svg" width="100%" alt="Animated neon transmission footer" />
+
+**LEARN // BUILD // DEBUG // REPEAT**
+
+<sub>Thanks for stopping by. Have a great day!</sub>
 
 </div>
