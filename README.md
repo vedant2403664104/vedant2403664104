@@ -54,12 +54,14 @@ A few projects and collaborations from my build-and-learn journey.
   <img src="https://streak-stats.demolab.com?user=vedant2403664104&theme=transparent&hide_border=true&background=080d12&ring=45e5eb&fire=5cf0a6&currStreakLabel=45e5eb" width="80%" alt="Contribution streak" />
 </div>
 
-## 05 // CONTRIBUTION MATRIX
+## 05 // LIVE CONTRIBUTION MATRIX
 
 <div align="center">
-  <img src="assets/contribution-matrix.svg" width="100%" alt="Animated contribution-style matrix. Animated visual; GitHub contribution totals are shown in the official activity graph below." />
+  <img src="output/snake.svg" width="100%" alt="Animated contribution graph generated from my real GitHub contribution calendar" />
   <br/>
-  <a href="https://github.com/vedant2403664104?tab=overview&from=2026-01-01&to=2026-12-31">OPEN LIVE GITHUB CONTRIBUTION HISTORY →</a>
+  <sub>Real GitHub contribution data • animated daily by GitHub Actions</sub>
+  <br/>
+  <a href="https://github.com/vedant2403664104?tab=overview">OPEN THE ORIGINAL GITHUB CONTRIBUTION CALENDAR →</a>
   <br/><br/>
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=vedant2403664104&bg_color=080d12&color=45e5eb&line=5cf0a6&point=ffffff&area=true&hide_border=true" width="100%" alt="GitHub activity graph" />
 </div>
