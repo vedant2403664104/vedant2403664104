@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300" role="img" aria-labelledby="title desc">
+<title id="title">Contribution Airstrike — arcade mode</title>
+<desc id="desc">A neon fighter jet sweeps across a dark arcade-style contribution grid, firing glowing rounds that trigger pixel explosions.</desc>
+<defs>
+  <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#07111d"/><stop offset="1" stop-color="#03070d"/></linearGradient>
+  <linearGradient id="jet" x2="1" y2="1"><stop stop-color="#f5fbff"/><stop offset=".45" stop-color="#55e9f2"/><stop offset="1" stop-color="#1686a8"/></linearGradient>
+  <filter id="glow"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <pattern id="grid" width="18" height="18" patternUnits="userSpaceOnUse"><path d="M18 0H0V18" fill="none" stroke="#173044" stroke-width=".6"/></pattern>
+</defs>
+<rect width="1000" height="300" rx="16" fill="url(#bg)"/>
+<rect x="1" y="1" width="998" height="298" rx="15" fill="url(#grid)" stroke="#1c4054"/>
+<text x="28" y="34" fill="#5ce8ef" font-family="monospace" font-size="13" letter-spacing="3">CONTRIBUTION AIRSTRIKE</text>
+<text x="970" y="34" text-anchor="end" fill="#7895a8" font-family="monospace" font-size="10">MISSION 01 // ARCADE SIMULATION</text>
+<!-- contribution-style pixel field -->
+<g id="pixels">
+<g fill="#102a35">
+<rect x="54" y="91" width="12" height="12" rx="2"/><rect x="72" y="91" width="12" height="12" rx="2"/><rect x="90" y="91" width="12" height="12" rx="2"/><rect x="108" y="91" width="12" height="12" rx="2"/><rect x="126" y="91" width="12" height="12" rx="2"/><rect x="144" y="91" width="12" height="12" rx="2"/><rect x="162" y="91" width="12" height="12" rx="2"/><rect x="180" y="91" width="12" height="12" rx="2"/><rect x="198" y="91" width="12" height="12" rx="2"/><rect x="216" y="91" width="12" height="12" rx="2"/><rect x="234" y="91" width="12" height="12" rx="2"/><rect x="252" y="91" width="12" height="12" rx="2"/><rect x="270" y="91" width="12" height="12" rx="2"/><rect x="288" y="91" width="12" height="12" rx="2"/><rect x="306" y="91" width="12" height="12" rx="2"/><rect x="324" y="91" width="12" height="12" rx="2"/><rect x="342" y="91" width="12" height="12" rx="2"/><rect x="360" y="91" width="12" height="12" rx="2"/><rect x="378" y="91" width="12" height="12" rx="2"/><rect x="396" y="91" width="12" height="12" rx="2"/><rect x="414" y="91" width="12" height="12" rx="2"/><rect x="432" y="91" width="12" height="12" rx="2"/><rect x="450" y="91" width="12" height="12" rx="2"/><rect x="468" y="91" width="12" height="12" rx="2"/><rect x="486" y="91" width="12" height="12" rx="2"/><rect x="504" y="91" width="12" height="12" rx="2"/><rect x="522" y="91" width="12" height="12" rx="2"/><rect x="540" y="91" width="12" height="12" rx="2"/><rect x="558" y="91" width="12" height="12" rx="2"/><rect x="576" y="91" width="12" height="12" rx="2"/><rect x="594" y="91" width="12" height="12" rx="2"/><rect x="612" y="91" width="12" height="12" rx="2"/><rect x="630" y="91" width="12" height="12" rx="2"/><rect x="648" y="91" width="12" height="12" rx="2"/><rect x="666" y="91" width="12" height="12" rx="2"/><rect x="684" y="91" width="12" height="12" rx="2"/><rect x="702" y="91" width="12" height="12" rx="2"/><rect x="720" y="91" width="12" height="12" rx="2"/><rect x="738" y="91" width="12" height="12" rx="2"/><rect x="756" y="91" width="12" height="12" rx="2"/><rect x="774" y="91" width="12" height="12" rx="2"/><rect x="792" y="91" width="12" height="12" rx="2"/><rect x="810" y="91" width="12" height="12" rx="2"/><rect x="828" y="91" width="12" height="12" rx="2"/><rect x="846" y="91" width="12" height="12" rx="2"/><rect x="864" y="91" width="12" height="12" rx="2"/><rect x="882" y="91" width="12" height="12" rx="2"/><rect x="900" y="91" width="12" height="12" rx="2"/>
+</g>
+<g fill="#164b50">
+<rect x="54" y="109" width="12" height="12" rx="2"/><rect x="90" y="109" width="12" height="12" rx="2"/><rect x="126" y="109" width="12" height="12" rx="2"/><rect x="162" y="109" width="12" height="12" rx="2"/><rect x="198" y="109" width="12" height="12" rx="2"/><rect x="234" y="109" width="12" height="12" rx="2"/><rect x="270" y="109" width="12" height="12" rx="2"/><rect x="306" y="109" width="12" height="12" rx="2"/><rect x="342" y="109" width="12" height="12" rx="2"/><rect x="378" y="109" width="12" height="12" rx="2"/><rect x="414" y="109" width="12" height="12" rx="2"/><rect x="450" y="109" width="12" height="12" rx="2"/><rect x="486" y="109" width="12" height="12" rx="2"/><rect x="522" y="109" width="12" height="12" rx="2"/><rect x="558" y="109" width="12" height="12" rx="2"/><rect x="594" y="109" width="12" height="12" rx="2"/><rect x="630" y="109" width="12" height="12" rx="2"/><rect x="666" y="109" width="12" height="12" rx="2"/><rect x="702" y="109" width="12" height="12" rx="2"/><rect x="738" y="109" width="12" height="12" rx="2"/><rect x="774" y="109" width="12" height="12" rx="2"/><rect x="810" y="109" width="12" height="12" rx="2"/><rect x="846" y="109" width="12" height="12" rx="2"/><rect x="882" y="109" width="12" height="12" rx="2"/>
+</g>
+<g fill="#1d786e">
+<rect x="72" y="127" width="12" height="12" rx="2"/><rect x="126" y="127" width="12" height="12" rx="2"/><rect x="180" y="127" width="12" height="12" rx="2"/><rect x="234" y="127" width="12" height="12" rx="2"/><rect x="288" y="127" width="12" height="12" rx="2"/><rect x="342" y="127" width="12" height="12" rx="2"/><rect x="396" y="127" width="12" height="12" rx="2"/><rect x="450" y="127" width="12" height="12" rx="2"/><rect x="504" y="127" width="12" height="12" rx="2"/><rect x="558" y="127" width="12" height="12" rx="2"/><rect x="612" y="127" width="12" height="12" rx="2"/><rect x="666" y="127" width="12" height="12" rx="2"/><rect x="720" y="127" width="12" height="12" rx="2"/><rect x="774" y="127" width="12" height="12" rx="2"/><rect x="828" y="127" width="12" height="12" rx="2"/><rect x="882" y="127" width="12" height="12" rx="2"/>
+</g>
+<g fill="#2bb99a">
+<rect x="90" y="145" width="12" height="12" rx="2"/><rect x="162" y="145" width="12" height="12" rx="2"/><rect x="234" y="145" width="12" height="12" rx="2"/><rect x="306" y="145" width="12" height="12" rx="2"/><rect x="378" y="145" width="12" height="12" rx="2"/><rect x="450" y="145" width="12" height="12" rx="2"/><rect x="522" y="145" width="12" height="12" rx="2"/><rect x="594" y="145" width="12" height="12" rx="2"/><rect x="666" y="145" width="12" height="12" rx="2"/><rect x="738" y="145" width="12" height="12" rx="2"/><rect x="810" y="145" width="12" height="12" rx="2"/><rect x="882" y="145" width="12" height="12" rx="2"/>
+</g>
+<g fill="#5ce8a8">
+<rect x="126" y="163" width="12" height="12" rx="2"/><rect x="234" y="163" width="12" height="12" rx="2"/><rect x="342" y="163" width="12" height="12" rx="2"/><rect x="450" y="163" width="12" height="12" rx="2"/><rect x="558" y="163" width="12" height="12" rx="2"/><rect x="666" y="163" width="12" height="12" rx="2"/><rect x="774" y="163" width="12" height="12" rx="2"/><rect x="882" y="163" width="12" height="12" rx="2"/>
+</g>
+</g>
+<!-- tracer lanes -->
+<g stroke="#42e8f2" stroke-width="1" opacity=".28"><path d="M40 205H960" stroke-dasharray="3 10"/><path d="M40 224H960" stroke-dasharray="2 14"/></g>
+<!-- jet flight path -->
+<path d="M-120 68 Q360 4 1110 76" fill="none" stroke="#3ee6ef" stroke-width="1.5" stroke-dasharray="5 9" opacity=".45"/>
+<g filter="url(#glow)">
+ <g>
+  <animateMotion dur="7s" repeatCount="indefinite" path="M-130 63 Q360 -4 1110 70"/>
+  <g transform="rotate(4)">
+   <path d="M-32 0 L-5 -8 L8 -27 L16 -28 L13 -8 L39 -2 L39 2 L13 8 L16 28 L8 27 L-5 8 Z" fill="url(#jet)" stroke="#d9ffff" stroke-width="1.2"/>
+   <path d="M-24 0H31" stroke="#ffffff" stroke-width="1.2" opacity=".8"/>
+   <path d="M-25 -2L-43 -8L-36 0L-43 8L-25 2Z" fill="#ffb84d"/>
+   <circle cx="4" cy="0" r="3" fill="#fff"/>
+  </g>
+ </g>
+</g>
+<!-- ammunition bursts travelling down to the grid -->
+<g filter="url(#glow)" fill="#fff5a6">
+ <circle cx="220" cy="76" r="3"><animate attributeName="cy" values="76;183;76" dur="1.25s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;1;0" dur="1.25s" repeatCount="indefinite"/></circle>
+ <circle cx="440" cy="76" r="3"><animate attributeName="cy" values="76;183;76" dur="1.25s" begin=".42s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;1;0" dur="1.25s" begin=".42s" repeatCount="indefinite"/></circle>
+ <circle cx="660" cy="76" r="3"><animate attributeName="cy" values="76;183;76" dur="1.25s" begin=".84s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;1;0" dur="1.25s" begin=".84s" repeatCount="indefinite"/></circle>
+</g>
+<!-- pixel explosions -->
+<g fill="none" stroke="#ffb84d" stroke-width="2" filter="url(#glow)">
+ <g transform="translate(220 139)"><circle r="5"><animate attributeName="r" values="2;22;2" dur="1.25s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;0" dur="1.25s" repeatCount="indefinite"/></circle><path d="M0 -17V-10M17 0H10M0 17V10M-17 0H-10"><animate attributeName="opacity" values="0;1;0" dur="1.25s" repeatCount="indefinite"/></path></g>
+ <g transform="translate(440 139)"><circle r="5"><animate attributeName="r" values="2;22;2" dur="1.25s" begin=".42s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;0" dur="1.25s" begin=".42s" repeatCount="indefinite"/></circle><path d="M0 -17V-10M17 0H10M0 17V10M-17 0H-10"><animate attributeName="opacity" values="0;1;0" dur="1.25s" begin=".42s" repeatCount="indefinite"/></path></g>
+ <g transform="translate(660 139)"><circle r="5"><animate attributeName="r" values="2;22;2" dur="1.25s" begin=".84s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;0" dur="1.25s" begin=".84s" repeatCount="indefinite"/></circle><path d="M0 -17V-10M17 0H10M0 17V10M-17 0H-10"><animate attributeName="opacity" values="0;1;0" dur="1.25s" begin=".84s" repeatCount="indefinite"/></path></g>
+</g>
+<text x="28" y="265" fill="#7293a8" font-family="monospace" font-size="10" letter-spacing="2">PILOT: VEDANT</text>
+<text x="970" y="265" text-anchor="end" fill="#5ce8a8" font-family="monospace" font-size="10" letter-spacing="2">TARGET LOCK // COMMIT STREAK</text>
+</svg>

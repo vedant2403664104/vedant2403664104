@@ -1,10 +1,9 @@
 <div align="center">
 
 <img src="assets/hero-banner.svg" width="100%" alt="Vedant Rathod — Developer Signal Observatory" />
-
 <img src="assets/terminal-card.svg" width="100%" alt="Animated terminal identity card" />
 
-[![Profile views](https://komarev.com/ghpvc/?username=vedant2403664104&style=for-the-badge&color=101a2b&label=PROFILE+SIGNALS)](https://github.com/vedant2403664104)
+[![Profile Views](https://komarev.com/ghpvc/?username=vedant2403664104&style=for-the-badge&color=101a2b&label=PROFILE+SIGNALS)](https://github.com/vedant2403664104)
 [![Followers](https://img.shields.io/github/followers/vedant2403664104?style=for-the-badge&color=101a2b&labelColor=101a2b&logo=github)](https://github.com/vedant2403664104?tab=followers)
 
 </div>
@@ -55,10 +54,11 @@ A few projects and collaborations from my build-and-learn journey.
   <img src="https://streak-stats.demolab.com?user=vedant2403664104&theme=transparent&hide_border=true&background=080d12&ring=45e5eb&fire=5cf0a6&currStreakLabel=45e5eb" width="80%" alt="GitHub contribution streak" />
 </div>
 
-## 05 / CONTRIBUTION MATRIX
+## 05 / CONTRIBUTION AIRSTRIKE
 
 <div align="center">
-  <img src="output/snake.svg" width="100%" alt="Animated contribution graph generated from my real GitHub contribution calendar" />
+  <img src="assets/contribution-airstrike.svg" width="100%" alt="Arcade fighter jet flies over a contribution-style grid and fires animated energy rounds" />
+  <sub>ARCADE MODE // BUILD • COMMIT • REPEAT</sub>
 </div>
 
 ## 06 / CONNECT
