@@ -1,92 +1,72 @@
 <div align="center">
 
-<img src="assets/hero-banner.svg" width="100%" alt="Vedant Rathod — animated neon developer portfolio" />
+<img src="assets/hero-banner.svg" width="100%" alt="Vedant Rathod — animated developer signal observatory" />
 
-<a href="https://github.com/vedant2403664104"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=2600&pause=850&color=39F5FF&center=true&vCenter=true&width=760&lines=Hello%2C+world.+I'm+Vedant.;Learning+MERN+%2B+DevOps.;Exploring+Linux+and+Networking.;Practicing+DSA.+Building+in+public." alt="Animated typing introduction" /></a>
-
-<img src="https://komarev.com/ghpvc/?username=vedant2403664104&style=for-the-badge&color=7C3AED&label=VISITORS" alt="Profile visitors" />
-<img src="https://img.shields.io/github/followers/vedant2403664104?style=for-the-badge&color=111827&labelColor=111827&logo=github&label=FOLLOWERS" alt="GitHub followers" />
-<img src="https://img.shields.io/github/stars/vedant2403664104?affiliations=OWNER%2CCOLLABORATOR&style=for-the-badge&color=111827&labelColor=111827&logo=github&label=STARS" alt="GitHub stars" />
+<p>
+  <img src="https://komarev.com/ghpvc/?username=vedant2403664104&style=for-the-badge&color=0d1b24&label=PROFILE+SIGNALS" alt="Profile views" />
+  <img src="https://img.shields.io/github/followers/vedant2403664104?style=for-the-badge&color=0d1b24&labelColor=0d1b24&logo=github" alt="GitHub followers" />
+</p>
 
 </div>
 
 ---
 
-<div align="center">
-<img src="assets/terminal-card.svg" width="100%" alt="Animated terminal identity card" />
-</div>
+## 01 // TRANSMISSION
 
-## 01 // ABOUT ME
+I'm an IT engineering student interested in how software is built, connected, deployed, and operated. I learn by experimenting, building projects, and understanding the systems behind them.
 
-I'm **Vedant Rathod**, an IT engineering student interested in how software is built, deployed, and operated. I learn by building projects, experimenting with Linux, and solving problems step by step.
+- **MERN Stack** — learning full-stack application development
+- **DevOps** — exploring containers, CI/CD, and deployment workflows
+- **Linux & Networking** — learning the systems beneath the applications
+- **DSA** — consistently practicing problem solving
 
-- ◈ Learning **MERN Stack** for full-stack development
-- ◈ Exploring **DevOps**, containers, CI/CD, and deployment
-- ◈ Learning **Linux & Linux Networking**
-- ◈ Practicing **DSA**
-- ◈ Interested in building useful projects and understanding the systems behind them
-
-## 02 // THE TOOLKIT
+## 02 // CURRENT TOOLKIT
 
 <div align="center">
-
-<img src="assets/tech-radar.svg" width="100%" alt="Animated technology radar" />
-
-<img src="https://skillicons.dev/icons?i=mongodb,express,react,nodejs,docker,kubernetes,linux,bash,git,github&theme=dark" alt="MERN, DevOps, Linux and development tools" />
-
+  <img src="assets/tech-radar.svg" width="100%" alt="Animated technology radar" />
+  <img src="https://skillicons.dev/icons?i=mongodb,express,react,nodejs,docker,kubernetes,linux,bash,git,github&theme=dark" alt="Technology icons" />
 </div>
 
-## 03 // PROJECT EXHIBITION
+## 03 // PROJECT SIGNALS
 
-*A selection of repositories from my build-and-learn journey.*
+A few projects and collaborations from my build-and-learn journey.
 
 <div align="center">
-
-<a href="https://github.com/vedant2403664104/Infra_Plus"><img src="assets/infra-card.svg" width="49%" alt="InfraPulse project card" /></a>
-<a href="https://github.com/vedant2403664104/campus-fit"><img src="assets/campus-card.svg" width="49%" alt="CampusFit project card" /></a>
-<a href="https://github.com/vedant2403664104/AnajSetu-Food-Bridge"><img src="assets/anajsetu-card.svg" width="49%" alt="AnajSetu project card" /></a>
-<a href="https://github.com/vedant2403664104/Vedant_51"><img src="assets/algo-card.svg" width="49%" alt="DSA practice project card" /></a>
-
+  <a href="https://github.com/vedant2403664104/Infra_Plus"><img src="assets/infra-card.svg" width="48%" alt="InfraPulse project" /></a>
+  <a href="https://github.com/vedant2403664104/AnajSetu-Food-Bridge"><img src="assets/anajsetu-card.svg" width="48%" alt="AnajSetu project" /></a>
+  <a href="https://github.com/adityapraja/capacity-connect"><img src="assets/capacity-connect-card.svg" width="72%" alt="Capacity Connect collaboration" /></a>
 </div>
 
-| PROJECT | WHAT IT IS |
+| PROJECT | SNAPSHOT |
 |:--|:--|
-| [InfraPulse](https://github.com/vedant2403664104/Infra_Plus) | Early-stage infrastructure monitoring platform; architecture and MVP scope are defined, implementation is in progress. |
-| [CampusFit](https://github.com/vedant2403664104/campus-fit) | Node.js student-registration application used to learn Docker and container networking. |
+| [InfraPulse](https://github.com/vedant2403664104/Infra_Plus) | Early-stage infrastructure monitoring platform; architecture and MVP scope defined, implementation in progress. |
 | [AnajSetu — Food Bridge](https://github.com/vedant2403664104/AnajSetu-Food-Bridge) | Food-bridge project repository. |
-| [DSA Practice](https://github.com/vedant2403664104/Vedant_51) | Algorithm and problem-solving practice. |
+| [Capacity Connect](https://github.com/adityapraja/capacity-connect) | Collaborator on a digital capacity-building and learning management portal built with MERN and Next.js App Router. |
 
 ## 04 // GITHUB TELEMETRY
 
 <div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=vedant2403664104&show_icons=true&hide_border=true&bg_color=080D1A&title_color=39F5FF&icon_color=9B8CFF&text_color=C9D5E8&rank_icon=github" height="175" alt="GitHub statistics" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vedant2403664104&layout=compact&hide_border=true&bg_color=080D1A&title_color=39F5FF&text_color=C9D5E8" height="175" alt="Most used languages" />
-
-<img src="https://streak-stats.demolab.com?user=vedant2403664104&theme=tokyonight&hide_border=true&background=080D1A&ring=39F5FF&fire=9B8CFF&currStreakLabel=39F5FF" width="80%" alt="GitHub contribution streak" />
-
+  <img src="https://github-readme-stats.vercel.app/api?username=vedant2403664104&show_icons=true&hide_border=true&bg_color=080d12&title_color=45e5eb&icon_color=5cf0a6&text_color=c9d5e0" height="165" alt="GitHub stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vedant2403664104&layout=compact&hide_border=true&bg_color=080d12&title_color=45e5eb&text_color=c9d5e0" height="165" alt="Most used languages" />
+  <br/>
+  <img src="https://streak-stats.demolab.com?user=vedant2403664104&theme=transparent&hide_border=true&background=080d12&ring=45e5eb&fire=5cf0a6&currStreakLabel=45e5eb" width="80%" alt="Contribution streak" />
 </div>
 
 ## 05 // CONTRIBUTION MATRIX
 
 <div align="center">
-
-<img src="output/snake.svg" width="100%" alt="Animated contribution snake generated by GitHub Actions" />
-
-<sub>Contribution animation is generated and refreshed by the profile repository's GitHub Actions workflow.</sub>
-
+  <img src="assets/contribution-matrix.svg" width="100%" alt="Animated contribution-style matrix. Animated visual; GitHub contribution totals are shown in the official activity graph below." />
+  <br/>
+  <a href="https://github.com/vedant2403664104?tab=overview&from=2026-01-01&to=2026-12-31">OPEN LIVE GITHUB CONTRIBUTION HISTORY →</a>
+  <br/><br/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=vedant2403664104&bg_color=080d12&color=45e5eb&line=5cf0a6&point=ffffff&area=true&hide_border=true" width="100%" alt="GitHub activity graph" />
 </div>
 
-## 06 // TRANSMISSION
+## 06 // END OF TRANSMISSION
 
 <div align="center">
-
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-101827?style=for-the-badge&logo=github&logoColor=39F5FF)](https://github.com/vedant2403664104)
-
-<img src="assets/footer-motion.svg" width="100%" alt="Animated neon transmission footer" />
-
-**LEARN // BUILD // DEBUG // REPEAT**
-
-<sub>Thanks for stopping by. Have a great day!</sub>
-
+  <img src="assets/footer-motion.svg" width="100%" alt="Animated terminal footer" />
+  **BUILD / LEARN / DEPLOY / REPEAT**
+  <br/>
+  <sub>Thanks for visiting my corner of the network.</sub>
 </div>
