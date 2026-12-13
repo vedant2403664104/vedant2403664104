@@ -1,20 +1,85 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
-<title id="title">Vedant Rathod — Neon developer profile</title><desc id="desc">Animated cyberpunk skyline with glowing orbital rings, scan lines, and a developer identity.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420" role="img" aria-labelledby="title desc">
+<title id="title">Vedant Rathod — terminal interface hero</title>
+<desc id="desc">Animated dark terminal-style developer banner with boot sequence, live system metrics, and a glowing ASCII-inspired data core.</desc>
 <defs>
- <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#050816"/><stop offset=".55" stop-color="#10102B"/><stop offset="1" stop-color="#071D2A"/></linearGradient>
- <linearGradient id="neon"><stop stop-color="#39F5FF"/><stop offset=".5" stop-color="#8B7CFF"/><stop offset="1" stop-color="#FF4FD8"/></linearGradient>
- <radialGradient id="glow"><stop stop-color="#39F5FF" stop-opacity=".28"/><stop offset="1" stop-color="#39F5FF" stop-opacity="0"/></radialGradient>
- <filter id="blur"><feGaussianBlur stdDeviation="12"/></filter>
- <pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse"><path d="M42 0H0V42" fill="none" stroke="#39F5FF" stroke-opacity=".11"/></pattern>
+  <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#050912"/><stop offset=".55" stop-color="#0a1421"/><stop offset="1" stop-color="#080b16"/></linearGradient>
+  <linearGradient id="cyan" x2="1"><stop stop-color="#35e7f5"/><stop offset="1" stop-color="#8b7cff"/></linearGradient>
+  <radialGradient id="glow"><stop stop-color="#1de5ee" stop-opacity=".25"/><stop offset="1" stop-color="#1de5ee" stop-opacity="0"/></radialGradient>
+  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#6c91aa" stroke-opacity=".12" stroke-width="1"/></pattern>
+  <pattern id="scan" width="4" height="6" patternUnits="userSpaceOnUse"><path d="M0 5.5H4" stroke="#8be9f5" stroke-opacity=".08"/></pattern>
+  <filter id="soft"><feGaussianBlur stdDeviation="18"/></filter>
+  <filter id="neon"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <clipPath id="coreClip"><circle cx="960" cy="211" r="157"/></clipPath>
 </defs>
-<rect width="1200" height="360" rx="18" fill="url(#bg)"/><rect width="1200" height="360" rx="18" fill="url(#grid)"/>
-<ellipse cx="910" cy="155" rx="260" ry="180" fill="url(#glow)" filter="url(#blur)"/>
-<g fill="none" stroke="url(#neon)" opacity=".8"><ellipse cx="930" cy="170" rx="205" ry="75" stroke-width="2"><animateTransform attributeName="transform" type="rotate" from="-24 930 170" to="336 930 170" dur="28s" repeatCount="indefinite"/></ellipse><ellipse cx="930" cy="170" rx="150" ry="105" stroke-width="1.5"><animateTransform attributeName="transform" type="rotate" from="35 930 170" to="-325 930 170" dur="36s" repeatCount="indefinite"/></ellipse></g>
-<g fill="#39F5FF"><circle cx="770" cy="88" r="3"><animate attributeName="opacity" values=".2;1;.2" dur="2s" repeatCount="indefinite"/></circle><circle cx="1080" cy="240" r="3"><animate attributeName="opacity" values="1;.2;1" dur="3s" repeatCount="indefinite"/></circle><circle cx="980" cy="65" r="2"><animate attributeName="r" values="2;5;2" dur="2.8s" repeatCount="indefinite"/></circle></g>
-<g fill="#101A32" stroke="#26385C" stroke-width="1"><path d="M680 300V205h35v95zm48 0V160h48v140zm62 0V215h38v85zm54 0V130h54v170zm68 0V190h40v110zm55 0V150h48v150zm62 0V210h38v90z"/></g>
-<path d="M0 301H1200" stroke="#39F5FF" stroke-opacity=".65"/>
-<rect x="0" y="0" width="1200" height="360" fill="#39F5FF" opacity=".035"><animate attributeName="opacity" values=".01;.06;.01" dur="5s" repeatCount="indefinite"/></rect>
-<path d="M0 0H1200V360H0Z" fill="none" stroke="#39F5FF" stroke-opacity=".35" stroke-width="2"/>
-<g font-family="monospace"><text x="72" y="88" fill="#39F5FF" font-size="15" letter-spacing="5">PORTFOLIO / 2026</text><text x="68" y="165" fill="#F2F7FF" font-size="64" font-weight="700" letter-spacing="-2">VEDANT RATHOD</text><text x="72" y="207" fill="#AAB9D6" font-size="21">FULL-STACK DEVELOPMENT  //  DEVOPS  //  LINUX</text><text x="72" y="258" fill="#39F5FF" font-size="15" letter-spacing="3">LEARN. BUILD. SHIP. REPEAT.</text><rect x="72" y="278" width="270" height="2" fill="url(#neon)"><animate attributeName="width" values="70;270;190;270" dur="6s" repeatCount="indefinite"/></rect></g>
-<path d="M0 318H1200" stroke="#FF4FD8" stroke-opacity=".18"><animate attributeName="stroke-opacity" values=".08;.5;.08" dur="4s" repeatCount="indefinite"/></path>
+<rect width="1280" height="420" rx="12" fill="url(#bg)"/>
+<rect width="1280" height="420" rx="12" fill="url(#grid)"/>
+<circle cx="960" cy="210" r="210" fill="url(#glow)" filter="url(#soft)"/>
+<path d="M12 42V12H42M1238 12h30v30M12 378v30h30M1238 408h30v-30" fill="none" stroke="#47eaf4" stroke-width="2"/>
+<rect x="1" y="1" width="1278" height="418" rx="12" fill="none" stroke="#496b7e" stroke-opacity=".65"/>
+<g font-family="Consolas, 'Courier New', monospace">
+  <rect x="42" y="30" width="350" height="28" rx="3" fill="#0c1a27" stroke="#3ddce9" stroke-opacity=".65"/>
+  <circle cx="59" cy="44" r="4" fill="#48e8f0"><animate attributeName="opacity" values="1;.3;1" dur="2s" repeatCount="indefinite"/></circle>
+  <text x="73" y="48" fill="#8feaf0" font-size="12" letter-spacing="1.2">VEDANT.SYS // TERMINAL_SESSION</text>
+  <text x="42" y="121" fill="#e7f4fa" font-size="43" letter-spacing="1.5">VEDANT.EXE</text>
+  <path d="M42 139H251" stroke="url(#cyan)" stroke-width="4"/>
+  <text x="42" y="171" fill="#b7c9d7" font-size="17">BUILDING • BREAKING • LEARNING</text>
+  <text x="42" y="197" fill="#56e5ef" font-size="16">MERN STACK  /  DEVOPS  /  LINUX  /  DSA</text>
+  <text x="42" y="224" fill="#8fa5b5" font-size="13">IT ENGINEERING STUDENT // BUILDING IN PUBLIC</text>
+
+  <rect x="42" y="250" width="520" height="133" rx="5" fill="#07111d" fill-opacity=".94" stroke="#34596b"/>
+  <path d="M42 278H562" stroke="#284456"/>
+  <circle cx="59" cy="264" r="4" fill="#ff4f83"/><circle cx="73" cy="264" r="4" fill="#f8c65c"/><circle cx="87" cy="264" r="4" fill="#55e6a5"/>
+  <text x="105" y="268" fill="#8fa9b8" font-size="11">boot_sequence.sh</text>
+  <text x="60" y="302" fill="#5be6ee" font-size="13">&gt; initializing developer environment...</text>
+  <text x="60" y="326" fill="#c0d0dc" font-size="13">&gt; loading tools: git / docker / linux</text>
+  <text x="60" y="350" fill="#c0d0dc" font-size="13">&gt; compiling ideas into projects...</text>
+  <text x="60" y="372" fill="#62efb4" font-size="13">$ status: learning_mode = TRUE</text>
+  <rect x="334" y="361" width="9" height="14" fill="#62efb4"><animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/></rect>
+
+  <text x="818" y="29" fill="#6f91a4" font-size="11" letter-spacing="1">LIVE // SYSTEM OVERVIEW</text>
+  <circle cx="1172" cy="25" r="4" fill="#62efb4"><animate attributeName="r" values="3;5;3" dur="1.5s" repeatCount="indefinite"/></circle>
+  <text x="1184" y="29" fill="#62efb4" font-size="10">ONLINE</text>
+  <g opacity=".9">
+    <circle cx="960" cy="211" r="165" fill="none" stroke="#35dce9" stroke-opacity=".28" stroke-dasharray="3 8">
+      <animateTransform attributeName="transform" type="rotate" from="0 960 211" to="360 960 211" dur="55s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="960" cy="211" r="137" fill="none" stroke="#8a7cff" stroke-opacity=".4" stroke-dasharray="22 9">
+      <animateTransform attributeName="transform" type="rotate" from="360 960 211" to="0 960 211" dur="38s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="960" cy="211" r="105" fill="#071725" stroke="#3fe4ee" stroke-opacity=".65"/>
+    <g clip-path="url(#coreClip)" fill="#a6f8f4" font-size="9" opacity=".8">
+      <text x="835" y="100">01001010 01100101 01110100 01001111</text>
+      <text x="820" y="116">01000100 01001111 01000011 01001011</text>
+      <text x="814" y="132">01001100 01001001 01001110 01010101 01011000</text>
+      <text x="808" y="148">101001 010110 101101 010011 101010 010110</text>
+      <text x="803" y="164">010001 010101 010010 010011 010101 010010</text>
+      <text x="800" y="180">010010 010011 010101 010110 010001 010010</text>
+      <text x="798" y="196">011001 010011 010110 010001 010010 010101</text>
+      <text x="798" y="212">010101 010010 010011 010110 010001 010101</text>
+      <text x="800" y="228">010010 010110 010001 010011 010101 010010</text>
+      <text x="804" y="244">010011 010101 010010 010110 010001 010011</text>
+      <text x="810" y="260">010110 010010 010011 010101 010010 010110</text>
+      <text x="818" y="276">010001 010110 010010 010011 010101</text>
+      <text x="828" y="292">010011 010101 010010 010110</text>
+      <text x="841" y="308">010010 010011 010110</text>
+    </g>
+    <circle cx="960" cy="211" r="57" fill="none" stroke="#4ee8ee" stroke-width="1.5" filter="url(#neon)" stroke-dasharray="5 6">
+      <animate attributeName="r" values="52;62;52" dur="4s" repeatCount="indefinite"/>
+    </circle>
+    <path d="M960 44V75M960 347V378M793 211H824M1096 211H1127" stroke="#50e8ee" stroke-opacity=".6"/>
+    <path d="M960 72L972 92H948Z" fill="#58e8ee" opacity=".8"><animateTransform attributeName="transform" type="rotate" from="0 960 211" to="360 960 211" dur="18s" repeatCount="indefinite"/></path>
+  </g>
+  <g transform="translate(805 365)">
+    <rect width="310" height="27" rx="3" fill="#0a1723" stroke="#34596b"/>
+    <text x="12" y="18" fill="#7fa2b3" font-size="10">CPU</text><rect x="44" y="10" width="70" height="5" rx="2" fill="#1c3545"/><rect x="44" y="10" width="48" height="5" rx="2" fill="#45e4ed"><animate attributeName="width" values="35;60;45;35" dur="5s" repeatCount="indefinite"/></rect>
+    <text x="132" y="18" fill="#7fa2b3" font-size="10">NET</text><path d="M163 16l8 -8 8 9 8 -12 8 11 8 -6 8 6" fill="none" stroke="#62efb4" stroke-width="1.5"><animate attributeName="opacity" values=".4;1;.4" dur="2s" repeatCount="indefinite"/></path>
+    <text x="236" y="18" fill="#62efb4" font-size="10">ACTIVE</text>
+  </g>
+  <text x="42" y="404" fill="#597789" font-size="10" letter-spacing="1">USER: VEDANT_R // MODE: BUILD_AND_LEARN</text>
+  <text x="1014" y="404" fill="#597789" font-size="10" letter-spacing="1">EST. 2026 // SESSION ACTIVE</text>
+</g>
+<rect width="1280" height="420" rx="12" fill="url(#scan)" opacity=".55"/>
+<path d="M0 0H1280V420H0Z" fill="none" stroke="#35dce9" stroke-opacity=".13">
+  <animate attributeName="stroke-opacity" values=".08;.3;.08" dur="5s" repeatCount="indefinite"/>
+</path>
 </svg>
