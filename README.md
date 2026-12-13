@@ -58,12 +58,6 @@ A few projects and collaborations from my build-and-learn journey.
 
 <div align="center">
   <img src="output/snake.svg" width="100%" alt="Animated contribution graph generated from my real GitHub contribution calendar" />
-  <br/>
-  <sub>Real GitHub contribution data • animated daily by GitHub Actions</sub>
-  <br/>
-  <a href="https://github.com/vedant2403664104?tab=overview">OPEN THE ORIGINAL GITHUB CONTRIBUTION CALENDAR →</a>
-  <br/><br/>
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=vedant2403664104&bg_color=080d12&color=45e5eb&line=5cf0a6&point=ffffff&area=true&hide_border=true" width="100%" alt="GitHub activity graph" />
 </div>
 
 ## 06 // END OF TRANSMISSION
