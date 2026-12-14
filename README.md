@@ -54,10 +54,10 @@ A few projects and collaborations from my build-and-learn journey.
   <img src="https://streak-stats.demolab.com?user=vedant2403664104&theme=transparent&hide_border=true&background=080d12&ring=45e5eb&fire=5cf0a6&currStreakLabel=45e5eb" width="80%" alt="GitHub contribution streak" />
 </div>
 
-## 05 / TERMINAL CONTRIBUTION MATRIX
+## 05 / CLI TERMINAL CONTRIBUTION MATRIX
 
 <div align="center">
-  <img src="assets/contribution-airstrike.svg" width="100%" alt="Animated CLI terminal showing the real GitHub contribution calendar with a blinking cursor and scanning line" />
+  <img src="assets/contribution-airstrike.svg" width="100%" alt="CLI Terminal Contribution Matrix" />
   <sub>gh activity --heatmap // FETCH • PARSE • BUILD • REPEAT</sub>
 </div>
 
@@ -68,4 +68,3 @@ A few projects and collaborations from my build-and-learn journey.
   <br/>
   <sub>BUILD / LEARN / DEPLOY / REPEAT</sub>
 </div>
-
