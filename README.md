@@ -7,9 +7,8 @@
 </p>
 
 <p align="center">
-  <a href="mailto:vedantrathood7208@gmail.com">✉️ Email</a>
-  &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/vedant-rathod-167b7a379/">LinkedIn</a>
+  <a href="mailto:vedantrathood7208@gmail.com"><img src="assets/contact-email.svg" width="49%" alt="Email Vedant Rathod at vedantrathood7208@gmail.com"></a>
+  <a href="https://www.linkedin.com/in/vedant-rathod-167b7a379/"><img src="assets/contact-linkedin.svg" width="49%" alt="Connect with Vedant Rathod on LinkedIn"></a>
 </p>
 
 <p align="center">
