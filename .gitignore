@@ -21,3 +21,5 @@ dist/
 build/
 *.min.js
 *.min.css
+preview/
+scripts/__pycache__/

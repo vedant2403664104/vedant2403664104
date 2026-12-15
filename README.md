@@ -1,70 +1,33 @@
-<div align="center">
-
-<img src="assets/hero-banner.svg" width="100%" alt="Vedant Rathod — Developer Signal Observatory" />
-<img src="assets/terminal-card.svg" width="100%" alt="Animated terminal identity card" />
-
-[![Profile Views](https://komarev.com/ghpvc/?username=vedant2403664104&style=for-the-badge&color=101a2b&label=PROFILE+SIGNALS)](https://github.com/vedant2403664104)
-[![Followers](https://img.shields.io/github/followers/vedant2403664104?style=for-the-badge&color=101a2b&labelColor=101a2b&logo=github)](https://github.com/vedant2403664104?tab=followers)
-
-</div>
-
----
-
-## 01 / TRANSMISSION
-
-I'm an IT engineering student interested in how software is built, connected, deployed, and operated. I learn by experimenting, building projects, and understanding the systems behind them.
-
-- **MERN** — learning full-stack application development
-- **DevOps** — exploring containers, CI/CD, and deployment workflows
-- **Linux & Networking** — learning the systems beneath applications
-- **DSA** — consistently practicing problem solving
-
-## 02 / TECHNOLOGY SYSTEMS
-
-<div align="center">
-  <img src="assets/tech-radar.svg" width="100%" alt="Animated technology radar showing current learning areas" />
-</div>
-
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=mongodb,express,react,nodejs,docker,kubernetes,linux,bash,git,github&theme=dark" alt="Technology icons" />
+  <img src="assets/hero.svg" width="100%" alt="Vedant Rathod. IT engineering student / full-stack developer / DevOps &amp; Linux learner / DSA in Java.">
 </p>
 
-## 03 / PROJECT EXHIBITION
+<p align="center">
+  <img src="assets/about.svg" width="100%" alt="I build full-stack apps and the systems that run them. Featured builds: AnajSetu, Capacity Connect and InfraPulse. Learning MERN, DevOps and Linux — practising DSA in Java. I&#x27;m Vedant Rathod, an IT engineering student who learns by building and understanding how software is built, connected and operated. I work on full-stack apps with Next.js, React, Node.js, Express and Spring Boot, and I&#x27;m exploring Linux, networking, containers and CI/CD. My repos and collaborations include AnajSetu, InfraPulse, Capacity Connect, CampusFit and AlgoToolkit. Right now: building InfraPulse&#x27;s Express backend, learning Docker &amp; Kubernetes, and practising DSA in Java.">
+</p>
 
-A few projects and collaborations from my build-and-learn journey.
+<p align="center">
+  <a href="https://github.com/vedant2403664104"><img src="assets/link-1.svg" width="390" alt="GitHub @vedant2403664104"></a>
+</p>
 
-<div align="center">
-  <a href="https://github.com/vedant2403664104/Infra_Plus"><img src="assets/infra-card.svg" width="48%" alt="InfraPulse project" /></a>
-  <a href="https://github.com/vedant2403664104/AnajSetu-Food-Bridge"><img src="assets/anajsetu-card.svg" width="48%" alt="AnajSetu project" /></a>
-  <a href="https://github.com/adityapraja/capacity-connect"><img src="assets/capacity-connect-card.svg" width="72%" alt="Capacity Connect collaboration" /></a>
-</div>
+<p align="center">
+  <img src="assets/header-work.svg" width="100%" alt="Featured work">
+</p>
 
-| PROJECT | SNAPSHOT |
-|:--|:--|
-| [InfraPulse](https://github.com/vedant2403664104/Infra_Plus) | Early-stage infrastructure monitoring platform; architecture and MVP scope defined, implementation in progress. |
-| [AnajSetu — Food Bridge](https://github.com/vedant2403664104/AnajSetu-Food-Bridge) | Food-bridge project repository. |
-| [Capacity Connect](https://github.com/adityapraja/capacity-connect) | Collaborator on a digital capacity-building and learning management portal built with MERN and Next.js App Router. |
+<p align="center">
+  <a href="https://github.com/vedant2403664104/AnajSetu-Food-Bridge"><img src="assets/project-1.svg" width="49%" alt="AnajSetu-Food-Bridge: Next.js + Spring Boot food rescue platform connecting donors, NGOs &amp; delivery partners."></a>
+  <a href="https://github.com/adityapraja/capacity-connect"><img src="assets/project-2.svg" width="49%" alt="Capacity Connect: Collaborator on a MERN + Next.js portal for capacity building and learning management."></a>
+  <a href="https://github.com/vedant2403664104/Infra_Plus"><img src="assets/project-3.svg" width="49%" alt="InfraPulse: Early-stage server monitoring platform; MVP and architecture defined, backend in progress."></a>
+</p>
 
-## 04 / GITHUB TELEMETRY
+<p align="center">
+  <img src="assets/tools.svg" width="100%" alt="Tools I use: java, ts, js, react, nextjs, nodejs, express, spring, postgres, mongodb, docker, kubernetes">
+</p>
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=vedant2403664104&show_icons=true&hide_border=true&bg_color=080d12&title_color=45e5eb&icon_color=5cf0a6&text_color=c9d5e0&rank_icon=github" height="165" alt="GitHub statistics" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vedant2403664104&layout=compact&hide_border=true&bg_color=080d12&title_color=45e5eb&text_color=c9d5e0" height="165" alt="Most used languages" />
-  <br/>
-  <img src="https://streak-stats.demolab.com?user=vedant2403664104&theme=transparent&hide_border=true&background=080d12&ring=45e5eb&fire=5cf0a6&currStreakLabel=45e5eb" width="80%" alt="GitHub contribution streak" />
-</div>
+<p align="center">
+  <img src="profile/city-3d.svg" width="100%" alt="vedant2403664104's last 12 months of contributions as an animated 3D city, one building per day, with commits, pull requests, stars, forks, repos, best streak and top languages. Updated daily.">
+</p>
 
-## 05 / CLI TERMINAL CONTRIBUTION MATRIX
-
-<div align="center">
-  <img src="assets/contribution-airstrike.svg" width="100%" alt="CLI Terminal Contribution Matrix" />
-  <sub>gh activity --heatmap // FETCH • PARSE • BUILD • REPEAT</sub>
-</div>
-
-## 06 / CONNECT
-
-<div align="center">
-  <img src="assets/footer-motion.svg" width="100%" alt="Animated build learn deploy repeat footer" />
-  <br/>
-  <sub>BUILD / LEARN / DEPLOY / REPEAT</sub>
-</div>
+<p align="center">
+  <img src="profile/fish.svg" width="100%" alt="Fish tank: a fish swims through the empty days of vedant2403664104's contribution graph and eats the food in them, while every day with contributions stays. Updated daily.">
+</p>

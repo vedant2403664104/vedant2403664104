@@ -1,0 +1,46 @@
+{
+  "username": "vedant2403664104",
+  "name": "Vedant Rathod",
+  "accent": "#45e5eb",
+  "roles": [
+    "IT engineering student",
+    "full-stack developer",
+    "DevOps & Linux learner",
+    "DSA in Java"
+  ],
+  "chips": ["BUILD · LEARN · DEPLOY · REPEAT", "learning MERN, DevOps & Linux"],
+  "headlines": [
+    "I build full-stack apps and the systems that run them.",
+    "Featured builds: AnajSetu, Capacity Connect and InfraPulse.",
+    "Learning MERN, DevOps and Linux — practising DSA in Java."
+  ],
+  "about": "I'm Vedant Rathod, an IT engineering student who learns by building and understanding how software is built, connected and operated. I work on full-stack apps with Next.js, React, Node.js, Express and Spring Boot, and I'm exploring Linux, networking, containers and CI/CD. My repos and collaborations include AnajSetu, InfraPulse, Capacity Connect, CampusFit and AlgoToolkit.",
+  "now": "building InfraPulse's Express backend, learning Docker & Kubernetes, and practising DSA in Java.",
+  "links": [
+    {"kind": "github", "label": "GitHub", "handle": "@vedant2403664104", "url": "https://github.com/vedant2403664104"}
+  ],
+  "work_subtitle": "selected builds",
+  "projects": [
+    {
+      "repo": "AnajSetu-Food-Bridge",
+      "description": "Next.js + Spring Boot food rescue platform connecting donors, NGOs & delivery partners.",
+      "language": "TypeScript",
+      "language_color": "#3178c6"
+    },
+    {
+      "repo": "Capacity Connect",
+      "url": "https://github.com/adityapraja/capacity-connect",
+      "description": "Collaborator on a MERN + Next.js portal for capacity building and learning management.",
+      "language": "JavaScript",
+      "language_color": "#f1e05a"
+    },
+    {
+      "repo": "InfraPulse",
+      "url": "https://github.com/vedant2403664104/Infra_Plus",
+      "description": "Early-stage server monitoring platform; MVP and architecture defined, backend in progress.",
+      "language": "JavaScript",
+      "language_color": "#f1e05a"
+    }
+  ],
+  "tools": ["java", "ts", "js", "react", "nextjs", "nodejs", "express", "spring", "postgres", "mongodb", "docker", "kubernetes"]
+}
