@@ -7,7 +7,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/vedant2403664104"><img src="assets/link-1.svg" width="390" alt="GitHub @vedant2403664104"></a>
+  <a href="mailto:vedantrathood7208@gmail.com">✉️ Email</a>
+  &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/vedant-rathod-167b7a379/">LinkedIn</a>
 </p>
 
 <p align="center">
